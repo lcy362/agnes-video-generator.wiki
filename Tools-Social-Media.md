@@ -3,6 +3,7 @@
 How to create scroll-stopping AI videos for TikTok, YouTube Shorts, and Instagram Reels — completely free.
 
 > 📖 **Official page:** [AI Video for Social Media](https://video.lichuanyang.top/en/tools/social-media)
+> 🔗 **原文链接：** https://video.lichuanyang.top/en/tools/social-media
 
 Short-form video dominates social media. But creating engaging videos consistently is time-consuming and often requires filming, editing skills, and expensive software. AI video generation changes the game — you can produce unique, eye-catching videos from text descriptions in minutes. Here's how to use Agnes Video Generator for each major platform.
 

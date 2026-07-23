@@ -3,6 +3,7 @@
 Understand all capabilities of the Agnes video model — from core features to version evolution, in one article.
 
 > 📖 **Official page:** [Agnes AI Video Model Overview](https://video.lichuanyang.top/en/guides/model-overview)
+> 🔗 **原文链接：** https://video.lichuanyang.top/en/guides/model-overview
 
 ## What is Agnes?
 

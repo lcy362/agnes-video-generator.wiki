@@ -3,6 +3,7 @@
 Create compelling multi-scene story videos with AI narration and subtitles — a complete guide to AI-powered visual storytelling.
 
 > 📖 **Official page:** [How to Make AI Story Videos](https://video.lichuanyang.top/en/how-to-make-story-video)
+> 🔗 **原文链接：** https://video.lichuanyang.top/en/how-to-make-story-video
 
 ## Plan Your Story Concept
 

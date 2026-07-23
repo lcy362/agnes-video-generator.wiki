@@ -3,6 +3,7 @@
 Learn how to create scroll-stopping TikTok videos using free AI video generation — strategies, tips, and best practices.
 
 > 📖 **Official page:** [AI Video for TikTok: Go Viral with Free AI Content](https://video.lichuanyang.top/en/tools/tiktok)
+> 🔗 **原文链接：** https://video.lichuanyang.top/en/tools/tiktok
 
 TikTok's algorithm rewards creativity, novelty, and engagement. AI-generated videos are uniquely positioned to capture attention because they produce visuals that are difficult to create manually — surreal landscapes, impossible camera movements, and consistent character animations. With Agnes Video Generator being completely free and requiring no high-end GPU, you can experiment endlessly to find the content formula that works for your audience.
 

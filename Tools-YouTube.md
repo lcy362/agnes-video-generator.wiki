@@ -3,6 +3,7 @@
 How to create engaging YouTube content using free AI video generation — from Shorts to long-form story videos.
 
 > 📖 **Official page:** [AI Video for YouTube: Complete Guide](https://video.lichuanyang.top/en/tools/youtube)
+> 🔗 **原文链接：** https://video.lichuanyang.top/en/tools/youtube
 
 YouTube remains the world's largest video platform, with over 500 hours of content uploaded every minute. To stand out, creators need consistent, high-quality video production. AI video generation offers a powerful solution: turn your ideas into narrated, subtitled videos in minutes, without filming or editing. This guide covers everything you need to know about creating AI-powered YouTube content with Agnes Video Generator.
 

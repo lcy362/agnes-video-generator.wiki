@@ -3,6 +3,7 @@
 How educators and course creators can use AI video generation to create engaging educational content at zero cost.
 
 > 📖 **Official page:** [AI Video for Education](https://video.lichuanyang.top/en/tools/education)
+> 🔗 **原文链接：** https://video.lichuanyang.top/en/tools/education
 
 Video is one of the most effective mediums for education. Studies consistently show that visual content improves retention and engagement. But creating educational videos traditionally requires recording equipment, editing software, and significant time. As Agnes AI founder Bruce Yang said: "So that everyone knows how to create more with AI." AI video generation eliminates these barriers, enabling anyone to produce professional educational content from text.
 

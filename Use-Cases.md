@@ -3,6 +3,7 @@
 Discover what's possible with AI video generation — from social media content to educational courses, marketing videos to creative storytelling.
 
 > 📖 **Official page:** [AI Video Use Cases](https://video.lichuanyang.top/en/use-cases)
+> 🔗 **原文链接：** https://video.lichuanyang.top/en/use-cases
 
 ## What AI Video Generators Can Do
 

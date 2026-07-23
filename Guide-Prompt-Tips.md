@@ -3,6 +3,7 @@
 5 core techniques for writing better video prompts — from beginner to pro, make AI understand your vision.
 
 > 📖 **Official page:** [Agnes Model Prompt Engineering](https://video.lichuanyang.top/en/guides/prompt-tips)
+> 🔗 **原文链接：** https://video.lichuanyang.top/en/guides/prompt-tips
 
 ## Core Principle
 

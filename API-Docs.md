@@ -3,6 +3,7 @@
 Integrate free AI video generation into your applications with the Agnes API. Developer-friendly, zero cost, production-ready.
 
 > 📖 **Official page:** [Text to Video API: Free AI Video Generation API](https://video.lichuanyang.top/en/api-docs)
+> 🔗 **原文链接：** https://video.lichuanyang.top/en/api-docs
 
 ## Introduction
 

@@ -3,6 +3,7 @@
 **Agnes Video Generator** is a completely free, open-source AI video generation tool. This wiki mirrors the official documentation and guides published on the project website, so the content stays in sync with what you see online.
 
 > 🌐 **Official website:** [video.lichuanyang.top](https://video.lichuanyang.top)
+> 🔗 **原文链接：** https://video.lichuanyang.top
 > 💻 **GitHub repository:** [lcy362/agnes-video-generator](https://github.com/lcy362/agnes-video-generator)
 
 Every page in this wiki corresponds to an official page and includes a direct external link to its source on the website. Use the navigation below to jump to a topic.

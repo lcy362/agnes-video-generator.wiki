@@ -3,6 +3,7 @@
 Create professional AI presenter and digital anchor videos from text — no filming, no studio, no expensive equipment needed.
 
 > 📖 **Official page:** [AI Digital Anchor / Presenter: Free AI Avatar Video Creator](https://video.lichuanyang.top/en/ai-presenter)
+> 🔗 **原文链接：** https://video.lichuanyang.top/en/ai-presenter
 
 ## Introduction
 

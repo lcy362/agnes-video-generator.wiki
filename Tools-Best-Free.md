@@ -3,6 +3,7 @@
 We tested every major AI video generator to find out which one delivers the most value at the lowest cost. Here's our honest verdict on finding the best free AI video generator for your needs.
 
 > 📖 **Official page:** [Best Free AI Video Generator 2026: Honest Review](https://video.lichuanyang.top/en/tools/best-free)
+> 🔗 **原文链接：** https://video.lichuanyang.top/en/tools/best-free
 
 The AI video generator market has exploded. From Runway to Pika, Sora to Kling, HeyGen to Synthesia — there are dozens of tools, each with different pricing, quality, and features. But if you're looking for a truly free AI video generator, your options are much more limited. In this review, we compare all major players with a focus on what you actually get without paying. Our goal: help you find the best free AI video generator for your specific needs.
 

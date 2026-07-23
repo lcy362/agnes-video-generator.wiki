@@ -3,6 +3,7 @@
 Call the Agnes video model directly via HTTP — no third-party tools, complete Python examples included.
 
 > 📖 **Official page:** [Agnes Model API Guide](https://video.lichuanyang.top/en/guides/api-call)
+> 🔗 **原文链接：** https://video.lichuanyang.top/en/guides/api-call
 
 ## Prerequisites
 

@@ -3,6 +3,7 @@
 A comprehensive comparison of AI video generation tools in 2026 — find the best option for your needs, from completely free to premium.
 
 > 📖 **Official page:** [Best Free AI Video Generator Alternatives](https://video.lichuanyang.top/en/tools/alternatives)
+> 🔗 **原文链接：** https://video.lichuanyang.top/en/tools/alternatives
 
 The AI video generation landscape has exploded with options. From OpenAI's Sora to Runway, Pika, Kling, and HeyGen, there are dozens of tools claiming to turn text into video. But which one is right for you — and which ones are actually free? This comparison breaks down the key differences.
 

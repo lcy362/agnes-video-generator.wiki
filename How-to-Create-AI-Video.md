@@ -3,6 +3,7 @@
 A complete beginner's guide to generating your first AI video using Agnes Video Generator — completely free. Want to use Agnes AI's free video models? This tool requires no coding.
 
 > 📖 **Official page:** [How to Create AI Video from Text](https://video.lichuanyang.top/en/how-to-create-ai-video)
+> 🔗 **原文链接：** https://video.lichuanyang.top/en/how-to-create-ai-video
 
 ## Install and Launch Agnes Video Generator
 

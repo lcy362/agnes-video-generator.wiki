@@ -3,6 +3,7 @@
 Frequently asked questions about Agnes Video Generator — a completely free, open-source AI video generation tool that turns text into narrated, subtitled multi-scene videos.
 
 > 📖 **Official page:** [FAQ](https://video.lichuanyang.top/en/faq)
+> 🔗 **原文链接：** https://video.lichuanyang.top/en/faq
 
 ## Getting Started
 
