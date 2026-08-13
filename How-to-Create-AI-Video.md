@@ -1,13 +1,13 @@
 # How to Create AI Video from Text
 
-A complete beginner's guide to generating your first AI video using Agnes Video Generator — completely free. Want to use Agnes AI's free video models? This tool requires no coding.
+> ⚠️ **This page has moved.** The official website now serves this content at **[Getting Started: How to Generate an AI Video](https://video.lichuanyang.top/en/guides/getting-started)**. The corresponding wiki page is [[Getting-Started]].
+> 🔗 **New official page:** https://video.lichuanyang.top/en/guides/getting-started
 
-> 📖 **Official page:** [How to Create AI Video from Text](https://video.lichuanyang.top/en/how-to-create-ai-video)
-> 🔗 **原文链接：** https://video.lichuanyang.top/en/how-to-create-ai-video
+A complete beginner's guide to generating your first AI video using Agnes Video Generator — completely free. Want to use Agnes AI's free video models? This tool requires no coding.
 
 ## Install and Launch Agnes Video Generator
 
-Clone the repository from GitHub and run the setup commands. The entire installation takes about 2 minutes. Once launched, open the web interface in your browser — you'll see a clean, intuitive creation workspace.
+Clone the repository from GitHub and run the setup commands. The entire installation takes about 2 minutes. Once launched, open the web interface in your browser — you'll see a clean, intuitive creation workspace. Full deployment commands are in the [Self-Hosting Guide](https://video.lichuanyang.top/en/guides/self-hosting).
 
 ## Choose Your Creation Mode
 
@@ -31,6 +31,6 @@ When you're happy with the result, download the video file. The output includes 
 
 ## Official Resources
 
-- Official page: https://video.lichuanyang.top/en/how-to-create-ai-video
+- Official page: https://video.lichuanyang.top/en/guides/getting-started
 - GitHub repository: https://github.com/lcy362/agnes-video-generator
 - Official site: https://video.lichuanyang.top

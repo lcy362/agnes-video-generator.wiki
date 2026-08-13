@@ -1,9 +1,9 @@
 # Best Free AI Video Generator 2026: Honest Review
 
-We tested every major AI video generator to find out which one delivers the most value at the lowest cost. Here's our honest verdict on finding the best free AI video generator for your needs.
+> ⚠️ **This page has moved.** The official website now serves this content at **[AI Video Generation Tools](https://video.lichuanyang.top/en/learn/tools)**. The corresponding wiki page is [[Learn-Tools]].
+> 🔗 **New official page:** https://video.lichuanyang.top/en/learn/tools
 
-> 📖 **Official page:** [Best Free AI Video Generator 2026: Honest Review](https://video.lichuanyang.top/en/tools/best-free)
-> 🔗 **原文链接：** https://video.lichuanyang.top/en/tools/best-free
+We tested every major AI video generator to find out which one delivers the most value at the lowest cost. Here's our honest verdict on finding the best free AI video generator for your needs.
 
 The AI video generator market has exploded. From Runway to Pika, Sora to Kling, HeyGen to Synthesia — there are dozens of tools, each with different pricing, quality, and features. But if you're looking for a truly free AI video generator, your options are much more limited. In this review, we compare all major players with a focus on what you actually get without paying. Our goal: help you find the best free AI video generator for your specific needs.
 
@@ -20,30 +20,6 @@ The AI video generator market has exploded. From Runway to Pika, Sora to Kling, 
 | Synthesia | $22-67/mo | 3 min free | Corporate training videos | No |
 | Luma Dream Machine | Free + paid | 30 gens/month | Quick prototyping | No |
 
-## How We Tested and Compared
-
-We evaluated each tool across five key criteria that matter most for content creators, educators, and businesses looking for a free AI video solution.
-
-### Pricing & Value
-
-We compared the actual free tier capabilities — not just whether there's a free version, but how much you can actually do without paying. Agnes Video Generator offers unlimited generation at zero cost, while most competitors limit free usage to credits, time, or features.
-
-### Feature Completeness
-
-A free tool is only valuable if it can actually do what you need. We evaluated each tool's full pipeline: text-to-video quality, narration/subtitle support, multi-scene capabilities, and export options. Many free tools only offer single-clip generation.
-
-### Output Quality
-
-We generated test videos from identical prompts across all platforms and compared visual quality, motion coherence, and overall production value. Paid tools generally produce higher fidelity, but the gap is narrowing.
-
-### Ease of Use
-
-Setup time, interface intuitiveness, and learning curve were evaluated. For open-source tools, we specifically looked at installation complexity and documentation quality.
-
-### Use Case Fit
-
-Different tools excel at different tasks. We assessed which tools are best for social media, education, storytelling, business presentations, and developer integration.
-
 ## Our Verdict
 
 ### Pros
@@ -53,7 +29,7 @@ Different tools excel at different tasks. We assessed which tools are best for s
 - Full production pipeline: story generation, multi-scene video, narration, and subtitles
 - Open source with MIT license — self-hosted, private, and customizable
 - Digital anchor mode for AI presenter videos (unique among free tools)
-- Multi-language interface (13 languages) and TTS narration support
+- Multi-language interface (22 languages) and TTS narration support
 
 ### Cons
 
@@ -67,6 +43,6 @@ After testing all major AI video generators, our verdict is clear: if you need a
 
 ## Official Resources
 
-- Official page: https://video.lichuanyang.top/en/tools/best-free
+- Official page: https://video.lichuanyang.top/en/learn/tools
 - GitHub repository: https://github.com/lcy362/agnes-video-generator
 - Official site: https://video.lichuanyang.top

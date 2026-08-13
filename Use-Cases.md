@@ -1,13 +1,13 @@
 # AI Video Use Cases
 
-Discover what's possible with AI video generation — from social media content to educational courses, marketing videos to creative storytelling.
+> ⚠️ **This page has moved.** The official website now serves this content under the **[AI Video Guide](https://video.lichuanyang.top/en/learn)** (learning center), especially [7 Output Types & Complete Pipelines](https://video.lichuanyang.top/en/learn/outputs-pipelines). The corresponding wiki pages are [[Learn]], [[Learn-Tools]], [[Learn-Outputs-Pipelines]] and [[Learn-Cost-Control]].
+> 🔗 **New official page:** https://video.lichuanyang.top/en/learn
 
-> 📖 **Official page:** [AI Video Use Cases](https://video.lichuanyang.top/en/use-cases)
-> 🔗 **原文链接：** https://video.lichuanyang.top/en/use-cases
+Discover what's possible with AI video generation — from social media content to educational courses, marketing videos to creative storytelling.
 
 ## What AI Video Generators Can Do
 
-AI video generators have evolved from novelty tools into powerful production assistants. Whether you're a content creator, educator, marketer, or hobbyist, AI video generation can dramatically speed up your workflow. Here are 8 compelling use cases where AI video tools shine.
+AI video generators have evolved from novelty tools into powerful production assistants. Whether you're a content creator, educator, marketer, or hobbyist, AI video generation can dramatically speed up your workflow. Here are 8 use cases where AI video tools shine.
 
 ## Social Media Content
 
@@ -43,6 +43,6 @@ AI video generators have evolved from novelty tools into powerful production ass
 
 ## Official Resources
 
-- Official page: https://video.lichuanyang.top/en/use-cases
+- Official page: https://video.lichuanyang.top/en/learn
 - GitHub repository: https://github.com/lcy362/agnes-video-generator
 - Official site: https://video.lichuanyang.top

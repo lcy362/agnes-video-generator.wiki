@@ -1,9 +1,9 @@
 # AI Digital Anchor / Presenter: Free AI Avatar Video Creator
 
-Create professional AI presenter and digital anchor videos from text — no filming, no studio, no expensive equipment needed.
+> ⚠️ **This page has moved.** The official website now serves this content at **[Digital Anchor Prompt Examples](https://video.lichuanyang.top/en/guides/prompt-examples-anchor)** and the [Narration & Subtitles guide](https://video.lichuanyang.top/en/guides/narration-subtitles). The corresponding wiki pages are [[Prompt-Examples-Anchor]] and [[Narration-Subtitles]].
+> 🔗 **New official page:** https://video.lichuanyang.top/en/guides/prompt-examples-anchor
 
-> 📖 **Official page:** [AI Digital Anchor / Presenter: Free AI Avatar Video Creator](https://video.lichuanyang.top/en/ai-presenter)
-> 🔗 **原文链接：** https://video.lichuanyang.top/en/ai-presenter
+Create professional AI presenter and digital anchor videos from text — no filming, no studio, no expensive equipment needed.
 
 ## Introduction
 
@@ -29,50 +29,32 @@ Combine anchor segments with scene visuals for dynamic presentations. The anchor
 
 ## Use Cases for AI Digital Anchor Videos
 
-**News and Announcements**
+**News and Announcements** — Create daily news summaries, product announcements, or company updates with a consistent AI anchor.
 
-Create daily news summaries, product announcements, or company updates with a consistent AI anchor. No need to train on-camera talent or book studio time.
+**Online Course Lectures** — Transform lesson scripts into engaging video lectures with a professional AI presenter.
 
-**Online Course Lectures**
+**YouTube Channel Content** — Launch a faceless YouTube channel using AI anchors. Perfect for commentary, educational content, news analysis, and thought leadership.
 
-Transform lesson scripts into engaging video lectures with a professional AI presenter. Students get a consistent, clear, and accessible learning experience.
-
-**YouTube Channel Content**
-
-Launch a faceless YouTube channel using AI anchors. Perfect for commentary channels, educational content, news analysis, and thought leadership.
-
-**Corporate Training Videos**
-
-Create standardized training content with a consistent AI presenter across all modules. Easy to update and maintain without re-filming.
+**Corporate Training Videos** — Create standardized training content with a consistent AI presenter across all modules.
 
 ## How to Create an AI Digital Anchor Video
 
-**Write Your Script**
+**Write Your Script** — Prepare the text you want your AI anchor to deliver. The AI will convert this into natural-sounding narration.
 
-Prepare the text you want your AI anchor to deliver. This can be a news script, lecture content, product description, or any presenter-led material. The AI will convert this into natural-sounding narration.
+**Choose or Generate Your Anchor** — Select an AI-generated digital avatar or upload a reference image.
 
-**Choose or Generate Your Anchor**
+**Configure Narration and Subtitles** — Choose TTS voice options, enable auto-subtitles with word-level timing, and customize subtitle appearance.
 
-Select an AI-generated digital avatar or upload a reference image. The AI anchor will be rendered with lifelike motion, synchronized lip movements, and appropriate expressions.
+**Generate and Review** — Click generate and the AI creates your complete anchor video.
 
-**Configure Narration and Subtitles**
-
-Choose from available TTS voice options to match the tone of your content. Enable auto-subtitles with word-level timing for accessibility. Customize subtitle appearance to match your brand.
-
-**Generate and Review**
-
-Click generate and watch as the AI creates your complete anchor video. The output includes the animated anchor, synchronized narration, and timed subtitles in a single video file.
-
-**Download and Publish**
-
-Download the final video and publish directly to YouTube, social media, or your website. The complete AI anchor video is ready for distribution with no additional editing.
+**Download and Publish** — Download the final video and publish directly to YouTube, social media, or your website.
 
 ## Conclusion
 
-AI digital anchor technology eliminates the traditional barriers to video production. With Agnes Video Generator's free Digital Anchor mode, anyone can create professional presenter videos from text alone — no camera, no studio, no budget, no high-end GPU required. Whether you're creating daily news content, online courses, or corporate training materials, AI anchors make video production as simple as writing a script.
+AI digital anchor technology eliminates the traditional barriers to video production. With Agnes Video Generator's free Digital Anchor mode, anyone can create professional presenter videos from text alone — no camera, no studio, no budget, no high-end GPU required.
 
 ## Official Resources
 
-- Official page: https://video.lichuanyang.top/en/ai-presenter
+- Official page: https://video.lichuanyang.top/en/guides/prompt-examples-anchor
 - GitHub repository: https://github.com/lcy362/agnes-video-generator
 - Official site: https://video.lichuanyang.top

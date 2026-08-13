@@ -1,9 +1,9 @@
 # How to Make AI Story Videos
 
-Create compelling multi-scene story videos with AI narration and subtitles — a complete guide to AI-powered visual storytelling.
+> ⚠️ **This page has moved.** The official website now serves this content under **[Creative Video Prompt Examples](https://video.lichuanyang.top/en/guides/prompt-examples-creative)** and the [Prompt Tips guide](https://video.lichuanyang.top/en/guides/prompt-tips). The corresponding wiki pages are [[Prompt-Examples-Creative]] and [[Guide-Prompt-Tips]].
+> 🔗 **New official page:** https://video.lichuanyang.top/en/guides/prompt-examples-creative
 
-> 📖 **Official page:** [How to Make AI Story Videos](https://video.lichuanyang.top/en/how-to-make-story-video)
-> 🔗 **原文链接：** https://video.lichuanyang.top/en/how-to-make-story-video
+Create compelling multi-scene story videos with AI narration and subtitles — a complete guide to AI-powered visual storytelling.
 
 ## Plan Your Story Concept
 
@@ -39,6 +39,6 @@ The AI concatenates all scenes with narration and subtitles into a single cohesi
 
 ## Official Resources
 
-- Official page: https://video.lichuanyang.top/en/how-to-make-story-video
+- Official page: https://video.lichuanyang.top/en/guides/prompt-examples-creative
 - GitHub repository: https://github.com/lcy362/agnes-video-generator
 - Official site: https://video.lichuanyang.top

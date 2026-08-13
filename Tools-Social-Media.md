@@ -1,11 +1,11 @@
 # AI Video for Social Media
 
+> ⚠️ **This page has moved.** The official website now serves this content at **[7 Output Types & Complete Pipelines](https://video.lichuanyang.top/en/learn/outputs-pipelines)**. The corresponding wiki page is [[Learn-Outputs-Pipelines]].
+> 🔗 **New official page:** https://video.lichuanyang.top/en/learn/outputs-pipelines
+
 How to create scroll-stopping AI videos for TikTok, YouTube Shorts, and Instagram Reels — completely free.
 
-> 📖 **Official page:** [AI Video for Social Media](https://video.lichuanyang.top/en/tools/social-media)
-> 🔗 **原文链接：** https://video.lichuanyang.top/en/tools/social-media
-
-Short-form video dominates social media. But creating engaging videos consistently is time-consuming and often requires filming, editing skills, and expensive software. AI video generation changes the game — you can produce unique, eye-catching videos from text descriptions in minutes. Here's how to use Agnes Video Generator for each major platform.
+Short-form video dominates social media. But creating engaging videos consistently is time-consuming and often requires filming, editing skills, and expensive software. AI video generation changes the game — you can produce unique, eye-catching videos from text descriptions in minutes.
 
 ## TikTok
 
@@ -34,20 +34,12 @@ Instagram Reels thrive on aesthetic content. AI video generation produces visual
 - Add Instagram-style text overlays in post
 - Generate content that matches your brand's visual identity
 
-## Social Media Video Workflow
-
-1. Identify trending topics or content themes for your niche.
-2. Write a concise, vivid video prompt (1-3 sentences).
-3. Generate the video in Simple Video mode for quick clips.
-4. Add platform-appropriate music and final edits.
-5. Post with optimized hashtags and captions.
-
 ## Conclusion
 
 AI video generation makes consistent social media content creation possible without a production team. With Agnes Video Generator being completely free and requiring no high-end GPU, you can experiment endlessly to find the perfect style for your brand and audience.
 
 ## Official Resources
 
-- Official page: https://video.lichuanyang.top/en/tools/social-media
+- Official page: https://video.lichuanyang.top/en/learn/outputs-pipelines
 - GitHub repository: https://github.com/lcy362/agnes-video-generator
 - Official site: https://video.lichuanyang.top

@@ -1,9 +1,9 @@
 # Agnes Model API Guide
 
-Call the Agnes video model directly via HTTP — no third-party tools, complete Python examples included.
+> ⚠️ **This page has moved.** The official website now serves this content at **[Video Generation API](https://video.lichuanyang.top/en/api-docs)**. The corresponding wiki page is [[API-Docs]].
+> 🔗 **New official page:** https://video.lichuanyang.top/en/api-docs
 
-> 📖 **Official page:** [Agnes Model API Guide](https://video.lichuanyang.top/en/guides/api-call)
-> 🔗 **原文链接：** https://video.lichuanyang.top/en/guides/api-call
+Call the Agnes video model directly via HTTP — no third-party tools, complete Python examples included.
 
 ## Prerequisites
 
@@ -14,9 +14,10 @@ Before calling the API, you need:
 
 ## API Endpoint
 
+The Agnes open API base URL is `https://apihub.agnes-ai.com`. The standard flow: a POST to create a task, then polling until done, then reading `video_url` from the response.
+
 ```
-POST
-https://api.agnes-ai.com/v1/video/generate
+POST https://apihub.agnes-ai.com/v1/videos
 ```
 
 ## Authentication
@@ -24,66 +25,39 @@ https://api.agnes-ai.com/v1/video/generate
 All API requests require Bearer Token authentication in the header:
 
 ```
-// Authorization header
 Authorization: Bearer YOUR_API_KEY
 ```
-
-## Request Body
-
-Send a POST request with the following JSON parameters:
-
-```json
-{
-  "prompt": "A cat walking through a neon-lit Tokyo alley",
-  "duration": 5,
-  "resolution": "1080p",
-  "style": "cinematic",
-  "narration": true,
-  "narration_lang": "en",
-  "subtitles": true
-}
-```
-
-## Parameter Reference
-
-| Parameter | Type | Required | Description |
-|-----------|------|----------|-------------|
-| prompt | string | Yes | Video description text (English or Chinese), recommended 20–200 chars |
-| duration | number | No | Video duration in seconds, default 5, range 3–30 |
-| resolution | string | No | Resolution: 720p / 1080p, default 1080p |
-| style | string | No | Video style: cinematic / anime / realistic / abstract |
-| narration | boolean | No | Generate AI narration, default false |
-| narration_lang | string | No | Narration language: zh / en / ja / ko etc., requires narration=true |
-| subtitles | boolean | No | Generate subtitles, default false |
 
 ## Complete Python Example
 
 A complete Python example — submit task, poll status, get video:
 
 ```python
-import requests
+import requests, time
 
-API_KEY = "your_api_key_here"
-url = "https://api.agnes-ai.com/v1/video/generate"
+API_KEY = "your-api-key"   # get it free at platform.agnes-ai.com
+BASE = "https://apihub.agnes-ai.com"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
-payload = {
-    "prompt": "A drone shot of a mountain lake at sunrise",
-    "duration": 8,
-    "resolution": "1080p",
-}
+resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
+    "model": "agnes-video-v2.0",
+    "prompt": "A white fox walking in a misty bamboo grove at dawn",
+    "width": 1152, "height": 768,   # 16:9
+    "num_frames": 121,              # ~5s @24fps
+    "frame_rate": 24,
+})
+resp.raise_for_status()
+video_id = resp.json().get("video_id") or resp.json().get("task_id")
 
-resp = requests.post(url, json=payload, headers=headers)
-task = resp.json()
-print(f"Task ID: {task['task_id']}")
-
-# Poll for result
-status = requests.get(
-    f"https://api.agnes-ai.com/v1/video/status/{task['task_id']}",
-    headers=headers
-)
-print(status.json()['video_url'] if status.json().get('video_url')
-      else "Still generating...")
+# Poll the task until done
+while True:
+    r = requests.get(f"{BASE}/agnesapi", headers=headers,
+                     params={"video_id": video_id}).json()
+    if r["status"] == "completed":
+        print("Video URL:", r["video_url"]); break
+    if r["status"] == "failed":
+        raise RuntimeError(r.get("error", "generation failed"))
+    time.sleep(30)
 ```
 
 ## Don't Want to Write Code?
@@ -92,6 +66,6 @@ All of the API calls above — authentication, parameter assembly, status pollin
 
 ## Official Resources
 
-- Official page: https://video.lichuanyang.top/en/guides/api-call
+- Official page: https://video.lichuanyang.top/en/api-docs
 - GitHub repo: https://github.com/lcy362/agnes-video-generator
 - Official site: https://video.lichuanyang.top

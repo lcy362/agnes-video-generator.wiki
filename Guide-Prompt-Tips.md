@@ -1,66 +1,62 @@
-# Agnes Model Prompt Engineering
+# How to Write Prompts for the Five Modes
 
-5 core techniques for writing better video prompts — from beginner to pro, make AI understand your vision.
+Text-to-video, creative long video, manuscript video, poetry video and digital anchor — how to prompt each one.
 
-> 📖 **Official page:** [Agnes Model Prompt Engineering](https://video.lichuanyang.top/en/guides/prompt-tips)
+> 📖 **Official page:** [How to Write Prompts for the Five Modes](https://video.lichuanyang.top/en/guides/prompt-tips)
 > 🔗 **原文链接：** https://video.lichuanyang.top/en/guides/prompt-tips
 
-## Core Principle
+Before you write, decide which mode you want: text-to-video (a single description, optionally with a reference image to lock the subject), creative long video (a storyline plus a scene list), manuscript video (a whole article auto-split), poetry video (a poem split line by line) or the digital anchor (a reference portrait plus a voiceover script; narration and subtitles are generated automatically — see the "Narration & Subtitles" guide). Each mode asks for a different emphasis in the prompt. All modes share the same limits: roughly 16 requests per minute, up to 720p, and a maximum of 20 seconds per clip.
 
-The essence of video prompting: clearly tell the model what you want to see, what's happening, and what mood you want. Unlike text generation, video prompts must describe visual content, camera movement, and temporal change. The following 5 tips go from easy to advanced.
+## Five modes, five approaches
 
-## #1 Scene First — describe the setting before the subject
+Let the mode decide the focus; then add the general tips below.
 
-The model needs spatial context first. Start with the environment (location, lighting, atmosphere), then the subject and action. A good prompt reads like the first line of a storyboard.
+| Mode | What to write | Try an example |
+| --- | --- | --- |
+| **Text-to-video (single description)** | Describe the shot in one paragraph: subject, action, scene, light. Write as if narrating a line of voiceover — every phrase you type should be drawable. To lock the subject, attach a reference image (image-to-video). | Example: simple text-to-video |
+| **Creative long video (multi-shot)** | Write a one-line story idea, then a scene-by-scene shot list: time, who, what, mood. The model renders each scene and stitches them into a long clip, great for stories and explainers. | Example: creative long video |
+| **Manuscript long video** | Paste a whole article or script: AI splits it by reading duration, generates visuals per segment, then unifies narration and subtitles before stitching. Ideal for explainers and course content. | Example: manuscript long video |
+| **Poetry video** | Paste a poem, AI splits it line by line: the original verse becomes narration and subtitles, visuals are generated per line, then stitched into an atmospheric short. Great for classical poetry and mood animation. | Example: poetry video |
+| **Digital anchor** | Reference portrait + a voiceover script. The image decides the look, the script decides the tone; narration and subtitles come automatically. Ideal for talking-head reviews, tutorials and intros. | Example: digital anchor |
 
-- **Good:** A misty bamboo forest at dawn, soft golden light filtering through the leaves. A white fox walks slowly along a moss-covered stone path, occasionally looking back.
-- **Bad:** A white fox walking in a forest.
+## General prompting tips
 
-## #2 Action Specificity — use verbs, not adjectives
+**Be concrete**
 
-The model understands specific actions far better than abstract adjectives. Instead of "dancing gracefully", say "spins on her toes, skirt flaring outward". Every action should be something you could draw frame by frame.
+Turn a vague idea into something visible. Instead of "a beautiful girl", say "a girl in a red dress running on tiptoe across a rainy platform". If it can't be drawn, it won't be rendered well.
 
-- **Good:** A woman in a red dress spins on her toes, arms extended. Her skirt flares outward. She pauses mid-spin, hair cascading over her shoulder.
-- **Bad:** A woman gracefully dancing in a red dress.
+**One shot per sentence**
 
-## #3 Camera Movement — tell the model what the camera is doing
+Use periods and semicolons to break your prompt into shots and beats, one action per sentence. Don't jam a whole story into a single action phrase.
 
-The Agnes model supports camera movement descriptions. Add camera instructions (drone shot, close-up, tracking shot) at the beginning or end of your prompt.
+**Describe light, camera and depth**
 
-- **Good:** Drone shot: flying low over a turquoise ocean, gradually ascending to reveal a small tropical island with white sand beaches.
-- **Bad:** A tropical island with an ocean.
+Say the light source, contrast, depth of field and camera angle, e.g., warm backlight, shallow depth of field, dutch angle. If light and angles work, the frame looks instantly better.
 
-## #4 Temporal Sequence — use punctuation to describe time progression
+**Set the style in the first line**
 
-For videos over 10 seconds, use periods or semicolons to separate events happening at different times. The model processes them in order.
+Open with one sentence that fixes the whole look, for example cyberpunk neon or ink-painting. Once the style is locked, later shots keep the vibe.
 
-- **Good:** Sunset over a city skyline. Lights begin to flicker on in office windows. The sky transitions from orange to deep purple. Stars appear one by one.
-- **Bad:** City at sunset with lights turning on.
+## Common pitfalls
 
-## #5 Negative Prompts — tell the model what NOT to include
+- **Too many shots in one prompt** — Explosion + car chase + romance packed into a single sentence makes the model grab one randomly. Write one shot at a time; use creative mode for the rest.
+- **Adjectives instead of pictures** — "Beautiful", "epic", "cool" are reviews, not directions. Translate them into light, framing, action and composition so the model can shoot them.
+- **Ignoring subject consistency** — If a character keeps changing look across shots, you likely forgot to describe the main subject. Give a reference image or repeat key identity details to anchor them.
 
-If the model repeatedly generates unwanted elements (text, watermarks, specific colors), use "avoid:" or "negative:" at the end of your prompt.
+## Try one line in the Demo
 
-- **Good:** A sleek modern living room with large windows. Natural lighting, warm tones. Avoid: text, logos, watermarks, dark shadows.
-- **Bad:** A nice modern living room.
+Write one prompt following the tips, paste it into the [online demo](https://video.lichuanyang.top/en/demo) and it will be ready to render. Free.
 
-## Common Mistakes
+## Prompt Examples
 
-**Too short**
-"A video of a cat" — the model lacks context, output is random. Include at minimum: setting, action, and atmosphere.
-
-**Too abstract**
-"Show the eternity and sorrow of love" — models can't understand abstract concepts. Convert to concrete imagery: "Two people embrace on a rainy train platform as the train slowly pulls away."
-
-**Mixed languages**
-"A cat running in the park" mixed with other languages — mixing languages can cause semantic conflicts. Use all one language.
-
-## Don't Want to Craft Prompts by Hand?
-
-Agnes Video Generator comes with battle-tested prompt templates. You don't need to memorize any techniques — just pick a style, describe your scene, and it auto-assembles a high-quality video prompt. It is the best way to create videos with the Agnes model.
+- [Simple Video Prompt Examples](https://video.lichuanyang.top/en/guides/prompt-examples-simple)
+- [Creative Video Prompt Examples](https://video.lichuanyang.top/en/guides/prompt-examples-creative)
+- [Manuscript Video Examples](https://video.lichuanyang.top/en/guides/prompt-examples-manuscript)
+- [Poetry Video Examples](https://video.lichuanyang.top/en/guides/prompt-examples-poetry)
+- [Digital Anchor Prompt Examples](https://video.lichuanyang.top/en/guides/prompt-examples-anchor)
 
 ## Official Resources
 
 - Official page: https://video.lichuanyang.top/en/guides/prompt-tips
-- GitHub repo: https://github.com/lcy362/agnes-video-generator
+- GitHub repository: https://github.com/lcy362/agnes-video-generator
 - Official site: https://video.lichuanyang.top

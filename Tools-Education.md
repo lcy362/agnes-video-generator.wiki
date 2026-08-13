@@ -1,55 +1,35 @@
 # AI Video for Education
 
-How educators and course creators can use AI video generation to create engaging educational content at zero cost.
+> ⚠️ **This page has moved.** The official website now serves this content at **[7 Output Types & Complete Pipelines](https://video.lichuanyang.top/en/learn/outputs-pipelines)**. The corresponding wiki page is [[Learn-Outputs-Pipelines]].
+> 🔗 **New official page:** https://video.lichuanyang.top/en/learn/outputs-pipelines
 
-> 📖 **Official page:** [AI Video for Education](https://video.lichuanyang.top/en/tools/education)
-> 🔗 **原文链接：** https://video.lichuanyang.top/en/tools/education
+How educators and course creators can use AI video generation to create engaging educational content at zero cost.
 
 Video is one of the most effective mediums for education. Studies consistently show that visual content improves retention and engagement. But creating educational videos traditionally requires recording equipment, editing software, and significant time. As Agnes AI founder Bruce Yang said: "So that everyone knows how to create more with AI." AI video generation eliminates these barriers, enabling anyone to produce professional educational content from text.
 
 ## Benefits of Using AI Video in Education
 
-### Save Production Time
+**Save Production Time** — Turn a lesson plan or textbook chapter into a narrated video in minutes, not hours. No filming, no editing software, no microphone setup required.
 
-Turn a lesson plan or textbook chapter into a narrated video in minutes, not hours. No filming, no editing software, no microphone setup required.
+**Consistent Quality** — Every video has the same professional standard — clear narration, synchronized subtitles, and consistent visual style.
 
-### Consistent Quality
+**Multi-Language Support** — Create educational content in multiple languages. Agnes Video Generator's 22-language interface and TTS support make it easy to reach students worldwide.
 
-Every video has the same professional standard — clear narration, synchronized subtitles, and consistent visual style. No more varying audio quality or lighting issues.
+**Rapid Content Updates** — Need to update a lesson? Simply modify the text and regenerate. No re-recording, no re-editing.
 
-### Multi-Language Support
+**Accessibility Built-In** — Auto-generated subtitles ensure your content is accessible to hearing-impaired students and non-native speakers.
 
-Create educational content in multiple languages. Agnes Video Generator's 7-language interface and TTS support make it easy to reach students worldwide.
-
-### Rapid Content Updates
-
-Need to update a lesson? Simply modify the text and regenerate. No re-recording, no re-editing. Your video content stays current with minimal effort.
-
-### Accessibility Built-In
-
-Auto-generated subtitles ensure your content is accessible to hearing-impaired students and non-native speakers. Word-level timing makes it easy to follow along.
-
-### Zero Cost
-
-Educational budgets are often tight. Agnes Video Generator is completely free — no per-video charges, no subscription fees, no credit limits. No high-end GPU needed — everything runs in the cloud. Create as many educational videos as you need.
+**Zero Cost** — Educational budgets are often tight. Agnes Video Generator is completely free — no per-video charges, no subscription fees, no credit limits. No high-end GPU needed.
 
 ## Use Cases in Education
 
-### Online Course Videos
+**Online Course Videos** — Transform your course outline into a series of narrated video lectures.
 
-Transform your course outline into a series of narrated video lectures. Each module becomes a visual, engaging learning experience.
+**Lesson Summaries** — Create quick video summaries of key concepts for student review.
 
-### Lesson Summaries
+**Student Project Demonstrations** — Students can create presentations and project demonstrations without video editing skills.
 
-Create quick video summaries of key concepts for student review. Visual reinforcement helps with retention and exam preparation.
-
-### Student Project Demonstrations
-
-Students can use AI video generation to create presentations and project demonstrations without needing video editing skills.
-
-### Language Learning Content
-
-Generate visual scenarios with narration in the target language. Combine with subtitles for a multi-sensory learning experience.
+**Language Learning Content** — Generate visual scenarios with narration in the target language.
 
 ## Conclusion
 
@@ -57,6 +37,6 @@ AI video generation is transforming education by making professional video conte
 
 ## Official Resources
 
-- Official page: https://video.lichuanyang.top/en/tools/education
+- Official page: https://video.lichuanyang.top/en/learn/outputs-pipelines
 - GitHub repository: https://github.com/lcy362/agnes-video-generator
 - Official site: https://video.lichuanyang.top

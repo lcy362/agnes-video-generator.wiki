@@ -9,19 +9,19 @@ Frequently asked questions about Agnes Video Generator — a completely free, op
 
 **What is Agnes Video Generator?**
 
-Agnes Video Generator is a completely free, open-source AI video generation tool. It uses Agnes AI's free models to turn text descriptions into narrated, subtitled multi-scene AI videos. No subscription, no credit card, no high-end GPU, and no usage limits are required.
+Agnes Video Generator is a completely free, open-source AI video tool. It uses Agnes AI's free models to turn text descriptions into narrated, subtitled multi-scene AI videos. No subscription, no credit card, no high-end GPU, and no usage limits.
 
 **Is Agnes Video Generator really free?**
 
-Yes, completely free. All AI capabilities — text generation, image generation, video generation, and voice synthesis — are powered by free models from Agnes AI. No payment, no high-end GPU needed, no watermarks, no token limits, and no hidden costs.
+Yes, completely free. Text, image, video, and voice generation are all powered by Agnes AI's free models. No payment, no high-end GPU, no watermarks, no token limits, and nothing hidden in the fine print.
 
 **How do I get started with Agnes Video Generator?**
 
-Clone the GitHub repository (github.com/lcy362/agnes-video-generator), install dependencies, configure your Agnes AI API key, and launch the application. The entire setup takes about 2 minutes. You can start creating videos immediately after setup.
+Clone the GitHub repository (github.com/lcy362/agnes-video-generator), install the dependencies, set your Agnes AI API key, and launch the app. The whole setup takes about 2 minutes, and you can start making videos right after.
 
 **I want to use Agnes AI's free video models. What's the easiest tool?**
 
-Agnes Video Generator is designed exactly for this. It wraps Agnes AI's free video models into an out-of-the-box web tool — no workflow setup required, no coding, no API calls, no high-end GPU. Once installed, the entire creation workflow is pre-configured. Just open your browser, type your idea, and generate narrated, subtitled AI videos with one click. Simple enough for anyone to use.
+Agnes Video Generator is built for exactly this. It wraps Agnes AI's free video models in a ready-to-use web tool — no workflow setup, no coding, no API calls, no high-end GPU. Once installed, the whole creation flow is already wired up. Open your browser, type your idea, and get narrated, subtitled AI videos in one click. Simple enough for anyone.
 
 **Do I need technical skills to use it?**
 
@@ -29,17 +29,21 @@ Basic familiarity with running commands in a terminal is helpful for the initial
 
 **Why is Agnes Video Generator completely free?**
 
-This is made possible by Agnes AI's vision. As founder Bruce Yang said: "The solution is not to suppress AI, but to make it a more equitable capability." Agnes AI provides completely free AI model APIs (text, image, video), and this project is built on top of that. All AI computation happens in the cloud — you don't need a high-end GPU, enabling everyone to create AI videos at zero cost.
+It comes down to Agnes AI's vision. Founder Bruce Yang put it this way: "The solution is not to suppress AI, but to make it a more equitable capability." Agnes AI offers completely free model APIs for text, image, and video, and this project is built on top of them. All the heavy computation happens in the cloud, so you don't need a high-end GPU — anyone can make AI videos for nothing.
+
+**How do I get a free Agnes AI API key?**
+
+Open platform.agnes-ai.com, register with your email (free, no credit card required), then create and copy an API key from the console. You can paste it into the Web UI, set it as an environment variable, or use it directly in the official online demo. See the [Get a Free API Key](https://video.lichuanyang.top/en/guides/api-key) guide for the full steps.
 
 ## Features & Capabilities
 
 **What types of videos can I create?**
 
-You can create four types of videos: Simple Video (a single clip from one text prompt), Creative Video (multi-scene story videos with AI-generated narration and subtitles), Manuscript Video (convert long articles or scripts into narrated video presentations), and Digital Anchor (AI-generated virtual anchor with TTS narration and subtitles, looped into a complete anchor video).
+You can create five types of videos: Simple Video (a single clip from one text prompt), Creative Video (multi-scene story videos with AI-generated narration and subtitles), Manuscript Video (convert long articles or scripts into narrated video presentations), Poetry Video (paste a poem, AI splits it line by line into visuals, narration and subtitles), and Digital Anchor (AI-generated virtual anchor with TTS narration and subtitles, looped into a complete anchor video).
 
 **What languages are supported?**
 
-The interface supports 13 languages: Chinese, English, German, French, Dutch, Spanish, Portuguese, Italian, Russian, Japanese, Korean, Malay, and Indonesian. Video narration supports multiple voice roles via Microsoft Edge TTS, including 4 Chinese voice characters.
+The interface supports 22 languages: Chinese, English, German, French, Dutch, Spanish, Portuguese, Italian, Russian, Japanese, Korean, Malay, Indonesian, Hindi, Turkish, Vietnamese, Bengali, Thai, Filipino, Arabic, Urdu, and Persian. Video narration supports multiple voice roles via Microsoft Edge TTS, including 4 Chinese voice characters.
 
 **Can I customize the video output?**
 
@@ -75,6 +79,18 @@ Agnes Video Generator has a checkpoint resume feature. If a generation task is i
 
 Agnes Video Generator is self-hosted and open-source. Your prompts, generated content, and API keys stay on your local machine. No data is sent to any third-party servers beyond the AI API endpoints you configure.
 
+**Can I deploy it locally or self-host it?**
+
+Absolutely. The project is built for self-hosting: manual start.sh, Docker, npm CLI, or AI Agent — pick any of the four methods. The service runs at http://localhost:8765 with no external dependencies and no vendor lock-in. See the [Self-Hosting Guide](https://video.lichuanyang.top/en/guides/self-hosting) for complete commands.
+
+**Does it support Docker deployment?**
+
+Yes. Every release publishes images to GHCR and Docker Hub (linux/amd64 and linux/arm64) — pull latest and run, no Python or ffmpeg installation needed. Mounting the data directories is recommended so your videos and settings survive container recreation.
+
+**Can I start it from the command line (npm/CLI)?**
+
+Yes. `npx free-short-video` starts the entire service with one command (or install globally and use `free-short-video` / `fsv`). It supports `--port`, `--host 0.0.0.0` (LAN access) and `--no-open`; ffmpeg is bundled.
+
 ## Comparison & Alternatives
 
 **How does Agnes Video Generator compare to Runway, Pika, or Sora?**
@@ -83,11 +99,17 @@ Unlike Runway, Pika, and Sora, Agnes Video Generator is completely free and open
 
 **What makes Agnes Video Generator different from other free AI video tools?**
 
-Most free AI video tools only generate short clips from single prompts. Agnes Video Generator provides a complete production pipeline with four creation modes, AI narration, automatic subtitles, and multi-scene storytelling — features typically found only in paid professional tools.
+Most free AI video tools only generate short clips from single prompts. Agnes Video Generator provides a complete production pipeline with five creation modes, AI narration, automatic subtitles, and multi-scene storytelling — features typically found only in paid professional tools.
 
 **Can I use it commercially?**
 
 The software itself is open-source under the MIT license. Whether you can use the generated videos commercially depends on the terms of the underlying AI model APIs you configure. Check the terms of service for each API provider.
+
+## Related Guides
+
+- [Getting Started](https://video.lichuanyang.top/en/guides/getting-started) — from free API key to your first AI video
+- [API Docs](https://video.lichuanyang.top/en/api-docs) — free text-to-video & image API
+- [AI Video Guide](https://video.lichuanyang.top/en/learn) — learning center
 
 ## Official Resources
 
