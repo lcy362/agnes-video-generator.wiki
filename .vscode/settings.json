@@ -1,0 +1,9 @@
+{
+  // 文件树折叠：把 22 种语言的变体文件折叠到主文档下
+  // 例：AI-Presenter.ar.md ~ AI-Presenter.ur.md 全部收进 AI-Presenter.md
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.expand": false,
+  "explorer.fileNesting.patterns": {
+    "*.md": "$(basename).*.md"
+  }
+}
