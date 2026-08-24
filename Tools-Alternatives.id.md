@@ -6,7 +6,7 @@
 
 # Alternatif Pembuat Video AI Gratis Terbaik
 
-Perbandingan horizontal tools video generation AI 2026: dari gratis sepenuhnya sampai berbayar premium, bantu kamu temukan yang cocok. Sekalian lihat gimana memaksimalkan model video gratis Agnes AI.
+Perbandingan lengkap tools pembuat video AI 2026 — temukan yang paling cocok, dari gratis total sampai premium berbayar.
 
 Pilihan untuk bikin video AI bertambah banyak dalam dua tahun ini. Dari Sora OpenAI sampai Runway, Pika, Kling, HeyGen, puluhan tools semua bilang bisa ubah teks jadi video. Mana yang cocok buat kamu? Mana yang beneran gratis? Agnes Video Generator adalah satu-satunya proyek yang membungkus model video gratis Agnes AI menjadi tools open source sederhana. Perbandingan di bawah menjelaskan perbedaan kuncinya.
 

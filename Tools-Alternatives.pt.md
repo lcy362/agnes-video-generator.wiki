@@ -6,7 +6,7 @@
 
 # Melhores alternativas de gerador de vídeo IA grátis
 
-Comparação horizontal de ferramentas de geração de vídeo de IA em 2026: de totalmente gratuitas a premium pagas, para ajudá-lo a encontrar a certa. A propósito, veja como usar o modelo de vídeo gratuito Agnes AI ao extremo.
+Comparativo completo de ferramentas de geração de vídeo IA em 2026 — encontre a ideal para você, de totalmente grátis a premium.
 
 As opções para fazer vídeos de IA aumentaram repentinamente nos últimos dois anos. Desde o Sora da OpenAI até Runway, Pika, Kling e HeyGen, dezenas de ferramentas dizem que podem transformar texto em vídeo. Qual é o mais adequado para você? Quais são realmente gratuitos? O Agnes Video Generator é o único projeto que encapsula o modelo de vídeo gratuito da Agnes AI em uma ferramenta simples de código aberto. A comparação a seguir esclarece as principais diferenças para você.
 

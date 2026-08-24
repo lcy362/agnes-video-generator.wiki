@@ -6,7 +6,7 @@
 
 # Alternatif Penjana Video AI Percuma Terbaik
 
-Perbandingan mendatar alat penjanaan video AI 2026: daripada percuma sepenuhnya sehinggalah berbayar premium, bantu anda cari yang sesuai. Sambil itu tengok macam mana nak manfaatkan model video percuma Agnes AI sehingga maksimum.
+Perbandingan menyeluruh alat penjanaan video AI 2026 — cari yang terbaik untuk keperluan anda, dari percuma sepenuhnya hingga premium.
 
 Pilihan untuk buat video AI bertambah banyak dalam dua tahun ini. Daripada Sora OpenAI sehinggalah Runway, Pika, Kling, HeyGen, berpuluh alat semua kata boleh ubah teks jadi video. Mana satu sesuai untuk anda? Mana satu yang betul-betul percuma? Agnes Video Generator ialah satu-satunya projek yang membungkus model video percuma Agnes AI menjadi alat sumber terbuka yang ringkas. Perbandingan di bawah menjelaskan perbezaan utama.
 

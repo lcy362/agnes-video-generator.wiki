@@ -6,7 +6,7 @@
 
 # En İyi Ücretsiz Yapay Zekâ Video Oluşturucu Alternatifleri
 
-2026'da yapay zeka video oluşturma araçlarının yatay karşılaştırması: tamamen ücretsizden ücretli gelişmiş seviyeye doğru olanı bulmanıza yardımcı olur. Bu arada, Agnes AI ücretsiz video modelini aşırı derecede nasıl kullanacağınıza bir göz atalım.
+2026 AI video oluşturma araçlarının kapsamlı karşılaştırması — tamamen ücretsizden premium'a, ihtiyacınıza en uygununu bulun.
 
 Yapay zeka videoları yapma seçenekleri son iki yılda aniden arttı. OpenAI'nin Sora'sından Runway, Pika, Kling ve HeyGen'e kadar düzinelerce araç metni videoya dönüştürebileceklerini söylüyor. Hangisi sana uygundur? Hangileri gerçekten ücretsiz? Agnes Video Generator, Agnes AI ücretsiz Video modelini basit bir açık kaynak aracı olarak kapsüllendiren tek projedir. Aşağıdaki karşılaştırma sizin için temel farklılıkları açıklığa kavuşturur.
 

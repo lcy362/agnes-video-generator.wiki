@@ -5,7 +5,7 @@
 
 In 2026, there are so many AI video generation tools that beginners don't know where to start. This series of three in-depth articles covers selection, output types, and costs all at once.
 
-> 📝 **Author's note: ** This series is written by the author of Agnes Video Generator based on hands-on practice, with conclusions cross-referenced against arXiv papers and authoritative sources like the Stanford AI Index. Content is continuously updated as models evolve, and each page includes references and authoritative sources at the bottom.
+> 📝 **Author's note: ** This series is written by the author of Agnes Video Generator based on hands-on practice, with conclusions cross-referenced against arXiv papers and authoritative sources like the Stanford AI Index. Content is continuously updated as models evolve, and each page includes page-specific references at the bottom.
 
 > 📖 **Official page:** [Introducción a la generación de vídeo con IA](https://video.lichuanyang.top/es/learn)
 > 🔗 **原文链接：** https://video.lichuanyang.top/es/learn

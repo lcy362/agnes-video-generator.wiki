@@ -9,7 +9,7 @@
 
 你大概也遇到过这种情况：搜「AI 视频生成工具」，跳出可灵、即梦、Sora、Runway、Wan2.1、HunyuanVideo、CogVideoX、LTX-Video……名字一大堆，到底哪个适合自己？本文面向刚入门的新手与预算有限的中小企业主，用一张 6 维矩阵把全市场切成三类，再给你选型决策树与三步实操。
 
-> 📝 **作者注：** 本文由 Agnes Video Generator 项目作者基于一手实践撰写。文中涉及的开源模型（Wan2.1、HunyuanVideo、CogVideoX、LTX-Video、SkyReels-V2 等）均有公开的 arXiv 论文与技术报告，其能力边界以官方论文与实测为准，详见各页底部「参考资料与权威来源」。
+> 📝 **作者注：** 本文由 Agnes Video Generator 项目作者基于一手实践撰写。文中涉及的开源模型（Wan2.1、HunyuanVideo、CogVideoX、LTX-Video、SkyReels-V2 等）均有公开的 arXiv 论文与技术报告，其能力边界以官方论文与实测为准，详见各页底部「参考来源」。
 
 > 📖 **Official page:** [AI 视频生成工具全景指南：从开源模型到在线平台](https://video.lichuanyang.top/zh/learn/tools)
 > 🔗 **原文链接：** https://video.lichuanyang.top/zh/learn/tools

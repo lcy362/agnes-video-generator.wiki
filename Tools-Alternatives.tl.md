@@ -6,7 +6,7 @@
 
 # Pinakamahusay na Libreng AI Video Generator Alternatives
 
-Pahalang na paghahambing ng mga tool sa pagbuo ng video ng AI noong 2026: mula sa ganap na libre hanggang sa bayad na advanced, upang matulungan kang mahanap ang tama. Sa pamamagitan ng paraan, tingnan natin kung paano gamitin ang libreng modelo ng video ng Agnes AI sa sukdulan.
+Kumpletong paghahambing ng mga tool sa paggawa ng AI video sa 2026 — hanapin ang pinakaangkop, mula sa ganap na libre hanggang premium.
 
 Ang mga pagpipilian para sa paggawa ng AI video ay biglang tumaas sa nakalipas na dalawang taon. Mula sa Sora ng OpenAI hanggang sa Runway, Pika, Kling, at HeyGen, dose-dosenang mga tool ang nagsasabing maaari nilang gawing video ang teksto. Alin ang tama para sa iyo? Alin ang talagang libre? Ang Agnes Video Generator ay ang tanging proyekto na nag-encapsulate ng libreng modelo ng Video ng Agnes AI sa isang simpleng open source na tool. Ang sumusunod na paghahambing ay linawin ang mga pangunahing pagkakaiba para sa iyo.
 

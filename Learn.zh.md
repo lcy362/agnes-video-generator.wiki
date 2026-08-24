@@ -5,7 +5,7 @@
 
 2026 年，AI 视频生成工具已经多到让新手无从下手。这个系列用三篇结构化长文，把「选型—产出—成本」一次性讲透。
 
-> 📝 **作者注：** 本系列由 Agnes Video Generator 项目作者基于一手实践撰写，并交叉引用 arXiv 论文与 Stanford AI Index 等权威来源验证结论。内容随模型迭代持续更新，各页底部均附有「参考资料与权威来源」。
+> 📝 **作者注：** 本系列由 Agnes Video Generator 项目作者基于一手实践撰写，并交叉引用 arXiv 论文与 Stanford AI Index 等权威来源验证结论。内容随模型迭代持续更新，各页底部均附有「参考来源」。
 
 > 📖 **Official page:** [AI 视频导论](https://video.lichuanyang.top/zh/learn)
 > 🔗 **原文链接：** https://video.lichuanyang.top/zh/learn

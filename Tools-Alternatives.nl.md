@@ -6,7 +6,7 @@
 
 # Beste gratis AI-videogenerator alternatieven
 
-Horizontale vergelijking van AI-videogeneratietools 2026: van volledig gratis tot betaald premium, help je de juiste te vinden. Kijk ook even hoe je het gratis videomodel van Agnes AI maximaal benut.
+Een complete vergelijking van AI-videogeneratietools in 2026 — vind de beste optie, van volledig gratis tot premium.
 
 De keuze voor AI-video is de afgelopen twee jaar enorm gegroeid. Van Sora van OpenAI tot Runway, Pika, Kling, HeyGen: tientallen tools beweren tekst in video te kunnen veranderen. Welke past bij jou? Welke zijn echt gratis? Agnes Video Generator is het enige project dat het gratis videomodel van Agnes AI verpakt in een eenvoudige open-source tool. De vergelijking hieronder zet de belangrijkste verschillen op een rij.
 
