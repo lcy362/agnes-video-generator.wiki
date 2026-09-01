@@ -76,7 +76,19 @@ Suporta. Ang long video mode ng manuskrito ay idinisenyo para sa pagproseso ng b
 
 **Ano ang mangyayari kung mabigo o maantala ang generation?**
 
-May mga breakpoint upang ipagpatuloy ang pagpasa. Kung ang gawain ng pagbuo ay naantala (pag-disconnect, pag-restart, atbp.), Ang pag-restart ay awtomatikong tatakbo mula sa nakaraang matagumpay na checkpoint, at ang pag-unlad ay hindi mawawala.
+May mga breakpoint upang ipagpatuloy ang pagpasa. Kung ang gawain ng pagbuo ay naantala (pag-disconnect, pag-restart, atbp.), Ang pag-restart ay awtomatikong tatakbo mula sa nakaraang matagumpay na checkpoint, at ang pag-unlad ay hindi mawawala. Karamihan sa mga pagkabigo ay dulot ng pansamantalang salik tulad ng pagbabago-bago ng model service, network timeout, o rate limiting. I-click muna ang "Retry Task" sa failure panel — magpapatuloy ang gawain mula sa nabigong hakbang (batay sa checkpoint) at karaniwang kusang gagaling.
+
+**Ano ang gagawin kapag nabigo ang generation?**
+
+Karamihan sa mga pagkabigo ay dulot ng pansamantalang salik tulad ng pagbabago-bago ng model service, network timeout, o rate limiting. I-click muna ang "Retry Task" sa failure panel ng app — magpapatuloy ang gawain mula sa nabigong hakbang at karaniwang kusang gagaling nang hindi na kailangang muling isumite. Kung nabigo pa rin pagkatapos ng ilang pagsubok (≥ 2), awtomatikong bubuksan ang feedback area: kopyahin ang diagnostic info sa isang click at lumaktaw sa pre-filled na GitHub Issue nang hindi na kailangang ilarawan nang mano-mano ang iyong environment.
+
+**Bakit may 401 / "invalid token" na error kahit tama ang aking API key?**
+
+Ang 401 Unauthorized o "invalid token" na tugon ay karaniwang nangangahulugang hindi tugma ang API key sa domain kung saan ipinapadala ang kahilingan — halimbawa, ang key na inisyu sa global site ay ginagamit laban sa China-domestic endpoint na api.agnes-ai.cn (o kabaliktaran). Ang mga key na inisyu para sa ibang site ay tinatanggihan kapag ipinadala sa maling domain. Simula v6.4.2, maaari nang i-bind ang bawat key sa sarili nitong access domain, at ang one-click na "Auto-detect domains" button ay sumusubok sa bawat key laban sa com / cn / cn_bak at awtomatikong pinupunan ang katumbas na domain. Sa API key panel, piliin ang domain na katumbas ng iyong key, o patakbuhin lang ang auto-detect. Ang mga global-site key ay dapat gumamit ng apihub.agnes-ai.com, o ng cn_bak fallback domain (apihub.agnes-ai.cn, na tumatanggap ng parehong domestic at global keys).
+
+**Paano kumuha ng tulong o mag-report ng isyu?**
+
+Available ang feedback sa loob ng app at sa GitHub. Kapag nabigo ang isang gawain sa app, nag-aalok ang failure panel ng mga button na "Kopyahin ang diagnostic info" at "Magbukas ng GitHub Issue", awtomatikong naglalakip ng bersyon ng app, uri ng gawain, nabigong hakbang, error message, at bilang ng mga retry upang matulungan ang mga tagapag-alaga na mabilis matukoy ang problema. Maaari mo ring bisitahin ang GitHub Issues page (github.com/lcy362/agnes-video-generator/issues) para tingnan ang mga umiiral na report o magbukas ng bago.
 
 **Pribado ba ang aking data?**
 

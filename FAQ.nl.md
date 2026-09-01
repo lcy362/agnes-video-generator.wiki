@@ -76,7 +76,19 @@ Ja. De Manuscript Videomodus is speciaal ontworpen voor batchverwerking: voer ee
 
 **Wat gebeurt er als generatie mislukt?**
 
-Er is een hervat-functie na onderbreking. Als een generatietaak wordt onderbroken (netwerkuitval, herstart en dergelijke), hervat het automatisch vanaf het laatste succesvolle checkpoint, zonder verlies van voortgang.
+Er is een hervat-functie na onderbreking. Als een generatietaak wordt onderbroken (netwerkuitval, herstart en dergelijke), hervat het automatisch vanaf het laatste succesvolle checkpoint, zonder verlies van voortgang. De meeste fouten komen door tijdelijke oorzaken zoals schommelingen in de modeldienst, netwerk-timeouts of snelheidsbeperking. Klik eerst op "Taak opnieuw proberen" in het foutpaneel — de taak hervat vanaf de mislukte stap (op basis van checkpoints) en herstelt meestal vanzelf.
+
+**Wat te doen als generatie mislukt?**
+
+De meeste fouten komen door tijdelijke oorzaken zoals schommelingen in de modeldienst, netwerk-timeouts of snelheidsbeperking. Klik eerst op "Taak opnieuw proberen" in het foutpaneel van de app — de taak hervat vanaf de mislukte stap en herstelt meestal vanzelf, zonder opnieuw in te dienen. Lukt het na meerdere pogingen (≥ 2) nog niet, dan klapt het feedbackgebied automatisch open: kopieer de diagnostische informatie met één klik en ga direct naar een vooraf ingevuld GitHub Issue, zonder je omgeving handmatig te beschrijven.
+
+**Waarom krijg ik 401- of "ongeldig token"-fouten terwijl mijn API-sleutel er correct uitziet?**
+
+Een 401 Unauthorized- of "ongeldig token"-antwoord betekent meestal dat de API-sleutel niet overeenkomt met het domein waarnaar deze wordt verzonden — bijvoorbeeld een sleutel die op de globale site is uitgegeven maar wordt gebruikt tegen het Chinese binnenlandse endpoint api.agnes-ai.cn (of omgekeerd). Sleutels die voor verschillende sites zijn uitgegeven, worden geweigerd als ze naar het verkeerde domein worden gestuurd. Sinds v6.4.2 kan elke sleutel aan zijn eigen toegangsdomein worden gebonden, en de one-click-knop "Domeinen automatisch detecteren" test elke sleutel tegen com / cn / cn_bak en vult automatisch het bijpassende domein in. Kies in het API-key-paneel het domein dat bij jouw sleutel past, of start gewoon de automatische detectie. Globale sleutels moeten apihub.agnes-ai.com of het cn_bak-fallbackdomein gebruiken (apihub.agnes-ai.cn, dat zowel binnenlandse als globale sleutels accepteert).
+
+**Hoe krijg ik hulp of meld ik een probleem?**
+
+Feedback is zowel in de app als op GitHub beschikbaar. Als een taak in de app mislukt, biedt het foutpaneel de knoppen "Diagnostische informatie kopiëren" en "GitHub-issue openen", die automatisch de app-versie, het taaktype, de mislukte stap, de foutmelding en het aantal herpogingen bijvoegen zodat beheerders het probleem snel kunnen lokaliseren. Je kunt ook de GitHub Issues-pagina (github.com/lcy362/agnes-video-generator/issues) bezoeken om bestaande meldingen te bekijken of een nieuwe te openen.
 
 **Zijn mijn gegevens privé?**
 

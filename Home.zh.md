@@ -37,9 +37,9 @@
 
 ## 🧠 AI 视频学习中心
 
-- [[Learn.zh]] — 从工具选型到成本控制，从开源模型到在线平台，三篇文章把 AI 视频生成讲透：怎么零成本起步、怎么按需选型、各工具优劣怎么比，每种方案真实要花多少钱。零基础用户和进阶玩家都能找到适合自己的路线，不用再怕选错工具白花钱。 → <https://video.lichuanyang.top/zh/learn>
-- [[Learn-Tools.zh]] — 2026 年 AI 视频生成工具怎么选？一张 6 维矩阵拆解三大阵营（开源自部署、在线免费、付费专业），附 Runway、Pika、Sora、Kling、Agnes 等代表性工具对比与上手建议，零显卡也能起步，帮你找到最适合自己的方案。 → <https://video.lichuanyang.top/zh/learn/tools>
-- [[Learn-Outputs-Pipelines.zh]] — 短剧、宣传片、古诗动画、电商带货、数字人播报、模板特效、教学视频——AI 视频的七大产出类型逐一拆解，每类配一条从文案策划、分镜脚本到渲染成片的完整制作流水线，并附实战示例与推荐工具搭配，即学即用，从零开始带你做出一支完整成片。 → <https://video.lichuanyang.top/zh/learn/outputs-pipelines>
+- [[Learn.zh]] — 从工具选型到成本控制，从开源模型到在线平台，三篇系列文章把 AI 视频生成一次讲透：怎么零成本起步、怎么按需选型、各工具优劣怎么比、每种方案真实要花多少钱，并附 2026… → <https://video.lichuanyang.top/zh/learn>
+- [[Learn-Tools.zh]] — 2026 年 AI 视频生成工具到底怎么选？一张 6 维评价矩阵拆解三大阵营：开源自部署、在线免费、付费专业，并逐项对比 Runway、Pika、Sora、Kling、Agnes… → <https://video.lichuanyang.top/zh/learn/tools>
+- [[Learn-Outputs-Pipelines.zh]] — 短剧、宣传片、古诗动画、电商带货、数字人播报、模板特效、教学视频——AI 视频的七大产出类型逐一拆解，每类都配一条从文案策划、分镜脚本到渲染成片的完整制作流水线，并附真实实战示例与推荐工具搭配，即学即用；从零开始，一步步带你做出第一支属于自… → <https://video.lichuanyang.top/zh/learn/outputs-pipelines>
 - [[Learn-Cost-Control.zh]] — AI 视频制作到底要花多少钱？本文算清三笔账：完全免费在线平台、本地开源模型、付费商业工具，附 GPU 硬件成本明细、每月用量预估和按使用量选型的对照表，覆盖从零成本试水到专业制作的全部路径，帮你用最低预算做出满意成品，理性规划，不花冤枉钱… → <https://video.lichuanyang.top/zh/learn/cost-control>
 
 ## 💬 社区

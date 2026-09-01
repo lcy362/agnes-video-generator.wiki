@@ -76,7 +76,19 @@ Destek. Uzun el yazması video modu toplu işleme için tasarlanmıştır: uzun 
 
 **Üretim başarısız olursa veya kesintiye uğrarsa ne olur?**
 
-Kırılma noktası devam ediyor. Oluşturma görevi kesintiye uğrarsa (ağın kesilmesi, yeniden başlatılması vb.), yeniden başlatma otomatik olarak önceki başarılı kontrol noktasından devam edecektir ve ilerleme kaybedilmeyecektir.
+Kırılma noktası devam ediyor. Oluşturma görevi kesintiye uğrarsa (ağın kesilmesi, yeniden başlatılması vb.), yeniden başlatma otomatik olarak önceki başarılı kontrol noktasından devam edecektir ve ilerleme kaybedilmeyecektir. Başarısızlıkların çoğu model hizmeti dalgalanmaları, ağ zaman aşımı veya hız sınırlandırma gibi geçici nedenlerden kaynaklanır. Önce hata panelindeki "Görevi Yeniden Dene" düğmesine tıklayın — görev başarısız adımdan (kontrol noktası tabanlı) devam eder ve çoğu durumda kendiliğinden düzelir.
+
+**Üretim başarısız olursa ne yapmalıyım?**
+
+Başarısızlıkların çoğu model hizmeti dalgalanmaları, ağ zaman aşımı veya hız sınırlandırma gibi geçici nedenlerden kaynaklanır. Önce uygulama içindeki hata panelinde "Görevi Yeniden Dene" düğmesine tıklayın — görev başarısız adımdan devam eder ve çoğu durumda yeniden göndermeden kendiliğinden düzelir. Birkaç denemeden (≥ 2) sonra hâlâ başarısız olursa geri bildirim alanı otomatik açılır: tanılama bilgilerini tek tıkla kopyalayıp önceden doldurulmuş bir GitHub Issue'ya geçebilirsiniz; ortamınızı elle anlatmanıza gerek yoktur.
+
+**API anahtarım doğru görünmesine rağmen neden 401 / "geçersiz jeton" hatası alıyorum?**
+
+401 Unauthorized veya "geçersiz jeton" yanıtı genellikle API anahtarının gönderildiği etki alanıyla eşleşmediği anlamına gelir — örneğin, küresel sitede verilen bir anahtarın Çin yerel uç noktası api.agnes-ai.cn için kullanılması (veya tersi). Farklı siteler için verilen anahtarlar yanlış etki alanına gönderildiğinde reddedilir. v6.4.2'den itibaren her anahtar kendi erişim etki alanına bağlanabilir; tek tıkla "Etki alanlarını otomatik algıla" düğmesi her anahtarı com / cn / cn_bak üzerinde sınar ve eşleşen etki alanını otomatik doldurur. API anahtarı panelinde anahtarınıza uyan etki alanını seçin veya otomatik algılamayı çalıştırın. Küresel site anahtarları apihub.agnes-ai.com veya cn_bak yedek etki alanını (apihub.agnes-ai.cn, hem yerel hem küresel anahtarları kabul eder) kullanmalıdır.
+
+**Nasıl yardım alırım veya sorun bildiririm?**
+
+Geri bildirim hem uygulama içinde hem de GitHub'da sağlanır. Uygulamada bir görev başarısız olduğunda, hata paneli "Tanılama bilgilerini kopyala" ve "GitHub'da Issue aç" düğmelerini sunar; uygulama sürümü, görev türü, başarısız adım, hata mesajı ve yeniden deneme sayısı otomatik eklenir, böylece geliştiriciler sorunu hızla tespit edebilir. Mevcut raporları görmek veya yeni bir Issue açmak için GitHub Issues sayfasını (github.com/lcy362/agnes-video-generator/issues) da ziyaret edebilirsiniz.
 
 **Verilerim gizli mi?**
 

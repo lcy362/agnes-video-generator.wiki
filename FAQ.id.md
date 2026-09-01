@@ -76,7 +76,19 @@ Bisa. Mode Video Naskah memang dirancang untuk pemrosesan batch: masukkan satu a
 
 **Apa yang terjadi jika proses pembuatan gagal atau terganggu?**
 
-Ada fitur resume dari titik putus. Kalau tugas generasi terganggu (putus jaringan, restart dan sejenisnya), restart akan lanjut otomatis dari checkpoint berhasil terakhir, progres tidak hilang.
+Ada fitur resume dari titik putus. Kalau tugas generasi terganggu (putus jaringan, restart dan sejenisnya), restart akan lanjut otomatis dari checkpoint berhasil terakhir, progres tidak hilang. Sebagian besar kegagalan disebabkan faktor sementara seperti gangguan layanan model, timeout jaringan, atau pembatasan laju. Klik "Coba Ulang Tugas" di panel kegagalan terlebih dahulu — tugas akan lanjut dari langkah yang gagal (berbasis checkpoint) dan biasanya pulih dengan sendirinya.
+
+**Apa yang harus saya lakukan jika generasi gagal?**
+
+Sebagian besar kegagalan disebabkan faktor sementara seperti gangguan layanan model, timeout jaringan, atau pembatasan laju. Klik "Coba Ulang Tugas" di panel kegagalan dalam aplikasi terlebih dahulu — tugas akan lanjut dari langkah yang gagal dan biasanya pulih dengan sendirinya tanpa perlu dikirim ulang. Jika masih gagal setelah beberapa kali percobaan (≥ 2), area masukan terbuka otomatis, memungkinkan Anda menyalin info diagnostik sekali klik dan melompat ke GitHub Issue yang sudah terisi sebelumnya tanpa menjelaskan lingkungan secara manual.
+
+**Mengapa muncul error 401 / "token tidak valid" padahal API key saya terlihat benar?**
+
+Respons 401 Unauthorized atau "token tidak valid" biasanya berarti Kunci API tidak cocok dengan domain yang dituju — misalnya, kunci yang diterbitkan di situs global digunakan pada endpoint domestik Tiongkok api.agnes-ai.cn (atau sebaliknya). Kunci yang diterbitkan untuk situs berbeda akan ditolak saat dikirim ke domain yang salah. Sejak v6.4.2, setiap kunci dapat diikat ke domain aksesnya sendiri, dan tombol "Deteksi domain otomatis" sekali klik menguji setiap kunci terhadap com / cn / cn_bak dan mengisi domain yang cocok secara otomatis. Di panel Kunci API, pilih domain yang cocok dengan kunci Anda, atau jalankan deteksi otomatis. Kunci situs global sebaiknya menggunakan apihub.agnes-ai.com, atau domain cadangan cn_bak (apihub.agnes-ai.cn, yang menerima kunci domestik maupun global).
+
+**Bagaimana cara mendapatkan bantuan atau melaporkan masalah?**
+
+Masukan tersedia di dalam aplikasi maupun di GitHub. Saat tugas gagal di aplikasi, panel kegagalan menawarkan tombol Salin Info Diagnostik dan Buka Issue GitHub, otomatis menyertakan versi aplikasi, jenis tugas, langkah yang gagal, pesan kesalahan, dan jumlah percobaan ulang agar pengelola dapat menemukan masalah dengan cepat. Anda juga dapat mengunjungi halaman GitHub Issues (github.com/lcy362/agnes-video-generator/issues) untuk melihat laporan yang ada atau membuka laporan baru.
 
 **Apakah data saya aman?**
 

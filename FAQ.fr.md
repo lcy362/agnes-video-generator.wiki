@@ -76,7 +76,19 @@ soutien. Le mode vidéo longue du manuscrit est conçu pour le traitement par lo
 
 **Que se passe-t-il si la génération échoue ?**
 
-Il y a un point d'interruption pour reprendre. Si la tâche générée est interrompue (déconnexion du réseau, redémarrage, etc.), le redémarrage continuera automatiquement à partir du dernier point de contrôle réussi et les progrès ne seront pas perdus.
+Il y a un point d'interruption pour reprendre. Si la tâche générée est interrompue (déconnexion du réseau, redémarrage, etc.), le redémarrage continuera automatiquement à partir du dernier point de contrôle réussi et les progrès ne seront pas perdus. La plupart des échecs proviennent de facteurs passagers : fluctuations du service de modèle, dépassements de délai réseau ou limitation de débit. Cliquez d'abord sur « Réessayer la tâche » dans le panneau d'échec — la tâche reprend à l'étape en échec (avec points de contrôle) et se rétablit généralement d'elle-même.
+
+**Que faire si la génération échoue ?**
+
+La plupart des échecs proviennent de facteurs passagers : fluctuations du service de modèle, dépassements de délai réseau ou limitation de débit. Cliquez d'abord sur « Réessayer la tâche » dans le panneau d'échec de l'application — la tâche reprend à l'étape en échec et se rétablit généralement d'elle-même, sans nouvel envoi. Si l'échec persiste après plusieurs tentatives (≥ 2), la zone de retour d'expérience s'ouvre automatiquement : copiez les informations de diagnostic en un clic et accédez à un Issue GitHub pré-rempli, sans décrire votre environnement manuellement.
+
+**Pourquoi ai-je des erreurs 401 / « jeton invalide » alors que ma clé API semble correcte ?**
+
+Une réponse 401 Unauthorized ou « jeton invalide » signifie généralement que la clé API ne correspond pas au domaine auquel elle est envoyée — par exemple, une clé émise sur le site mondial utilisée contre l'endpoint national chinois api.agnes-ai.cn (ou l'inverse). Les clés émises pour des sites différents sont rejetées si elles sont envoyées au mauvais domaine. Depuis la v6.4.2, chaque clé peut être liée à son propre domaine d'accès, et le bouton « Détection automatique des domaines » en un clic teste chaque clé sur com / cn / cn_bak et renseigne automatiquement le domaine correspondant. Dans le panneau des clés API, choisissez le domaine correspondant à votre clé, ou lancez simplement la détection automatique. Les clés du site mondial doivent utiliser apihub.agnes-ai.com, ou le domaine de secours cn_bak (apihub.agnes-ai.cn, qui accepte les clés nationales et mondiales).
+
+**Comment obtenir de l'aide ou signaler un problème ?**
+
+Le retour d'expérience est disponible dans l'application et sur GitHub. Lorsqu'une tâche échoue dans l'application, le panneau d'échec propose les boutons « Copier les informations de diagnostic » et « Ouvrir un Issue GitHub », en joignant automatiquement la version de l'application, le type de tâche, l'étape en échec, le message d'erreur et le nombre de tentatives pour aider les mainteneurs à cerner rapidement le problème. Vous pouvez aussi consulter la page GitHub Issues (github.com/lcy362/agnes-video-generator/issues) pour voir les signalements existants ou en ouvrir un nouveau.
 
 **Mes données sont-elles privées ?**
 

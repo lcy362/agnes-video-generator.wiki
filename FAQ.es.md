@@ -76,7 +76,19 @@ Apoyo. El modo de video largo del manuscrito está diseñado para el procesamien
 
 **¿Qué pasa si falla la generación?**
 
-Hay un punto de interrupción para continuar. Si la tarea de generación se interrumpe (desconexión, reinicio, etc.), el reinicio se ejecutará automáticamente desde el punto de control exitoso anterior y el progreso no se perderá.
+Hay un punto de interrupción para continuar. Si la tarea de generación se interrumpe (desconexión, reinicio, etc.), el reinicio se ejecutará automáticamente desde el punto de control exitoso anterior y el progreso no se perderá. La mayoría de los fallos se deben a factores transitorios como fluctuaciones del servicio del modelo, tiempos de espera de red o limitación de tasa. Haz clic primero en «Reintentar tarea» en el panel de fallos: la tarea se reanuda desde el paso fallido (con puntos de control) y normalmente se recupera sola.
+
+**¿Qué hago si falla la generación?**
+
+La mayoría de los fallos se deben a factores transitorios como fluctuaciones del servicio del modelo, tiempos de espera de red o limitación de tasa. Haz clic primero en «Reintentar tarea» en el panel de fallos de la aplicación: la tarea se reanuda desde el paso fallido y normalmente se recupera sola, sin volver a enviarla. Si sigue fallando tras varios intentos (≥ 2), el área de comentarios se despliega automáticamente: copia la información de diagnóstico con un clic y salta a un Issue de GitHub pre-rellenado, sin describir tu entorno manualmente.
+
+**¿Por qué obtengo errores 401 / «token no válido» aunque mi clave API parece correcta?**
+
+Una respuesta 401 Unauthorized o «token no válido» normalmente significa que la clave API no coincide con el dominio al que se envía — por ejemplo, una clave emitida en el sitio global usada contra el endpoint nacional chino api.agnes-ai.cn (o al revés). Las claves emitidas para sitios diferentes se rechazan cuando se envían al dominio equivocado. Desde la v6.4.2, cada clave puede vincularse a su propio dominio de acceso, y el botón de un clic «Detectar dominios automáticamente» prueba cada clave contra com / cn / cn_bak y rellena automáticamente el dominio coincidente. En el panel de claves API, elige el dominio que coincida con tu clave, o simplemente ejecuta la detección automática. Las claves del sitio global deben usar apihub.agnes-ai.com, o el dominio de respaldo cn_bak (apihub.agnes-ai.cn, que acepta claves nacionales y globales).
+
+**¿Cómo obtengo ayuda o informo de un problema?**
+
+Los comentarios están disponibles tanto en la aplicación como en GitHub. Cuando una tarea falla en la app, el panel de fallos ofrece los botones «Copiar información de diagnóstico» y «Abrir un Issue en GitHub», adjuntando automáticamente la versión de la aplicación, el tipo de tarea, el paso fallido, el mensaje de error y el número de reintentos para que los mantenedores localicen el problema rápidamente. También puedes visitar la página de GitHub Issues (github.com/lcy362/agnes-video-generator/issues) para consultar informes existentes o abrir uno nuevo.
 
 **¿Son privados mis datos?**
 

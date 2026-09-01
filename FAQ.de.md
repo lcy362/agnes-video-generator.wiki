@@ -76,7 +76,19 @@ Unterstützung. Der Manuskript-Langvideomodus ist für die Batch-Verarbeitung ko
 
 **Was passiert, wenn die Generierung fehlschlägt oder unterbrochen wird?**
 
-Es gibt einen Brechpunkt, um den Pass fortzusetzen. Wenn die Generierungsaufgabe unterbrochen wird (Netzwerktrennung, Neustart usw.), wird der Neustart automatisch vom letzten erfolgreichen Checkpoint ausgeführt, und der Fortschritt geht nicht verloren.
+Es gibt einen Brechpunkt, um den Pass fortzusetzen. Wenn die Generierungsaufgabe unterbrochen wird (Netzwerktrennung, Neustart usw.), wird der Neustart automatisch vom letzten erfolgreichen Checkpoint ausgeführt, und der Fortschritt geht nicht verloren. Die meisten Fehler beruhen auf vorübergehenden Ursachen wie Schwankungen des Modelldienstes, Netzwerk-Timeouts oder Drosselung. Klicken Sie zuerst im Fehlerpanel auf „Aufgabe wiederholen“ — die Aufgabe setzt ab dem fehlgeschlagenen Schritt (checkpunktebasiert) fort und erholt sich meist von selbst.
+
+**Was tun, wenn die Generierung fehlschlägt?**
+
+Die meisten Fehler beruhen auf vorübergehenden Ursachen wie Schwankungen des Modelldienstes, Netzwerk-Timeouts oder Drosselung. Klicken Sie im Fehlerpanel der App zuerst auf „Aufgabe wiederholen“ — die Aufgabe setzt ab dem fehlgeschlagenen Schritt fort und erholt sich meist von selbst, ohne erneutes Absenden. Schlägt sie nach mehreren Versuchen (≥ 2) weiterhin fehl, klappt der Feedback-Bereich automatisch auf: Diagnoseinformationen lassen sich mit einem Klick kopieren, und Sie gelangen direkt zu einem vorausgefüllten GitHub Issue, ohne die Umgebung manuell beschreiben zu müssen.
+
+**Warum erhalte ich 401- oder „ungültiges Token“-Fehler, obwohl mein API-Schlüssel korrekt aussieht?**
+
+Eine 401-Unauthorized- oder „ungültiges Token“-Antwort bedeutet meist, dass der API-Schlüssel nicht zur Domäne passt, an die er gesendet wird — etwa ein auf der globalen Site ausgestellter Schlüssel, der gegen den chinesischen Inlands-Endpunkt api.agnes-ai.cn verwendet wird (oder umgekehrt). Schlüssel für verschiedene Sites werden abgewiesen, wenn sie an die falsche Domäne gesendet werden. Seit v6.4.2 lässt sich jeder Schlüssel an seine eigene Zugriffsdomäne binden, und die One-Click-Schaltfläche „Domänen automatisch erkennen“ prüft jeden Schlüssel gegen com / cn / cn_bak und trägt die passende Domäne automatisch ein. Wählen Sie im API-Key-Panel die zu Ihrem Schlüssel passende Domäne oder starten Sie die automatische Erkennung. Globale Schlüssel sollten apihub.agnes-ai.com oder die cn_bak-Fallback-Domäne (apihub.agnes-ai.cn, akzeptiert sowohl inländische als auch globale Schlüssel) verwenden.
+
+**Wie erhalte ich Hilfe oder melde ein Problem?**
+
+Feedback ist sowohl in der App als auch auf GitHub möglich. Schlägt eine Aufgabe in der App fehl, bietet das Fehlerpanel die Schaltflächen „Diagnoseinformationen kopieren“ und „GitHub-Issue öffnen“ und hängt automatisch App-Version, Auftragstyp, fehlgeschlagenen Schritt, Fehlermeldung und Anzahl der Wiederholungsversuche an, damit die Betreuer das Problem schnell eingrenzen können. Sie können auch die GitHub-Issues-Seite (github.com/lcy362/agnes-video-generator/issues) besuchen, um bestehende Meldungen zu prüfen oder ein neues Issue zu eröffnen.
 
 **Sind meine Daten privat?**
 

@@ -76,7 +76,19 @@ Sokong. Mod Video Manuskrip memang direka untuk pemprosesan kelompok: masukkan s
 
 **Apa yang berlaku jika penjanaan gagal atau terganggu?**
 
-Ada fungsi sambung semula selepas tergendala. Kalau tugas penjanaan terganggu (putus rangkaian, restart dan seumpamanya), restart akan terus sambung dari titik semak berjaya terakhir, kemajuan tak hilang.
+Ada fungsi sambung semula selepas tergendala. Kalau tugas penjanaan terganggu (putus rangkaian, restart dan seumpamanya), restart akan terus sambung dari titik semak berjaya terakhir, kemajuan tak hilang. Kebanyakan kegagalan disebabkan faktor sementara seperti gangguan perkhidmatan model, tamat masa rangkaian atau had kadar. Klik "Cuba Semula Tugasan" dalam panel kegagalan terlebih dahulu — tugasan akan bersambung dari langkah yang gagal (berasaskan checkpoint) dan biasanya pulih dengan sendirinya.
+
+**Apa yang perlu saya lakukan jika penjanaan gagal?**
+
+Kebanyakan kegagalan disebabkan faktor sementara seperti gangguan perkhidmatan model, tamat masa rangkaian atau had kadar. Klik "Cuba Semula Tugasan" dalam panel kegagalan aplikasi terlebih dahulu — tugasan bersambung dari langkah yang gagal dan biasanya pulih dengan sendirinya tanpa perlu dihantar semula. Jika masih gagal selepas beberapa percubaan (≥ 2), kawasan maklum balas terbuka secara automatik, membolehkan anda menyalin maklumat diagnostik satu klik dan melompat ke GitHub Issue yang telah dipra-isi tanpa perlu menghuraikan persekitaran secara manual.
+
+**Mengapa saya menerima ralat 401 / "token tidak sah" sedangkan kunci API saya nampak betul?**
+
+Respons 401 Unauthorized atau "token tidak sah" biasanya bermakna Kunci API tidak sepadan dengan domain yang dihantar — contohnya, kunci yang dikeluarkan di tapak global digunakan pada titik akhir domestik China api.agnes-ai.cn (atau sebaliknya). Kunci yang dikeluarkan untuk tapak berbeza akan ditolak apabila dihantar ke domain yang salah. Mulai v6.4.2, setiap kunci boleh diikat kepada domain aksesnya sendiri, dan butang "Auto-detect domains" satu klik menguji setiap kunci merentas com / cn / cn_bak dan mengisi domain yang sepadan secara automatik. Dalam panel Kunci API, pilih domain yang sepadan dengan kunci anda, atau jalankan pengesanan automatik. Kunci tapak global patut menggunakan apihub.agnes-ai.com, atau domain sandaran cn_bak (apihub.agnes-ai.cn, yang menerima kunci domestik dan global).
+
+**Bagaimana untuk mendapatkan bantuan atau melaporkan isu?**
+
+Maklum balas tersedia dalam aplikasi dan di GitHub. Apabila tugasan gagal dalam aplikasi, panel kegagalan menawarkan butang Salin Maklumat Diagnostik dan Buka Isu GitHub, menyertakan secara automatik versi aplikasi, jenis tugasan, langkah yang gagal, mesej ralat dan bilangan percubaan semula untuk membantu penyelenggara mengesan masalah dengan pantas. Anda juga boleh melawat halaman GitHub Issues (github.com/lcy362/agnes-video-generator/issues) untuk menyemak laporan sedia ada atau membuka laporan baharu.
 
 **Adakah data saya selamat?**
 

@@ -76,7 +76,19 @@ Supporto. La modalità video lungo del manoscritto è progettata per l'elaborazi
 
 **Cosa succede se la generazione fallisce?**
 
-Ci sono punti di interruzione per continuare. Se l'attività di generazione viene interrotta (disconnessione, riavvio, ecc.), il riavvio verrà eseguito automaticamente dall'ultimo punto di controllo riuscito e i progressi non verranno persi.
+Ci sono punti di interruzione per continuare. Se l'attività di generazione viene interrotta (disconnessione, riavvio, ecc.), il riavvio verrà eseguito automaticamente dall'ultimo punto di controllo riuscito e i progressi non verranno persi. La maggior parte dei guasti è causata da fattori temporanei come fluttuazioni del servizio del modello, timeout di rete o limitazione della frequenza. Fai prima clic su "Riprova attività" nel pannello dei guasti: l'attività riprende dal passo fallito (basato su checkpoint) e di solito si riprende da sola.
+
+**Cosa fare se la generazione fallisce?**
+
+La maggior parte dei guasti è causata da fattori temporanei come fluttuazioni del servizio del modello, timeout di rete o limitazione della frequenza. Fai prima clic su "Riprova attività" nel pannello dei guasti dell'app: l'attività riprende dal passo fallito e di solito si riprende da sola, senza inviare di nuovo. Se fallisce ancora dopo diversi tentativi (≥ 2), l'area di feedback si apre automaticamente: copia le informazioni diagnostiche con un clic e vai a una Issue GitHub precompilata, senza descrivere manualmente l'ambiente.
+
+**Perché ricevo errori 401 / "token non valido" anche se la mia chiave API sembra corretta?**
+
+Una risposta 401 Unauthorized o "token non valido" di solito significa che la chiave API non corrisponde al dominio a cui viene inviata — ad esempio, una chiave emessa sul sito globale usata contro l'endpoint nazionale cinese api.agnes-ai.cn (o viceversa). Le chiavi emesse per siti diversi vengono rifiutate se inviate al dominio sbagliato. Dalla v6.4.2, ogni chiave può essere associata al proprio dominio di accesso, e il pulsante con un clic "Rilevamento automatico domini" verifica ogni chiave su com / cn / cn_bak e compila automaticamente il dominio corrispondente. Nel pannello delle chiavi API, scegli il dominio corrispondente alla tua chiave, oppure esegui semplicemente il rilevamento automatico. Le chiavi del sito globale devono usare apihub.agnes-ai.com, oppure il dominio di fallback cn_bak (apihub.agnes-ai.cn, che accetta sia chiavi nazionali sia globali).
+
+**Come posso ottenere aiuto o segnalare un problema?**
+
+Il feedback è disponibile sia nell'app sia su GitHub. Quando un'attività fallisce nell'app, il pannello dei guasti offre i pulsanti "Copia info diagnostiche" e "Apri una Issue su GitHub", allegando automaticamente versione dell'app, tipo di attività, passo fallito, messaggio d'errore e numero di tentativi, per aiutare i manutentori a individuare rapidamente il problema. Puoi anche visitare la pagina GitHub Issues (github.com/lcy362/agnes-video-generator/issues) per consultare le segnalazioni esistenti o aprirne una nuova.
 
 **I miei dati sono privati?**
 

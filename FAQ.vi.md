@@ -76,7 +76,19 @@ Hỗ trợ. Chế độ video dài bản thảo được thiết kế để xử
 
 **Điều gì xảy ra nếu quá trình tạo bị lỗi hoặc bị gián đoạn?**
 
-Có một điểm phá vỡ để tiếp tục. Nếu tác vụ tạo bị gián đoạn (ngắt mạng, khởi động lại, v.v.), việc khởi động lại sẽ tự động chạy từ điểm kiểm tra thành công trước đó và tiến độ sẽ không bị mất.
+Có một điểm phá vỡ để tiếp tục. Nếu tác vụ tạo bị gián đoạn (ngắt mạng, khởi động lại, v.v.), việc khởi động lại sẽ tự động chạy từ điểm kiểm tra thành công trước đó và tiến độ sẽ không bị mất. Phần lớn lỗi do các yếu tố tạm thời như dịch vụ mô hình chập chờn, mạng chậm hoặc giới hạn tần suất. Hãy nhấn "Thử lại tác vụ" trong bảng lỗi trước — tác vụ sẽ tiếp tục từ bước bị lỗi (theo điểm kiểm tra) và thường tự phục hồi.
+
+**Nếu tạo video thất bại thì làm sao?**
+
+Phần lớn lỗi do các yếu tố tạm thời như dịch vụ mô hình chập chờn, mạng chậm hoặc giới hạn tần suất. Hãy nhấn "Thử lại tác vụ" trong bảng lỗi của ứng dụng trước — tác vụ sẽ tiếp tục từ bước bị lỗi và thường tự phục hồi mà không cần gửi lại. Nếu vẫn thất bại sau vài lần thử (≥ 2), khu vực phản hồi tự động mở ra: sao chép thông tin chẩn đoán một chạm và chuyển đến GitHub Issue được điền sẵn, không cần mô tả thủ công môi trường của bạn.
+
+**Tại sao bị lỗi 401 / "token không hợp lệ" dù API key của tôi có vẻ đúng?**
+
+Phản hồi 401 Unauthorized hoặc "token không hợp lệ" thường có nghĩa là API key không khớp với tên miền mà yêu cầu được gửi tới — ví dụ, key phát hành trên trang toàn cầu lại dùng cho điểm cuối nội địa Trung Quốc api.agnes-ai.cn (hoặc ngược lại). Key phát hành cho các trang khác nhau sẽ bị từ chối khi gửi tới sai tên miền. Từ v6.4.2, mỗi key có thể gắn với tên miền truy cập riêng, và nút một chạm "Tự động dò tên miền" sẽ kiểm tra từng key trên com / cn / cn_bak rồi tự động điền tên miền khớp. Trong bảng khóa API, hãy chọn tên miền khớp với key của bạn, hoặc chạy luôn tính năng tự động dò. Key của trang toàn cầu nên dùng apihub.agnes-ai.com, hoặc tên miền dự phòng cn_bak (apihub.agnes-ai.cn, chấp nhận cả key nội địa lẫn toàn cầu).
+
+**Làm sao để nhận trợ giúp hoặc báo lỗi?**
+
+Phản hồi được cung cấp cả trong ứng dụng lẫn trên GitHub. Khi một tác vụ thất bại trong ứng dụng, bảng lỗi sẽ cung cấp nút "Sao chép thông tin chẩn đoán" và "Mở GitHub Issue", tự động đính kèm phiên bản ứng dụng, loại tác vụ, bước bị lỗi, thông báo lỗi và số lần thử lại để người duy trì nhanh chóng xác định vấn đề. Bạn cũng có thể truy cập trang GitHub Issues (github.com/lcy362/agnes-video-generator/issues) để xem các báo cáo hiện có hoặc mở báo cáo mới.
 
 **Dữ liệu của tôi có riêng tư không?**
 

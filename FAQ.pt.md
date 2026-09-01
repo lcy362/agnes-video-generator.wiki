@@ -76,7 +76,19 @@ Apoio. O modo de vídeo longo do manuscrito é projetado para processamento em l
 
 **O que acontece se a geração falhar?**
 
-Há um ponto de interrupção para continuar. Se a tarefa de geração for interrompida (desconexão, reinicialização, etc.), a reinicialização continuará automaticamente a partir do último ponto de verificação bem-sucedido e o progresso não será perdido.
+Há um ponto de interrupção para continuar. Se a tarefa de geração for interrompida (desconexão, reinicialização, etc.), a reinicialização continuará automaticamente a partir do último ponto de verificação bem-sucedido e o progresso não será perdido. A maioria das falhas é causada por fatores transitórios, como flutuações do serviço do modelo, tempos limite de rede ou limitação de taxa. Clique primeiro em "Repetir tarefa" no painel de falhas — a tarefa retoma do passo que falhou (com pontos de retomada) e normalmente se recupera sozinha.
+
+**O que fazer se a geração falhar?**
+
+A maioria das falhas é causada por fatores transitórios, como flutuações do serviço do modelo, tempos limite de rede ou limitação de taxa. Clique primeiro em "Repetir tarefa" no painel de falhas do aplicativo — a tarefa retoma do passo que falhou e normalmente se recupera sozinha, sem reenvio. Se continuar falhando após várias tentativas (≥ 2), a área de feedback se abre automaticamente: copie as informações de diagnóstico com um clique e vá direto a uma issue do GitHub pré-preenchida, sem precisar descrever o ambiente manualmente.
+
+**Por que recebo erros 401 / "token inválido" embora minha chave de API pareça correta?**
+
+Uma resposta 401 Unauthorized ou "token inválido" geralmente significa que a chave de API não corresponde ao domínio para o qual está sendo enviada — por exemplo, uma chave emitida no site global sendo usada no endpoint doméstico chinês api.agnes-ai.cn (ou vice-versa). Chaves emitidas para sites diferentes são rejeitadas quando enviadas ao domínio errado. A partir da v6.4.2, cada chave pode ser vinculada ao seu próprio domínio de acesso, e o botão de um clique "Detectar domínios automaticamente" testa cada chave em com / cn / cn_bak e preenche automaticamente o domínio correspondente. No painel de chaves de API, escolha o domínio que corresponda à sua chave, ou simplesmente execute a detecção automática. Chaves do site global devem usar apihub.agnes-ai.com, ou o domínio de fallback cn_bak (apihub.agnes-ai.cn, que aceita chaves domésticas e globais).
+
+**Como obter ajuda ou relatar um problema?**
+
+O feedback está disponível tanto no aplicativo quanto no GitHub. Quando uma tarefa falha no app, o painel de falhas oferece os botões "Copiar informações de diagnóstico" e "Abrir issue no GitHub", anexando automaticamente a versão do aplicativo, o tipo de tarefa, o passo que falhou, a mensagem de erro e o número de tentativas, ajudando os mantenedores a localizar o problema rapidamente. Você também pode visitar a página de GitHub Issues (github.com/lcy362/agnes-video-generator/issues) para ver relatórios existentes ou abrir um novo.
 
 **Meus dados são privados?**
 

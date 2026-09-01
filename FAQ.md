@@ -73,7 +73,19 @@ Yes. The Manuscript Video mode is designed for batch processing — it takes a l
 
 **What happens if generation fails or is interrupted?**
 
-Agnes Video Generator has a checkpoint resume feature. If a generation task is interrupted (network issue, system restart, etc.), it automatically resumes from the last successful checkpoint when restarted, so you don't lose progress.
+Agnes Video Generator has a checkpoint resume feature. If a generation task is interrupted (network issue, system restart, etc.), it automatically resumes from the last successful checkpoint when restarted, so you don't lose progress. Most failures are caused by transient factors such as model service fluctuations, network timeouts, or rate limiting — click Retry Task in the failure panel first, and the task resumes from the failed step (checkpoint-based), usually recovering on its own.
+
+**What should I do when generation fails?**
+
+Most failures are caused by transient factors such as model service fluctuations, network timeouts, or rate limiting. In the in-app failure panel, click Retry Task first — the task resumes from the failed step, and most cases recover on their own without resubmitting. If it still fails after several retries (≥ 2), the feedback area auto-expands, letting you copy the diagnostic info in one click and jump to a pre-filled GitHub Issue without describing your environment manually.
+
+**Why do I get 401 / "invalid token" errors even though my API key looks correct?**
+
+A 401 Unauthorized or "invalid token" response usually means the API Key does not match the domain it is being sent to — for example, a key issued on the global site being used against the China-domestic endpoint api.agnes-ai.cn (or the reverse). Keys issued for different sites are rejected when sent to the wrong domain. As of v6.4.2, each key can be bound to its own access domain, and a one-click Auto-detect domains button probes each key across com / cn / cn_bak and fills in the matching domain automatically. In the API Key panel, pick the domain that matches your key, or just run auto-detect. Global-site keys should use apihub.agnes-ai.com, or the cn_bak fallback domain (apihub.agnes-ai.cn, which accepts both domestic and global keys).
+
+**How do I get help or report issues?**
+
+Feedback is available both in-app and on GitHub. When a task fails in the app, the failure panel offers Copy Diagnostic Info and Open a GitHub Issue buttons, automatically attaching the app version, task type, failed step, error message, and retry count to help maintainers pinpoint the problem. You can also visit the GitHub Issues page (github.com/lcy362/agnes-video-generator/issues) to check existing reports or open a new one.
 
 **Is my data private?**
 
