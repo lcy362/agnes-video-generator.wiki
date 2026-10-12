@@ -32,14 +32,22 @@ Beceri seti günlük işleri üç hazır beceride toplar, böylece ajan projeyi 
 - Sorun giderme: bir başarısızlığın gerçek nedenini ve düzeltmeye değip değmediğini bulma
 - Katkı: kodu değiştirme ve PR’ı CI’dan geçirme
 
-**Nasıl kurulur**
+**Önerilen: flint ile kurun**
+
+flint yerel öncelikli, açık kaynaklı bir beceri yöneticisidir: becerileri tek yerde tutun, bir kez kaydedin ve her ajan ya da proje dizinine dağıtın. Yalnızca yerel kaynakları okur, sizin için asla clone yapmaz — kaydedeceğiniz kaynak yukarıda clone edilen dizindir. Açık kaynak ve ücretsiz, bir yıldız memnuniyet verir.
 
 ```bash
-git clone https://github.com/lcy362/agnes-video-generator-skills.git /tmp/agnes-skills
-cp -R /tmp/agnes-skills/skills/* .agents/skills/
+git clone https://github.com/lcy362/agnes-video-generator-skills.git
+npx flint-skills-hub          # Sources → add the cloned directory
 ```
 
-Beceriler kendi deposundaki skills/ dizininde durur — flint’in anladığı düzen tam olarak budur. Projeye elle de kopyalayabilirsiniz.
+**Ya da: elle kopyalayın (flint olmadan)**
+
+```bash
+cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
+```
+
+Aynı beceriler sıradan dizinlerdir — projenin .agents/skills/ dizinine kopyalayın (o dizini okuyan her ajan). Bedeli: her projede ve her yeni ajanda tekrarlamak.
 
 **Kurduktan sonra sonuç isteyin**
 
@@ -53,10 +61,6 @@ Beceriler kendi deposundaki skills/ dizininde durur — flint’in anladığı d
 ### 3. Kademe 3: tek beceri seti, tüm ajanlar
 
 Birden çok ajan arasında geçiş yapıyorsanız beceri deposunu flint’e bir kez kaydedin — yerel öncelikli bir beceri yöneticisi: becerileri kullandığınız her ajan ve proje dizinine symlink veya kopya ile ulaştırır. Her şey yerelde çalışır: bulut, hesap ve telemetri yok.
-
-```bash
-npx flint-skills-hub
-```
 
 - [Flint](https://github.com/lcy362/flint)
 

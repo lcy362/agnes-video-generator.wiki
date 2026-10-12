@@ -32,14 +32,22 @@ Bộ kỹ năng gói các thao tác thường ngày thành ba kỹ năng dùng n
 - Khắc phục: tìm nguyên nhân thật sự của lỗi và liệu có đáng sửa
 - Đóng góp: sửa mã và đưa PR qua CI
 
-**Cách cài**
+**Khuyến nghị: cài bằng flint**
+
+flint là trình quản lý kỹ năng mã nguồn mở, ưu tiên cục bộ: giữ kỹ năng ở một nơi, đăng ký một lần rồi phân phối tới mọi thư mục trợ lý hoặc dự án. Nó chỉ đọc nguồn cục bộ và không clone thay bạn — nguồn bạn đăng ký chính là thư mục đã clone ở trên. Miễn phí và mã nguồn mở, rất mong bạn Star.
 
 ```bash
-git clone https://github.com/lcy362/agnes-video-generator-skills.git /tmp/agnes-skills
-cp -R /tmp/agnes-skills/skills/* .agents/skills/
+git clone https://github.com/lcy362/agnes-video-generator-skills.git
+npx flint-skills-hub          # Sources → add the cloned directory
 ```
 
-Các kỹ năng nằm trong thư mục skills/ của kho riêng — đúng bố cục mà flint hiểu. Bạn cũng có thể sao chép thủ công vào dự án.
+**Hoặc: sao chép thủ công (không cần flint)**
+
+```bash
+cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
+```
+
+Chính các kỹ năng đó chỉ là thư mục thường — chép vào .agents/skills/ của dự án (trợ lý nào đọc thư mục đó đều dùng được). Cái giá: lặp lại cho mỗi dự án và mỗi trợ lý mới.
 
 **Sau khi cài, hãy yêu cầu kết quả**
 
@@ -53,10 +61,6 @@ Các kỹ năng nằm trong thư mục skills/ của kho riêng — đúng bố 
 ### 3. Cấp độ 3: một bộ kỹ năng, mọi trợ lý
 
 Nếu bạn dùng nhiều trợ lý, hãy đăng ký kho kỹ năng một lần trong flint — trình quản lý kỹ năng ưu tiên cục bộ: nó liên kết hoặc sao chép kỹ năng vào mọi thư mục trợ lý và dự án bạn dùng. Mọi thứ chạy cục bộ — không đám mây, không tài khoản, không telemetry.
-
-```bash
-npx flint-skills-hub
-```
 
 - [Flint](https://github.com/lcy362/flint)
 

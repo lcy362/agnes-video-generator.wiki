@@ -32,14 +32,22 @@ El conjunto agrupa las operaciones diarias en tres habilidades listas para usar,
 - Diagnóstico: hallar la causa real de un fallo y si merece la pena corregirlo
 - Contribución: modificar el código y pasar la PR por la CI
 
-**Cómo instalarlo**
+**Recomendado: instalar con flint**
+
+flint es un gestor de habilidades local-first y de código abierto: mantén tus habilidades en un solo lugar, regístralas una vez y despliégalas en cualquier directorio de agente o proyecto. Solo lee fuentes locales y nunca clona por ti: la fuente que registras es el directorio clonado arriba. Libre y gratuito, una estrella es bienvenida.
 
 ```bash
-git clone https://github.com/lcy362/agnes-video-generator-skills.git /tmp/agnes-skills
-cp -R /tmp/agnes-skills/skills/* .agents/skills/
+git clone https://github.com/lcy362/agnes-video-generator-skills.git
+npx flint-skills-hub          # Sources → add the cloned directory
 ```
 
-Las habilidades están en un directorio skills/ de su propio repositorio, justo la disposición que flint entiende. También puedes copiarlas a mano en un proyecto.
+**O bien: copiar a mano (sin flint)**
+
+```bash
+cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
+```
+
+Las mismas habilidades son carpetas normales: cópialas en el .agents/skills/ de un proyecto (cualquier agente que lea esa carpeta). El precio: repetirlo en cada proyecto y con cada agente nuevo.
 
 **Después, pide resultados**
 
@@ -53,10 +61,6 @@ Las habilidades están en un directorio skills/ de su propio repositorio, justo 
 ### 3. Nivel 3: un conjunto de habilidades, todos los agentes
 
 Si alternas entre agentes, registra el repositorio de habilidades una vez en flint, un gestor de habilidades local: enlaza o copia las habilidades en cada directorio de agente y de proyecto que uses. Todo funciona en local: sin nube, cuenta ni telemetría.
-
-```bash
-npx flint-skills-hub
-```
 
 - [Flint](https://github.com/lcy362/flint)
 

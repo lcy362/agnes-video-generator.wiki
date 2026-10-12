@@ -32,14 +32,22 @@ De skillset bundelt het dagelijkse werk in drie kant-en-klare skills, zodat de a
 - Probleemoplossing: de echte oorzaak van een mislukte run vinden en of het de moeite waard is
 - Bijdragen: de code wijzigen en de PR door de CI krijgen
 
-**Installeren**
+**Aanbevolen: installeren met flint**
+
+flint is een lokaal werkende open-source skillsmanager: houd je skills op één plek, registreer ze één keer en verspreid ze naar elke agent- of projectmap. Hij leest alleen lokale bronnen en kloont niets voor je — de bron die je registreert is de map die je hierboven kloonde. Open source en gratis, een ster is welkom.
 
 ```bash
-git clone https://github.com/lcy362/agnes-video-generator-skills.git /tmp/agnes-skills
-cp -R /tmp/agnes-skills/skills/* .agents/skills/
+git clone https://github.com/lcy362/agnes-video-generator-skills.git
+npx flint-skills-hub          # Sources → add the cloned directory
 ```
 
-De skills staan in een skills/-map van hun eigen repository — precies de indeling die flint begrijpt. Je kunt ze ook handmatig in een project kopiëren.
+**Of: handmatig kopiëren (zonder flint)**
+
+```bash
+cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
+```
+
+Dezelfde skills zijn gewone mappen — kopieer ze naar .agents/skills/ van een project (elke agent die die map leest). De prijs: herhalen per project en per nieuwe agent.
 
 **Vraag daarna om resultaten**
 
@@ -53,10 +61,6 @@ De skills staan in een skills/-map van hun eigen repository — precies de indel
 ### 3. Niveau 3: één skillset, elke agent
 
 Wissel je tussen agents, registreer de skills-repository dan één keer in flint, een lokaal werkende skillsmanager: hij symlinkt of kopieert de skills naar elke agent- en projectmap die je gebruikt. Alles draait lokaal — geen cloud, account of telemetrie.
-
-```bash
-npx flint-skills-hub
-```
 
 - [Flint](https://github.com/lcy362/flint)
 

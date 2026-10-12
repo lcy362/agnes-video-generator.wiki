@@ -32,14 +32,22 @@ Set keterampilan mengemas operasi harian menjadi tiga keterampilan siap pakai se
 - Pemecahan masalah: temukan penyebab sebenarnya dan apakah layak diperbaiki
 - Kontribusi: ubah kode dan loloskan PR melalui CI
 
-**Cara memasang**
+**Disarankan: pasang dengan flint**
+
+flint adalah pengelola keterampilan sumber terbuka yang mengutamakan lokal: simpan keterampilan di satu tempat, daftarkan sekali, lalu sebarkan ke direktori agen atau proyek mana pun. Ia hanya membaca sumber lokal dan tidak meng-clone untuk Anda — sumber yang didaftarkan adalah direktori yang di-clone di atas. Gratis dan sumber terbuka, Star sangat dihargai.
 
 ```bash
-git clone https://github.com/lcy362/agnes-video-generator-skills.git /tmp/agnes-skills
-cp -R /tmp/agnes-skills/skills/* .agents/skills/
+git clone https://github.com/lcy362/agnes-video-generator-skills.git
+npx flint-skills-hub          # Sources → add the cloned directory
 ```
 
-Keterampilan berada di direktori skills/ pada repositorinya sendiri — tata letak yang dikenali flint. Anda juga bisa menyalinnya langsung ke proyek.
+**Atau: salin manual (tanpa flint)**
+
+```bash
+cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
+```
+
+Keterampilan yang sama hanyalah direktori biasa — salin ke .agents/skills/ proyek (agen apa pun yang membaca direktori itu). Konsekuensinya: diulang untuk setiap proyek dan setiap agen baru.
 
 **Setelah terpasang, minta hasil**
 
@@ -53,10 +61,6 @@ Keterampilan berada di direktori skills/ pada repositorinya sendiri — tata let
 ### 3. Tingkat 3: satu set keterampilan untuk semua agen
 
 Jika Anda berpindah antar agen, daftarkan repositori keterampilan di flint, pengelola keterampilan lokal: ia menautkan atau menyalin keterampilan ke setiap direktori agen dan proyek Anda. Semuanya berjalan lokal — tanpa cloud, akun, atau telemetri.
-
-```bash
-npx flint-skills-hub
-```
 
 - [Flint](https://github.com/lcy362/flint)
 

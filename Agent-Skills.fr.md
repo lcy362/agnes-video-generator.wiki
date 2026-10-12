@@ -32,14 +32,22 @@ Le jeu de compétences regroupe les opérations courantes en trois compétences 
 - Dépannage : établir la vraie cause d'un échec et si elle mérite correction
 - Contribution : modifier le code et faire passer la PR par la CI
 
-**Installation**
+**Recommandé : installer avec flint**
+
+flint est un gestionnaire de compétences local-first et open source : gardez vos compétences au même endroit, enregistrez-les une fois et déployez-les dans n'importe quel répertoire d'agent ou de projet. Il ne lit que des sources locales et ne clone jamais à votre place : la source à enregistrer est le répertoire cloné ci-dessus. Libre et gratuit, une étoile est bienvenue.
 
 ```bash
-git clone https://github.com/lcy362/agnes-video-generator-skills.git /tmp/agnes-skills
-cp -R /tmp/agnes-skills/skills/* .agents/skills/
+git clone https://github.com/lcy362/agnes-video-generator-skills.git
+npx flint-skills-hub          # Sources → add the cloned directory
 ```
 
-Les compétences vivent dans un répertoire skills/ de leur propre dépôt — exactement la disposition que flint comprend. Vous pouvez aussi les copier à la main dans un projet.
+**Ou : copier à la main (sans flint)**
+
+```bash
+cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
+```
+
+Les mêmes compétences sont de simples dossiers : copiez-les dans le .agents/skills/ d'un projet (tout agent qui lit ce dossier). Le revers : à refaire pour chaque projet et chaque nouvel agent.
 
 **Ensuite, demandez des résultats**
 
@@ -53,10 +61,6 @@ Les compétences vivent dans un répertoire skills/ de leur propre dépôt — e
 ### 3. Niveau 3 : un jeu de compétences, tous les agents
 
 Si vous alternez entre agents, enregistrez le dépôt de compétences dans flint, un gestionnaire de compétences local : il lie ou copie les compétences dans chaque répertoire d'agent et de projet. Tout fonctionne en local — sans cloud, compte ni télémétrie.
-
-```bash
-npx flint-skills-hub
-```
 
 - [Flint](https://github.com/lcy362/flint)
 

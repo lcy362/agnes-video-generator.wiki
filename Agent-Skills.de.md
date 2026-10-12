@@ -32,14 +32,22 @@ Das Skill-Set bündelt die Alltagsarbeit in drei fertige Skills, damit der Agent
 - Fehlersuche: die eigentliche Ursache eines Fehlschlags finden und ob er sich zu beheben lohnt
 - Beitrag: den Code ändern und den PR durch die CI bringen
 
-**Installation**
+**Empfohlen: mit flint installieren**
+
+flint ist ein lokal arbeitender Open-Source-Skill-Manager: Skills an einem Ort halten, einmal registrieren und in jedes Agenten- oder Projektverzeichnis verteilen. Er liest nur lokale Quellen und klont nichts für dich — registriert wird das oben geklonte Verzeichnis. Quelloffen und kostenlos, ein Star ist willkommen.
 
 ```bash
-git clone https://github.com/lcy362/agnes-video-generator-skills.git /tmp/agnes-skills
-cp -R /tmp/agnes-skills/skills/* .agents/skills/
+git clone https://github.com/lcy362/agnes-video-generator-skills.git
+npx flint-skills-hub          # Sources → add the cloned directory
 ```
 
-Die Skills liegen in einem skills/-Verzeichnis ihres eigenen Repositories — genau das Layout, das flint versteht. Sie können sie auch von Hand ins Projekt kopieren.
+**Oder: von Hand kopieren (ohne flint)**
+
+```bash
+cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
+```
+
+Dieselben Skills sind einfache Verzeichnisse — kopiere sie nach .agents/skills/ eines Projekts (jeder Agent, der dieses Verzeichnis liest). Der Preis: bei jedem Projekt und jedem neuen Agenten wiederholen.
 
 **Nach der Installation nach Ergebnissen fragen**
 
@@ -53,10 +61,6 @@ Die Skills liegen in einem skills/-Verzeichnis ihres eigenen Repositories — ge
 ### 3. Stufe 3: ein Skill-Set, alle Agenten
 
 Wenn Sie zwischen Agenten wechseln, registrieren Sie das Skill-Repository einmal in flint, einem lokal arbeitenden Skill-Manager: Er verlinkt oder kopiert die Skills in jedes Agenten- und Projektverzeichnis. Alles läuft lokal — keine Cloud, kein Konto, keine Telemetrie.
-
-```bash
-npx flint-skills-hub
-```
 
 - [Flint](https://github.com/lcy362/flint)
 

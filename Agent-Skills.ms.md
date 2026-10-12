@@ -32,14 +32,22 @@ Set kemahiran membungkus operasi harian menjadi tiga kemahiran siap pakai supaya
 - Penyelesaian masalah: cari punca sebenar kegagalan dan sama ada wajar dibaiki
 - Sumbangan: ubah kod dan luluskan PR melalui CI
 
-**Cara memasang**
+**Disyorkan: pasang dengan flint**
+
+flint ialah pengurus kemahiran sumber terbuka yang mengutamakan setempat: simpan kemahiran di satu tempat, daftar sekali dan sebarkan ke mana-mana direktori ejen atau projek. Ia hanya membaca sumber setempat dan tidak meng-clone untuk anda — sumber yang anda daftar ialah direktori yang di-clone di atas. Percuma dan sumber terbuka, Star amat dialu-alukan.
 
 ```bash
-git clone https://github.com/lcy362/agnes-video-generator-skills.git /tmp/agnes-skills
-cp -R /tmp/agnes-skills/skills/* .agents/skills/
+git clone https://github.com/lcy362/agnes-video-generator-skills.git
+npx flint-skills-hub          # Sources → add the cloned directory
 ```
 
-Kemahiran berada dalam direktori skills/ repositorinya sendiri — susun atur yang difahami flint. Anda juga boleh menyalinnya terus ke dalam projek.
+**Atau: salin secara manual (tanpa flint)**
+
+```bash
+cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
+```
+
+Kemahiran yang sama hanyalah direktori biasa — salin ke .agents/skills/ projek (mana-mana ejen yang membaca direktori itu). Kosnya: ulang untuk setiap projek dan setiap ejen baharu.
 
 **Selepas dipasang, minta hasil**
 
@@ -53,10 +61,6 @@ Kemahiran berada dalam direktori skills/ repositorinya sendiri — susun atur ya
 ### 3. Peringkat 3: satu set kemahiran, semua ejen
 
 Jika anda bertukar antara ejen, daftarkan repositori kemahiran dalam flint, pengurus kemahiran tempatan: ia memaut atau menyalin kemahiran ke setiap direktori ejen dan projek anda. Semuanya berjalan setempat — tanpa awan, akaun atau telemetri.
-
-```bash
-npx flint-skills-hub
-```
 
 - [Flint](https://github.com/lcy362/flint)
 

@@ -32,14 +32,22 @@
 - 排障：查清一次失败的真正原因，并判断它值不值得修
 - 贡献：改本项目的代码，并让 PR 通过 CI
 
-**怎么装**
+**推荐：用 flint 安装**
+
+flint 是本地优先的开源技能管理器：把技能集中在一处，一次登记即可投放到任意 Agent 与项目目录。它只认本地源、不会替你 clone，所以要登记的就是上面 clone 下来的那个目录。开源免费，欢迎 Star。
 
 ```bash
-git clone https://github.com/lcy362/agnes-video-generator-skills.git /tmp/agnes-skills
-cp -R /tmp/agnes-skills/skills/* .agents/skills/
+git clone https://github.com/lcy362/agnes-video-generator-skills.git
+npx flint-skills-hub          # Sources → add the cloned directory
 ```
 
-技能放在其仓库的 skills/ 目录下（这正是 flint 能识别的布局），也可以直接拷进项目。
+**或者：手动拷贝（不用 flint）**
+
+```bash
+cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
+```
+
+同一套技能就是普通目录，拷进项目的 .agents/skills/ 即可（任何读该目录的 Agent 都能用）。代价是每个项目、每上一个新 Agent 都要再来一次。
 
 **装好之后这样交代**
 
@@ -53,10 +61,6 @@ cp -R /tmp/agnes-skills/skills/* .agents/skills/
 ### 3. 第三档：一套技能，所有 Agent
 
 在多个 Agent 之间切换时，把技能库在 flint（本地优先的技能管理器）里登记一次：它会通过 symlink 或复制，把技能投放到你用到的每个 Agent 目录与项目目录。完全本地运行——无云端、无账号、无上报。
-
-```bash
-npx flint-skills-hub
-```
 
 - [Flint](https://github.com/lcy362/flint)
 

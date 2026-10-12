@@ -32,14 +32,22 @@
 - トラブルシューティング：失敗の本当の原因と、修正すべきかの判断
 - コントリビュート：コードを変更し、PR を CI に通す
 
-**導入方法**
+**推奨：flint でインストール**
+
+flint はローカル優先のオープンソース・スキルマネージャーです。スキルを一か所に集め、一度登録すれば任意のエージェント／プロジェクトのディレクトリへ配布できます。ローカルのソースのみを読み、自動で clone はしません（登録するのは上で clone したディレクトリです）。無料・オープンソースなので Star をいただけると嬉しいです。
 
 ```bash
-git clone https://github.com/lcy362/agnes-video-generator-skills.git /tmp/agnes-skills
-cp -R /tmp/agnes-skills/skills/* .agents/skills/
+git clone https://github.com/lcy362/agnes-video-generator-skills.git
+npx flint-skills-hub          # Sources → add the cloned directory
 ```
 
-スキルは専用リポジトリの skills/ 配下にあり、これは flint が認識するレイアウトです。手動でプロジェクトにコピーしても構いません。
+**または：手動でコピー（flint なし）**
+
+```bash
+cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
+```
+
+同じスキルはただのディレクトリです。プロジェクトの .agents/skills/ へコピーすれば使えます（そのディレクトリを読むエージェントならどれでも）。代償は、プロジェクトごと・新しいエージェントごとに繰り返すことです。
 
 **導入後は「結果」を依頼する**
 
@@ -53,10 +61,6 @@ cp -R /tmp/agnes-skills/skills/* .agents/skills/
 ### 3. 第 3 段階：1 つのスキルを全エージェントへ
 
 複数のエージェントを使い分けるなら、スキルリポジトリを flint（ローカル優先のスキルマネージャー）に一度登録するだけ。symlink かコピーで、使っている全エージェントとプロジェクトのディレクトリに配布します。すべてローカル動作：クラウドもアカウントもテレメトリもありません。
-
-```bash
-npx flint-skills-hub
-```
 
 - [Flint](https://github.com/lcy362/flint)
 

@@ -32,14 +32,22 @@
 - 문제 해결: 실패의 진짜 원인과 고칠 가치가 있는지 판단
 - 기여: 코드를 바꾸고 PR 을 CI 에 통과시키기
 
-**설치 방법**
+**권장: flint 로 설치**
+
+flint 는 로컬 우선 오픈소스 스킬 관리자입니다. 스킬을 한곳에 모아 한 번 등록하면 어떤 에이전트·프로젝트 디렉터리로든 배포됩니다. 로컬 소스만 읽고 대신 clone 하지 않으므로, 등록할 소스는 위에서 clone 한 디렉터리입니다. 무료 오픈소스이니 Star 를 눌러 주시면 감사합니다.
 
 ```bash
-git clone https://github.com/lcy362/agnes-video-generator-skills.git /tmp/agnes-skills
-cp -R /tmp/agnes-skills/skills/* .agents/skills/
+git clone https://github.com/lcy362/agnes-video-generator-skills.git
+npx flint-skills-hub          # Sources → add the cloned directory
 ```
 
-스킬은 자체 저장소의 skills/ 아래에 있으며 이는 flint 가 인식하는 레이아웃입니다. 프로젝트로 직접 복사해도 됩니다.
+**또는: 직접 복사 (flint 없이)**
+
+```bash
+cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
+```
+
+같은 스킬은 그냥 디렉터리입니다. 프로젝트의 .agents/skills/ 에 복사하면 됩니다(그 디렉터리를 읽는 에이전트면 모두 가능). 대신 프로젝트마다, 새 에이전트마다 반복해야 합니다.
 
 **설치 후에는 결과를 요청하세요**
 
@@ -53,10 +61,6 @@ cp -R /tmp/agnes-skills/skills/* .agents/skills/
 ### 3. 3단계: 하나의 스킬 세트, 모든 에이전트
 
 여러 에이전트를 오간다면 스킬 저장소를 flint(로컬 우선 스킬 관리자)에 한 번 등록하세요. symlink 또는 복사로 사용하는 모든 에이전트와 프로젝트 디렉터리에 배포합니다. 전부 로컬에서 동작합니다: 클라우드, 계정, 텔레메트리 없음.
-
-```bash
-npx flint-skills-hub
-```
 
 - [Flint](https://github.com/lcy362/flint)
 

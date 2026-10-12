@@ -32,14 +32,22 @@ Pinagsasama ng skill set ang pang-araw-araw na gawain sa tatlong ready-made na s
 - Pag-troubleshoot: alamin ang tunay na dahilan ng kabiguan at kung sulit bang ayusin
 - Pag-ambag: baguhin ang code at ipasa ang PR sa CI
 
-**Paano i-install**
+**Inirerekomenda: i-install gamit ang flint**
+
+Ang flint ay isang local-first, open-source na skill manager: itago ang mga skill sa isang lugar, irehistro nang isang beses at ipamahagi sa alinmang agent o project directory. Lokal na source lang ang binabasa nito at hindi ito nag-clone para sa iyo — ang source na irehistro mo ay ang directory na na-clone sa itaas. Bukas at libre, malugod ang isang star.
 
 ```bash
-git clone https://github.com/lcy362/agnes-video-generator-skills.git /tmp/agnes-skills
-cp -R /tmp/agnes-skills/skills/* .agents/skills/
+git clone https://github.com/lcy362/agnes-video-generator-skills.git
+npx flint-skills-hub          # Sources → add the cloned directory
 ```
 
-Nasa skills/ na direktoryo ng sarili nilang repo ang mga skill — eksaktong layout na nauunawaan ng flint. Maaari mo rin silang kopyahin nang manu-mano sa proyekto.
+**O: kopyahin nang manu-mano (walang flint)**
+
+```bash
+cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
+```
+
+Ang parehong mga skill ay karaniwang direktoryo — kopyahin sa .agents/skills/ ng proyekto (anumang agent na nagbabasa ng direktoryong iyon). Ang kapalit: ulitin para sa bawat proyekto at bawat bagong agent.
 
 **Pagkatapos i-install, humingi ng resulta**
 
@@ -53,10 +61,6 @@ Nasa skills/ na direktoryo ng sarili nilang repo ang mga skill — eksaktong lay
 ### 3. Antas 3: isang skill set, lahat ng agent
 
 Kung palipat-lipat ka ng agent, irehistro ang skill repo isang beses sa flint, isang local-first na skill manager: nili-link o kinokopya nito ang mga skill sa bawat agent at project directory na ginagamit mo. Lokal ang lahat — walang cloud, account o telemetry.
-
-```bash
-npx flint-skills-hub
-```
 
 - [Flint](https://github.com/lcy362/flint)
 

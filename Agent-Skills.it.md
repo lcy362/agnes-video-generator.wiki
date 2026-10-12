@@ -32,14 +32,22 @@ Il set raccoglie le operazioni quotidiane in tre competenze pronte, così l'agen
 - Diagnostica: trovare la causa reale di un fallimento e se vale la pena correggerla
 - Contributo: modificare il codice e far passare la PR nella CI
 
-**Come installarlo**
+**Consigliato: installare con flint**
+
+flint è un gestore di competenze local-first e open source: tieni le competenze in un unico posto, registrale una volta e distribuiscile in qualsiasi cartella di agente o progetto. Legge solo sorgenti locali e non clona mai al posto tuo: la sorgente da registrare è la cartella clonata sopra. Libero e gratuito, una stella è gradita.
 
 ```bash
-git clone https://github.com/lcy362/agnes-video-generator-skills.git /tmp/agnes-skills
-cp -R /tmp/agnes-skills/skills/* .agents/skills/
+git clone https://github.com/lcy362/agnes-video-generator-skills.git
+npx flint-skills-hub          # Sources → add the cloned directory
 ```
 
-Le competenze stanno in una cartella skills/ del loro repository — esattamente la struttura che flint comprende. Puoi anche copiarle a mano nel progetto.
+**Oppure: copiare a mano (senza flint)**
+
+```bash
+cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
+```
+
+Le stesse competenze sono semplici cartelle: copiale in .agents/skills/ di un progetto (qualsiasi agente che legga quella cartella). Il prezzo: ripetere per ogni progetto e per ogni nuovo agente.
 
 **Dopo, chiedi risultati**
 
@@ -53,10 +61,6 @@ Le competenze stanno in una cartella skills/ del loro repository — esattamente
 ### 3. Livello 3: un set di competenze, tutti gli agenti
 
 Se alterni più agenti, registra il repository delle competenze una volta in flint, un gestore di competenze locale: collega o copia le competenze in ogni cartella di agente e progetto che usi. Tutto gira in locale — senza cloud, account o telemetria.
-
-```bash
-npx flint-skills-hub
-```
 
 - [Flint](https://github.com/lcy362/flint)
 

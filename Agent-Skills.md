@@ -29,14 +29,24 @@ The skill set packages everyday operations into three ready-made skills, so the 
 - Troubleshoot: find out why a run failed, and whether it is worth fixing
 - Contrib: change the code and get the PR through CI
 
-**How to install it**
+**Recommended: install it with flint**
+
+flint is a local-first, open-source skills manager: it keeps your skill directories in one place and deploys them into any agent or project directory by symlink or copy. It works on **local sources only — it never clones anything for you** — so the source you register is the directory you clone first:
 
 ```bash
-git clone https://github.com/lcy362/agnes-video-generator-skills.git /tmp/agnes-skills
-cp -R /tmp/agnes-skills/skills/* .agents/skills/
+git clone https://github.com/lcy362/agnes-video-generator-skills.git
+npx flint-skills-hub          # Sources → add the cloned directory (flint reads its skills/ subdirectory)
 ```
 
-The skills live in a skills/ directory of their own repository — exactly the layout flint understands. You can also copy them into a project by hand.
+**Or copy it in by hand (no flint)**
+
+The same skills are just plain directories:
+
+```bash
+cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
+```
+
+The trade-off of the by-hand route is that you repeat it for every project and every new agent.
 
 **Once installed, ask for outcomes**
 
@@ -49,11 +59,7 @@ The skills live in a skills/ directory of their own repository — exactly the l
 
 ### Level 3: one skill set, every agent
 
-If you switch between agents, register the skill repository in flint, a local-first skills manager: it symlinks or copies the skills into every agent and project directory you use. Everything runs locally — no cloud, no account, no telemetry.
-
-```bash
-npx flint-skills-hub
-```
+Installing once is the point: when you switch between agents (Cursor today, Claude Code tomorrow, TRAE next week) nothing is re-copied by hand, a new agent is one toggle away, and a project keeps its skills in `<project>/.agents/skills/` so a team can commit them. Likewise the skills stay plain directories on your disk, so they keep working even if you stop using flint.
 
 - [Flint](https://github.com/lcy362/flint)
 

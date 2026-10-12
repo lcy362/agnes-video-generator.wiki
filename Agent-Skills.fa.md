@@ -32,14 +32,22 @@
 - عیب‌یابی: یافتن علت واقعی شکست و اینکه ارزش تعمیر دارد یا نه
 - مشارکت: تغییر کد و عبور دادن PR از CI
 
-**روش نصب**
+**توصیه‌شده: نصب با flint**
+
+flint یک مدیر مهارت محلی و متن‌باز است: مهارت‌ها را در یک جا نگه دارید، یک بار ثبت کنید و به هر پوشهٔ عامل یا پروژه توزیع کنید. فقط منابع محلی را می‌خواند و به‌جای شما clone نمی‌کند — منبعی که ثبت می‌کنید همان پوشه‌ای است که در بالا clone شد. رایگان و متن‌باز؛ ستاره‌دادن شما مایهٔ خوشحالی است.
 
 ```bash
-git clone https://github.com/lcy362/agnes-video-generator-skills.git /tmp/agnes-skills
-cp -R /tmp/agnes-skills/skills/* .agents/skills/
+git clone https://github.com/lcy362/agnes-video-generator-skills.git
+npx flint-skills-hub          # Sources → add the cloned directory
 ```
 
-مهارت‌ها در پوشهٔ skills/ مخزن خودشان هستند — همان چیدمانی که flint می‌شناسد. می‌توانید دستی هم در پروژه کپی کنید.
+**یا: کپی دستی (بدون flint)**
+
+```bash
+cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
+```
+
+همان مهارت‌ها پوشه‌های معمولی‌اند — آن‌ها را در .agents/skills/ پروژه کپی کنید (هر عاملی که آن پوشه را بخواند). هزینه‌اش: تکرار برای هر پروژه و هر عامل تازه.
 
 **پس از نصب، نتیجه بخواهید**
 
@@ -53,10 +61,6 @@ cp -R /tmp/agnes-skills/skills/* .agents/skills/
 ### 3. سطح ۳: یک مجموعه مهارت، همهٔ عامل‌ها
 
 اگر بین چند عامل جابه‌جا می‌شوید، مخزن مهارت‌ها را یک بار در flint ثبت کنید — یک مدیر مهارت محلی: با symlink یا کپی، مهارت‌ها را به هر پوشهٔ عامل و پروژه‌ای که استفاده می‌کنید می‌رساند. همه‌چیز محلی اجرا می‌شود — بدون ابر، حساب یا تله‌متری.
-
-```bash
-npx flint-skills-hub
-```
 
 - [Flint](https://github.com/lcy362/flint)
 
