@@ -24,6 +24,7 @@
 - [[FAQ.hi]] — Agnes Video Generator और AI वीडियो क्रिएशन के बारे में वह सब कुछ जो आपको जानना चाहिए। → <https://video.lichuanyang.top/hi/faq>
 - [[API-Docs.hi]] — दो लाइन रिक्वेस्ट से टेक्स्ट को वीडियो में बदलें: टास्क सबमिट करें → स्टेटस पोल करें → वीडियो लें। मुफ़्त, GPU नहीं… → <https://video.lichuanyang.top/hi/api-docs>
 - [[Self-Hosting.hi]] — Agnes Video Generator को अपने कंप्यूटर या सर्वर पर चलाएँ: मैनुअल, Docker, npm या AI एजेंट — कोई भी चुनें, पूरी तरह… → <https://video.lichuanyang.top/hi/guides/self-hosting>
+- [[Agent-Skills.hi]] — "एजेंट प्रोजेक्ट पढ़े" से "हर एजेंट में एक ही कौशल-सेट" तक — तीन स्तर → <https://video.lichuanyang.top/hi/guides/agent-skills>
 - [[Narration-Subtitles.hi]] — टॉकिंग-हेड मोड में बिल्ट-इन TTS आवाज़ और लिप सिंक होता है; सामान्य टेक्स्ट-टू-वीडियो में नैरेशन और सबटाइटल आपको खुद… → <https://video.lichuanyang.top/hi/guides/narration-subtitles>
 
 ## ✍️ प्रॉम्प्ट गाइड और उदाहरण

@@ -24,6 +24,7 @@
 - [[FAQ.fa]] — هر آنچه باید درباره Agnes Video Generator و ساخت ویدئو با هوش مصنوعی بدانید. → <https://video.lichuanyang.top/fa/faq>
 - [[API-Docs.fa]] — از یک درخواست دو خطی برای تبدیل متن به ویدیو استفاده کنید: ارسال کار → وضعیت نظرسنجی → بازیابی ویدیو. رایگان ، بدون… → <https://video.lichuanyang.top/fa/api-docs>
 - [[Self-Hosting.fa]] — Agnes Video Generator را روی کامپیوتر یا سرور خودتان اجرا کنید: دستی، Docker، npm یا AI Agent — هر کدام را انتخاب کنید؛… → <https://video.lichuanyang.top/fa/guides/self-hosting>
+- [[Agent-Skills.fa]] — از «عامل پروژه را بخواند» تا «یک مجموعه مهارت در همه عامل‌ها» — سه سطح → <https://video.lichuanyang.top/fa/guides/agent-skills>
 - [[Narration-Subtitles.fa]] — حالت سخنران صدای TTS و هم‌زمانی لب را به‌صورت داخلی دارد؛ اما تبدیل متن به ویدیوی معمولی نیازمند افزودن گویندگی و… → <https://video.lichuanyang.top/fa/guides/narration-subtitles>
 
 ## ✍️ راهنماها و مثال‌های پرامپت

@@ -19,6 +19,7 @@
 **📘 Documentation**
 - [[API-Docs]]
 - [[Self-Hosting]]
+- [[Agent-Skills]]
 - [[Narration-Subtitles]]
 
 **✍️ Prompt & Examples**

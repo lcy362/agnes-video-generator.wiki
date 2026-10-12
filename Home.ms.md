@@ -24,6 +24,7 @@ Setiap halaman wiki ini sepadan dengan halaman rasmi dan termasuk pautan luaran 
 - [[FAQ.ms]] — Semua yang anda perlu tahu tentang Agnes Video Generator dan penciptaan video AI. → <https://video.lichuanyang.top/ms/faq>
 - [[API-Docs.ms]] — Dengan dua baris permintaan ubah teks menjadi video: hantar tugas → undi status → ambil video. Percuma, tak perlu GPU,… → <https://video.lichuanyang.top/ms/api-docs>
 - [[Self-Hosting.ms]] — Jalankan Agnes Video Generator pada komputer atau pelayan anda sendiri: manual, Docker, npm atau Ejen AI — pilih… → <https://video.lichuanyang.top/ms/guides/self-hosting>
+- [[Agent-Skills.ms]] — Daripada "ejen membaca projek" hingga "satu set kemahiran dalam semua ejen" — tiga peringkat → <https://video.lichuanyang.top/ms/guides/agent-skills>
 - [[Narration-Subtitles.ms]] — Mod penceramah menyediakan suara TTS dan penyegerakan bibir secara terbina dalam; teks-ke-video biasa memerlukan anda… → <https://video.lichuanyang.top/ms/guides/narration-subtitles>
 
 ## ✍️ Panduan & Contoh Prompt

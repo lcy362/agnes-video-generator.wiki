@@ -24,6 +24,7 @@
 - [[FAQ.th]] — ทุกสิ่งที่คุณต้องรู้เกี่ยวกับ Agnes Video Generator และการสร้างวิดีโอ AI → <https://video.lichuanyang.top/th/faq>
 - [[API-Docs.th]] — เปลี่ยนข้อความเป็นวิดีโอด้วยคำขอสองบรรทัด: ส่งงาน → สำรวจสถานะ → ดึงวิดีโอ ฟรี ไม่ต้องใช้การ์ดจอ เป็นมิตรกับนักพัฒนา → <https://video.lichuanyang.top/th/api-docs>
 - [[Self-Hosting.th]] — รัน Agnes Video Generator บนคอมพิวเตอร์หรือเซิร์ฟเวอร์ของคุณเอง: manual, Docker, npm หรือ AI Agent — เลือกวิธีใดก็ได้… → <https://video.lichuanyang.top/th/guides/self-hosting>
+- [[Agent-Skills.th]] — จาก "ให้เอเจนต์อ่านโปรเจกต์" ถึง "ชุดสกิลเดียวในทุกเอเจนต์" — สามระดับ → <https://video.lichuanyang.top/th/guides/agent-skills>
 - [[Narration-Subtitles.th]] — โหมดผู้บรรยายมีเสียง TTS และการซิงค์ปากในตัว ส่วนวิดีโอจากข้อความทั่วไปต้องเพิ่มเสียงบรรยายและคำบรรยายด้วยตัวเอง → <https://video.lichuanyang.top/th/guides/narration-subtitles>
 
 ## ✍️ คู่มือและตัวอย่างพร้อมต์

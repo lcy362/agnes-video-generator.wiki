@@ -24,6 +24,7 @@ Elke pagina van deze wiki komt overeen met een officiële pagina en bevat een di
 - [[FAQ.nl]] — Alles wat u moet weten over Agnes Video Generator en AI-videocreatie. → <https://video.lichuanyang.top/nl/faq>
 - [[API-Docs.nl]] — Met twee regels request verander je tekst in video: taak indienen → status pollen → video ophalen. Gratis, geen GPU… → <https://video.lichuanyang.top/nl/api-docs>
 - [[Self-Hosting.nl]] — Draai Agnes Video Generator op je eigen computer of server: handmatig, Docker, npm of AI-agent — kies er een, volledig… → <https://video.lichuanyang.top/nl/guides/self-hosting>
+- [[Agent-Skills.nl]] — Van "de agent leest het project" tot "één skillset in elke agent" — drie niveaus → <https://video.lichuanyang.top/nl/guides/agent-skills>
 - [[Narration-Subtitles.nl]] — De spreker-modus levert ingebouwde TTS-stem en lipsynchronisatie; gewone tekst-naar-video vereist dat je voice-over en… → <https://video.lichuanyang.top/nl/guides/narration-subtitles>
 
 ## ✍️ Promptgidsen & voorbeelden
