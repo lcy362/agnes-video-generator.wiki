@@ -25,6 +25,7 @@
 - [[API-Docs.ru]] — Превратите текст в видео с помощью двухстрочного запроса: отправить задание → опросить статус → получить видео.… → <https://video.lichuanyang.top/ru/api-docs>
 - [[Self-Hosting.ru]] — Запустите Agnes Video Generator на своём компьютере или сервере: вручную, через Docker, npm или ИИ-агента — выберите… → <https://video.lichuanyang.top/ru/guides/self-hosting>
 - [[Agent-Skills.ru]] — От «агент читает проект» до «один набор навыков во всех агентах» — три уровня → <https://video.lichuanyang.top/ru/guides/agent-skills>
+- [[Manual-Mode.ru]] — Пауза на контрольных точках генерации, чтобы проверить и доработать артефакты — авто для настроения, ручной для точного… → <https://video.lichuanyang.top/ru/guides/manual-mode>
 - [[Narration-Subtitles.ru]] — Режим диктора даёт встроенный TTS-голос и синхронизацию губ; обычная генерация видео из текста требует добавлять… → <https://video.lichuanyang.top/ru/guides/narration-subtitles>
 
 ## ✍️ Руководства по промптам
@@ -42,6 +43,8 @@
 - [[Learn-Tools.ru]] — Какой инструмент ИИ-видео выбрать в 2026 году? Матрица из 6 измерений разбирает три лагеря: open-source,… → <https://video.lichuanyang.top/ru/learn/tools>
 - [[Learn-Outputs-Pipelines.ru]] — Короткие драмы, рекламные ролики, анимация стихов, электронная коммерция, цифровые ведущие, шаблонные эффекты и учебные… → <https://video.lichuanyang.top/ru/learn/outputs-pipelines>
 - [[Learn-Cost-Control.ru]] — Сколько на самом деле стоит производство видео с искусственным интеллектом? В этой статье рассчитаны три счета:… → <https://video.lichuanyang.top/ru/learn/cost-control>
+- [[Free-Tokens.ru]] — Подключите бесплатные модели AMD Radeon Cloud и OpenRouter к поставщику текста Agnes Video Generator и запускайте… → <https://video.lichuanyang.top/ru/guides/free-tokens>
+- [[Free-AI-Tools.ru]] — Используйте их с ручным режимом для более мощной бесплатной обработки → <https://video.lichuanyang.top/ru/guides/free-ai-tools>
 
 ## 💬 Сообщество
 

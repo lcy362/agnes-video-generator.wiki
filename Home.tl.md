@@ -25,6 +25,7 @@ Ang bawat pahina sa wiki na ito ay tumutugma sa isang opisyal na pahina at may k
 - [[API-Docs.tl]] — Gumamit ng dalawang linya ng kahilingan upang i-convert ang teksto sa isang video: Isumite ang gawain → Poll status →… → <https://video.lichuanyang.top/tl/api-docs>
 - [[Self-Hosting.tl]] — Patakbuhin ang Agnes Video Generator sa iyong sariling computer o server: manual, Docker, npm, o AI Agent — pumili ng… → <https://video.lichuanyang.top/tl/guides/self-hosting>
 - [[Agent-Skills.tl]] — Mula sa "basahin ng agent ang proyekto" hanggang "isang skill set sa lahat ng agent" — tatlong antas → <https://video.lichuanyang.top/tl/guides/agent-skills>
+- [[Manual-Mode.tl]] — Huminto sa mga checkpoint ng generation upang suriin o pinuhin ang mga artifact — auto para sa vibe, manwal para sa… → <https://video.lichuanyang.top/tl/guides/manual-mode>
 - [[Narration-Subtitles.tl]] — Ang talking-head mode ay may built-in na TTS voice at lip sync; ang ordinaryong text-to-video ay kailangan mong… → <https://video.lichuanyang.top/tl/guides/narration-subtitles>
 
 ## ✍️ Mga Gabay at Halimbawa ng Prompt
@@ -42,6 +43,8 @@ Ang bawat pahina sa wiki na ito ay tumutugma sa isang opisyal na pahina at may k
 - [[Learn-Tools.tl]] — Aling AI video tool ang pipiliin sa 2026? Isang 6-dimension matrix na hinahati ang tatlong camps — zero GPU na… → <https://video.lichuanyang.top/tl/learn/tools>
 - [[Learn-Outputs-Pipelines.tl]] — Short drama, promo video, poetry animation, e-commerce, digital human, templates, edukasyon — lahat ng 7 types na may… → <https://video.lichuanyang.top/tl/learn/outputs-pipelines>
 - [[Learn-Cost-Control.tl]] — Magkano ang gastos sa paggawa ng AI video? Ang artikulong ito ay nag-aayos ng tatlong account: ganap na libreng online… → <https://video.lichuanyang.top/tl/learn/cost-control>
+- [[Free-Tokens.tl]] — Ikonekta ang mga libreng modelo ng AMD Radeon Cloud at OpenRouter sa text provider ng Agnes Video Generator at… → <https://video.lichuanyang.top/tl/guides/free-tokens>
+- [[Free-AI-Tools.tl]] — I-pares sa Manual Mode para sa mas malakas at libreng processing → <https://video.lichuanyang.top/tl/guides/free-ai-tools>
 
 ## 💬 Komunidad
 

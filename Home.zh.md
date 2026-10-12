@@ -25,6 +25,7 @@
 - [[API-Docs.zh]] — 用两行请求把文字变成视频：提交任务 → 轮询状态 → 取回视频。免费、不用显卡、对开发者友好。 → <https://video.lichuanyang.top/zh/api-docs>
 - [[Self-Hosting.zh]] — 把 Agnes Video Generator 跑在自己的电脑或服务器上：手动、Docker、npm 或 AI Agent，任选一种，全程免费、无 GPU 要求。 → <https://video.lichuanyang.top/zh/guides/self-hosting>
 - [[Agent-Skills.zh]] — 从"让 Agent 读懂项目"到"一套技能装进所有 Agent"，三档由浅入深 → <https://video.lichuanyang.top/zh/guides/agent-skills>
+- [[Manual-Mode.zh]] — 在视频生成的检查点暂停，确认或修改产物后再继续——自动随性生成，手动精准出片。 → <https://video.lichuanyang.top/zh/guides/manual-mode>
 - [[Narration-Subtitles.zh]] — 数字人口播自带 TTS 配音与口型同步，普通文生视频则需要后期自行添加旁白与字幕。 → <https://video.lichuanyang.top/zh/guides/narration-subtitles>
 
 ## ✍️ 提示词指南与示例
@@ -42,6 +43,8 @@
 - [[Learn-Tools.zh]] — 2026 年 AI 视频生成工具到底怎么选？一张 6 维评价矩阵拆解三大阵营：开源自部署、在线免费、付费专业，并逐项对比 Runway、Pika、Sora、Kling、Agnes… → <https://video.lichuanyang.top/zh/learn/tools>
 - [[Learn-Outputs-Pipelines.zh]] — 短剧、宣传片、古诗动画、电商带货、数字人播报、模板特效、教学视频——AI 视频的七大产出类型逐一拆解，每类都配一条从文案策划、分镜脚本到渲染成片的完整制作流水线，并附真实实战示例与推荐工具搭配，即学即用；从零开始，一步步带你做出第一支属于自… → <https://video.lichuanyang.top/zh/learn/outputs-pipelines>
 - [[Learn-Cost-Control.zh]] — AI 视频制作到底要花多少钱？本文算清三笔账：完全免费在线平台、本地开源模型、付费商业工具，附 GPU 硬件成本明细、每月用量预估和按使用量选型的对照表，覆盖从零成本试水到专业制作的全部路径，帮你用最低预算做出满意成品，理性规划，不花冤枉钱… → <https://video.lichuanyang.top/zh/learn/cost-control>
+- [[Free-Tokens.zh]] — 把 AMD Radeon Cloud 与 OpenRouter 的免费模型接入 Agnes Video Generator 的文本供应商，零成本也能跑 AI 编剧与提示词 → <https://video.lichuanyang.top/zh/guides/free-tokens>
+- [[Free-AI-Tools.zh]] — 配合手动模式使用，免费获得更强的 AI 处理能力 → <https://video.lichuanyang.top/zh/guides/free-ai-tools>
 
 ## 💬 社区
 

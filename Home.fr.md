@@ -25,6 +25,7 @@ Chaque page de ce wiki correspond à une page officielle et inclut un lien exter
 - [[API-Docs.fr]] — Utilisez deux lignes de requête pour convertir le texte en vidéo: soumettre une tâche → sonder le statut → récupérer la… → <https://video.lichuanyang.top/fr/api-docs>
 - [[Self-Hosting.fr]] — Exécutez Agnes Video Generator sur votre propre ordinateur ou serveur : manuel, Docker, npm ou agent IA — choisissez… → <https://video.lichuanyang.top/fr/guides/self-hosting>
 - [[Agent-Skills.fr]] — De « l'agent lit le projet » à « un jeu de compétences dans chaque agent » — trois niveaux → <https://video.lichuanyang.top/fr/guides/agent-skills>
+- [[Manual-Mode.fr]] — Pause aux points de contrôle pour vérifier ou affiner les artefacts — auto pour la vibe, manuel pour une sortie précise. → <https://video.lichuanyang.top/fr/guides/manual-mode>
 - [[Narration-Subtitles.fr]] — Le mode présentateur fournit une voix TTS et une synchronisation labiale intégrées ; la vidéo classique à partir de… → <https://video.lichuanyang.top/fr/guides/narration-subtitles>
 
 ## ✍️ Guides de prompts & exemples
@@ -42,6 +43,8 @@ Chaque page de ce wiki correspond à une page officielle et inclut un lien exter
 - [[Learn-Tools.fr]] — Quel outil de vidéo IA choisir en 2026 ? Une matrice à 6 dimensions décortique les trois grandes familles : open… → <https://video.lichuanyang.top/fr/learn/tools>
 - [[Learn-Outputs-Pipelines.fr]] — Mini-séries, clips publicitaires, animations de poèmes, e-commerce, présentateurs numériques, effets de modèles et… → <https://video.lichuanyang.top/fr/learn/outputs-pipelines>
 - [[Learn-Cost-Control.fr]] — Combien coûte la production vidéo IA? Cet article règle trois comptes: une plate-forme en ligne complètement gratuite,… → <https://video.lichuanyang.top/fr/learn/cost-control>
+- [[Free-Tokens.fr]] — Branchez les modèles gratuits d’AMD Radeon Cloud et d’OpenRouter sur le fournisseur de texte d’Agnes Video Generator et… → <https://video.lichuanyang.top/fr/guides/free-tokens>
+- [[Free-AI-Tools.fr]] — Associez-les au mode manuel pour un traitement gratuit et plus puissant → <https://video.lichuanyang.top/fr/guides/free-ai-tools>
 
 ## 💬 Communauté
 

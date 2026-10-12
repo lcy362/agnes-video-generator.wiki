@@ -25,6 +25,7 @@ Mỗi trang trong wiki này tương ứng với một trang chính thức và ba
 - [[API-Docs.vi]] — Sử dụng hai dòng yêu cầu để chuyển văn bản thành video: Gửi nhiệm vụ → Trạng thái thăm dò → Lấy lại video. Miễn phí,… → <https://video.lichuanyang.top/vi/api-docs>
 - [[Self-Hosting.vi]] — Chạy Agnes Video Generator trên máy tính hoặc máy chủ của riêng bạn: thủ công, Docker, npm hoặc AI Agent — chọn một… → <https://video.lichuanyang.top/vi/guides/self-hosting>
 - [[Agent-Skills.vi]] — Từ "trợ lý đọc dự án" đến "một bộ kỹ năng trong mọi trợ lý" — ba cấp độ → <https://video.lichuanyang.top/vi/guides/agent-skills>
+- [[Manual-Mode.vi]] — Tạm dừng tại điểm kiểm tra để xem xét hoặc tinh chỉnh sản phẩm — tự động cho cảm hứng, thủ công cho đầu ra chính xác. → <https://video.lichuanyang.top/vi/guides/manual-mode>
 - [[Narration-Subtitles.vi]] — Chế độ người dẫn tự có TTS và đồng bộ khẩu hình; văn bản-tạo-video thông thường cần bạn tự thêm lồng tiếng và phụ đề. → <https://video.lichuanyang.top/vi/guides/narration-subtitles>
 
 ## ✍️ Hướng dẫn & ví dụ prompt
@@ -42,6 +43,8 @@ Mỗi trang trong wiki này tương ứng với một trang chính thức và ba
 - [[Learn-Tools.vi]] — Năm 2026 nên chọn công cụ video AI nào? Ma trận 6 chiều phân tách ba nhóm — không cần GPU vẫn bắt đầu được. → <https://video.lichuanyang.top/vi/learn/tools>
 - [[Learn-Outputs-Pipelines.vi]] — Phim ngắn, video quảng cáo, hoạt hình thơ, thương mại điện tử, người số, template, giáo dục — cả 7 loại kèm quy trình… → <https://video.lichuanyang.top/vi/learn/outputs-pipelines>
 - [[Learn-Cost-Control.vi]] — Chi phí sản xuất video AI là bao nhiêu? Bài viết này giải quyết ba tài khoản: nền tảng trực tuyến hoàn toàn miễn phí,… → <https://video.lichuanyang.top/vi/learn/cost-control>
+- [[Free-Tokens.vi]] — Nối model miễn phí của AMD Radeon Cloud và OpenRouter vào nhà cung cấp văn bản của Agnes Video Generator và chạy kịch… → <https://video.lichuanyang.top/vi/guides/free-tokens>
+- [[Free-AI-Tools.vi]] — Kết hợp với chế độ thủ công để xử lý miễn phí mạnh hơn → <https://video.lichuanyang.top/vi/guides/free-ai-tools>
 
 ## 💬 Cộng đồng
 

@@ -25,6 +25,7 @@
 - [[API-Docs.ko]] — 두 줄의 요청을 사용하여 텍스트를 비디오로 변환합니다. 작업 제출 → 상태 폴링 → 비디오 검색. 무료, 그래픽 카드 없음, 개발자에게 친화적입니다. → <https://video.lichuanyang.top/ko/api-docs>
 - [[Self-Hosting.ko]] — Agnes Video Generator를 자신의 컴퓨터나 서버에서 실행하세요: 수동, Docker, npm, AI 에이전트 — 하나만 선택하면 완전 무료, GPU 불필요. → <https://video.lichuanyang.top/ko/guides/self-hosting>
 - [[Agent-Skills.ko]] — "에이전트가 프로젝트를 읽게 하기"부터 "하나의 스킬 세트를 모든 에이전트에"까지 3단계 → <https://video.lichuanyang.top/ko/guides/agent-skills>
+- [[Manual-Mode.ko]] — 생성 체크포인트에서 일시 정지하여 산출물을 확인·수정한 뒤 계속 — 자동은 감성 생성, 수동은 정밀 출력. → <https://video.lichuanyang.top/ko/guides/manual-mode>
 - [[Narration-Subtitles.ko]] — 토킹헤드 모드는 TTS 음성과 립싱크가 기본 제공되지만, 일반 텍스트-투-비디오는 내레이션과 자막을 직접 추가해야 합니다. → <https://video.lichuanyang.top/ko/guides/narration-subtitles>
 
 ## ✍️ 프롬프트 가이드 및 예시
@@ -42,6 +43,8 @@
 - [[Learn-Tools.ko]] — 2026년 AI 비디오 도구는 어떻게 고를까? 6차원 매트릭스로 오픈소스·온라인·전문 도구 3대 진영을 철저히 비교하고, Agnes·Runway·Pika·Sora 등 대표 도구의 장단점을 정리합니다. GPU가… → <https://video.lichuanyang.top/ko/learn/tools>
 - [[Learn-Outputs-Pipelines.ko]] — 숏드라마, 홍보 영상, 시 애니메이션, 이커머스 광고, 디지털 앵커, 템플릿 효과, 교육 영상——AI 비디오의 7가지 산출물 유형을 하나씩 분석하고 아이디어에서 완성 영상까지 각각에 맞는 제작 파이프라인과 실전… → <https://video.lichuanyang.top/ko/learn/outputs-pipelines>
 - [[Learn-Cost-Control.ko]] — AI 동영상 제작 비용은 도대체 얼마일까요? 이 글은 세 가지 장부를 계산한다: 완전 무료 온라인 플랫폼, 로컬 오픈 소스 모델, 유료 비즈니스 도구, GPU 하드웨어 비용 내역, 월별 사용량 예상 및 사용량에… → <https://video.lichuanyang.top/ko/learn/cost-control>
+- [[Free-Tokens.ko]] — AMD Radeon Cloud와 OpenRouter 무료 모델을 Agnes Video Generator의 텍스트 공급자에 연결해 AI 시나리오와 프롬프트를 비용 없이 돌리세요 → <https://video.lichuanyang.top/ko/guides/free-tokens>
+- [[Free-AI-Tools.ko]] — 수동 모드와 함께 사용해 더 강력한 AI 처리를 무료로 → <https://video.lichuanyang.top/ko/guides/free-ai-tools>
 
 ## 💬 커뮤니티
 

@@ -25,6 +25,7 @@
 - [[API-Docs.bn]] — অনুরোধের দুই লাইনের সাথে পাঠ্যকে ভিডিওতে পরিণত করুন: টাস্ক জমা দিন → পোল স্ট্যাটাস → ভিডিওটি পুনরুদ্ধার করুন ।… → <https://video.lichuanyang.top/bn/api-docs>
 - [[Self-Hosting.bn]] — Agnes Video Generator নিজের কম্পিউটার বা সার্ভারে চালান: ম্যানুয়াল, Docker, npm বা AI Agent — যেকোনো একটি বেছে নিন,… → <https://video.lichuanyang.top/bn/guides/self-hosting>
 - [[Agent-Skills.bn]] — "এজেন্ট প্রকল্প পড়বে" থেকে "প্রতিটি এজেন্টে একই স্কিল-সেট" — তিনটি স্তর → <https://video.lichuanyang.top/bn/guides/agent-skills>
+- [[Manual-Mode.bn]] — জেনারেশন চেকপয়েন্টে বিরতি দিয়ে আর্টিফ্যাক্ট পর্যালোচনা বা পরিমার্জন করুন — অটো ভাইবের জন্য, ম্যানুয়াল নির্ভুল… → <https://video.lichuanyang.top/bn/guides/manual-mode>
 - [[Narration-Subtitles.bn]] — টকিং-হেড মোডে বিল্ট-ইন TTS ভয়েস ও ঠোঁট সিঙ্ক থাকে; সাধারণ টেক্সট-টু-ভিডিওতে ন্যারেশন ও সাবটাইটেল নিজে যোগ করতে হয়। → <https://video.lichuanyang.top/bn/guides/narration-subtitles>
 
 ## ✍️ প্রম্পট গাইড এবং উদাহরণ
@@ -42,6 +43,8 @@
 - [[Learn-Tools.bn]] — ২০২৬ সালে কোন AI ভিডিও টুল বেছে নেবেন? ৬-ডাইমেনশন ম্যাট্রিক্সে তিনটি শিবির — GPU ছাড়াই শুরু করা যায়। → <https://video.lichuanyang.top/bn/learn/tools>
 - [[Learn-Outputs-Pipelines.bn]] — শর্ট ড্রামা, প্রোমো ভিডিও, কবিতা অ্যানিমেশন, ই-কমার্স, ডিজিটাল হিউম্যান, টেমপ্লেট, শিক্ষা — মিলে যাওয়া পাইপলাইন-সহ সব… → <https://video.lichuanyang.top/bn/learn/outputs-pipelines>
 - [[Learn-Cost-Control.bn]] — এআই ভিডিও তৈরি করতে কত খরচ হয়? এই নিবন্ধটি তিনটি অ্যাকাউন্ট গণনা করে: সম্পূর্ণ বিনামূল্যের অনলাইন প্ল্যাটফর্ম,… → <https://video.lichuanyang.top/bn/learn/cost-control>
+- [[Free-Tokens.bn]] — AMD Radeon Cloud ও OpenRouter-এর ফ্রি মডেল Agnes Video Generator-এর টেক্সট প্রোভাইডারে যুক্ত করুন এবং শূন্য খরচে AI… → <https://video.lichuanyang.top/bn/guides/free-tokens>
+- [[Free-AI-Tools.bn]] — ম্যানুয়াল মোডের সাথে যুক্ত করে আরও শক্তিশালী, বিনামূল্যের প্রসেসিং → <https://video.lichuanyang.top/bn/guides/free-ai-tools>
 
 ## 💬 কমিউনিটি
 

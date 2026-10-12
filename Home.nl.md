@@ -25,6 +25,7 @@ Elke pagina van deze wiki komt overeen met een officiële pagina en bevat een di
 - [[API-Docs.nl]] — Met twee regels request verander je tekst in video: taak indienen → status pollen → video ophalen. Gratis, geen GPU… → <https://video.lichuanyang.top/nl/api-docs>
 - [[Self-Hosting.nl]] — Draai Agnes Video Generator op je eigen computer of server: handmatig, Docker, npm of AI-agent — kies er een, volledig… → <https://video.lichuanyang.top/nl/guides/self-hosting>
 - [[Agent-Skills.nl]] — Van "de agent leest het project" tot "één skillset in elke agent" — drie niveaus → <https://video.lichuanyang.top/nl/guides/agent-skills>
+- [[Manual-Mode.nl]] — Pauzeer bij generatiecontrolepunten om artefacten te controleren of verfijnen — auto voor vibe, handmatig voor… → <https://video.lichuanyang.top/nl/guides/manual-mode>
 - [[Narration-Subtitles.nl]] — De spreker-modus levert ingebouwde TTS-stem en lipsynchronisatie; gewone tekst-naar-video vereist dat je voice-over en… → <https://video.lichuanyang.top/nl/guides/narration-subtitles>
 
 ## ✍️ Promptgidsen & voorbeelden
@@ -42,6 +43,8 @@ Elke pagina van deze wiki komt overeen met een officiële pagina en bevat een di
 - [[Learn-Tools.nl]] — Welke AI-videotool kies je in 2026? Een 6-dimensionale matrix ontleedt de drie grote groepen: opensource, online… → <https://video.lichuanyang.top/nl/learn/tools>
 - [[Learn-Outputs-Pipelines.nl]] — Korte drama's, promotievideo's, gedichtanimaties, e-commerce, digitale presentatoren, template-effecten en educatieve… → <https://video.lichuanyang.top/nl/learn/outputs-pipelines>
 - [[Learn-Cost-Control.nl]] — Wat kost het maken van een AI-video eigenlijk? Dit artikel berekent drie soorten rekeningen: volledig gratis online… → <https://video.lichuanyang.top/nl/learn/cost-control>
+- [[Free-Tokens.nl]] — Koppel de gratis modellen van AMD Radeon Cloud en OpenRouter aan de tekstprovider van Agnes Video Generator en draai… → <https://video.lichuanyang.top/nl/guides/free-tokens>
+- [[Free-AI-Tools.nl]] — Combineer ze met de handmatige modus voor krachtigere, gratis verwerking → <https://video.lichuanyang.top/nl/guides/free-ai-tools>
 
 ## 💬 Community
 

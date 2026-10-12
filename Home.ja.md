@@ -25,6 +25,7 @@
 - [[API-Docs.ja]] — 2 行のリクエストを使用してテキストをビデオに変換します。タスクの送信 → ステータスのポーリング → ビデオの取得。無料、ビデオカード不要、開発者に優しい。 → <https://video.lichuanyang.top/ja/api-docs>
 - [[Self-Hosting.ja]] — Agnes Video Generator を自分のパソコンやサーバーで実行：手動、Docker、npm、AIエージェント — どれかひとつを選ぶだけで、完全無料、GPU不要。 → <https://video.lichuanyang.top/ja/guides/self-hosting>
 - [[Agent-Skills.ja]] — 「エージェントにプロジェクトを読ませる」から「1 つのスキルを全エージェントへ」まで 3 段階 → <https://video.lichuanyang.top/ja/guides/agent-skills>
+- [[Manual-Mode.ja]] — 生成のチェックポイントで一時停止し、成果物を確認・修正してから続行 — 自動は気軽な生成、手動は精密な出力。 → <https://video.lichuanyang.top/ja/guides/manual-mode>
 - [[Narration-Subtitles.ja]] — トーキングヘッドモードにはTTS音声と口元の同期が標準搭載。通常のテキスト→動画ではナレーションと字幕を自分で追加する必要があります。 → <https://video.lichuanyang.top/ja/guides/narration-subtitles>
 
 ## ✍️ プロンプトガイドと例
@@ -42,6 +43,8 @@
 - [[Learn-Tools.ja]] — 2026年のAI動画ツールはどう選ぶ？6次元マトリクスでオープンソース・オンライン・プロ用の三大陣営を徹底比較し、Agnes・Runway・Pika・Soraなど代表ツールの長所を解説。GPUゼロでも始められ、プロ級の成果物を作れます。 → <https://video.lichuanyang.top/ja/learn/tools>
 - [[Learn-Outputs-Pipelines.ja]] — ショートドラマ、PR映像、詩アニメーション、ECプロモ、デジタルアナウンサー、テンプレート効果、教育動画——AI動画の7つの出力タイプをひとつずつ解説し、企画から完成動画までの制作パイプラインと実践例、おすすめツールを網羅します。 → <https://video.lichuanyang.top/ja/learn/outputs-pipelines>
 - [[Learn-Cost-Control.ja]] — AI動画制作にはいくらかかるのか？この記事では、完全に無料のオンライン プラットフォーム、ローカル オープン ソース モデル、有料のビジネス ツール、GPU ハードウェア… → <https://video.lichuanyang.top/ja/learn/cost-control>
+- [[Free-Tokens.ja]] — AMD Radeon Cloud と OpenRouter の無料モデルを Agnes Video Generator のテキストプロバイダーに接続し、AI 脚本とプロンプトを無料で回す → <https://video.lichuanyang.top/ja/guides/free-tokens>
+- [[Free-AI-Tools.ja]] — 手動モードと併用して、より強力な AI 処理を無料で → <https://video.lichuanyang.top/ja/guides/free-ai-tools>
 
 ## 💬 コミュニティ
 

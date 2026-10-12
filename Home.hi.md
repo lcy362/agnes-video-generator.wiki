@@ -25,6 +25,7 @@
 - [[API-Docs.hi]] — दो लाइन रिक्वेस्ट से टेक्स्ट को वीडियो में बदलें: टास्क सबमिट करें → स्टेटस पोल करें → वीडियो लें। मुफ़्त, GPU नहीं… → <https://video.lichuanyang.top/hi/api-docs>
 - [[Self-Hosting.hi]] — Agnes Video Generator को अपने कंप्यूटर या सर्वर पर चलाएँ: मैनुअल, Docker, npm या AI एजेंट — कोई भी चुनें, पूरी तरह… → <https://video.lichuanyang.top/hi/guides/self-hosting>
 - [[Agent-Skills.hi]] — "एजेंट प्रोजेक्ट पढ़े" से "हर एजेंट में एक ही कौशल-सेट" तक — तीन स्तर → <https://video.lichuanyang.top/hi/guides/agent-skills>
+- [[Manual-Mode.hi]] — जनरेशन चेकपॉइंट्स पर रुककर आर्टिफैक्ट्स की समीक्षा या सुधार करें — ऑटो वाइब के लिए, मैनुअल सटीक आउटपुट के लिए। → <https://video.lichuanyang.top/hi/guides/manual-mode>
 - [[Narration-Subtitles.hi]] — टॉकिंग-हेड मोड में बिल्ट-इन TTS आवाज़ और लिप सिंक होता है; सामान्य टेक्स्ट-टू-वीडियो में नैरेशन और सबटाइटल आपको खुद… → <https://video.lichuanyang.top/hi/guides/narration-subtitles>
 
 ## ✍️ प्रॉम्प्ट गाइड और उदाहरण
@@ -42,6 +43,8 @@
 - [[Learn-Tools.hi]] — 2026 में कौन सा AI वीडियो टूल चुनें? 6-आयामी मैट्रिक्स तीन कैंप को समझाता है — ज़ीरो GPU से शुरुआत संभव है। → <https://video.lichuanyang.top/hi/learn/tools>
 - [[Learn-Outputs-Pipelines.hi]] — शॉर्ट ड्रामा, प्रोमो वीडियो, कविता एनीमेशन, ई-कॉमर्स, डिजिटल ह्यूमन, टेम्पलेट, शिक्षा — मैचिंग पाइपलाइन के साथ सभी 7… → <https://video.lichuanyang.top/hi/learn/outputs-pipelines>
 - [[Learn-Cost-Control.hi]] — AI वीडियो बनाने में असल में कितना खर्च आता है? यह लेख तीन तरह के हिसाब लगाता है: पूरी तरह मुफ़्त ऑनलाइन प्लेटफ़ॉर्म,… → <https://video.lichuanyang.top/hi/learn/cost-control>
+- [[Free-Tokens.hi]] — AMD Radeon Cloud और OpenRouter के मुफ़्त मॉडल को Agnes Video Generator के टेक्स्ट प्रोवाइडर से जोड़ें और AI… → <https://video.lichuanyang.top/hi/guides/free-tokens>
+- [[Free-AI-Tools.hi]] — मैनुअल मोड के साथ जोड़कर मुफ्त में और मजबूत प्रोसेसिंग पाएं → <https://video.lichuanyang.top/hi/guides/free-ai-tools>
 
 ## 💬 समुदाय
 

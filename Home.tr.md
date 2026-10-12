@@ -25,6 +25,7 @@ Bu wiki'deki her sayfa resmi bir sayfaya karşılık gelir ve web sitesindeki ka
 - [[API-Docs.tr]] — Metni videoya dönüştürmek için iki satırlık istek kullanın: Görevi gönder → Durumu anket et → Videoyu al. Ücretsiz,… → <https://video.lichuanyang.top/tr/api-docs>
 - [[Self-Hosting.tr]] — Agnes Video Generator'ı kendi bilgisayarınızda veya sunucunuzda çalıştırın: manuel, Docker, npm veya AI Agent —… → <https://video.lichuanyang.top/tr/guides/self-hosting>
 - [[Agent-Skills.tr]] — «Ajan projeyi okusun»dan «tüm ajanlarda tek beceri seti»ne — üç kademe → <https://video.lichuanyang.top/tr/guides/agent-skills>
+- [[Manual-Mode.tr]] — Üretim kontrol noktalarında duraklayıp ürünleri gözden geçirin veya iyileştirin — otomatik vibe için, manuel hassas… → <https://video.lichuanyang.top/tr/guides/manual-mode>
 - [[Narration-Subtitles.tr]] — Konuşmacı modu TTS ses ve dudak senkronunu kendi içinde sunar; sıradan metinden videoya ise seslendirme ve altyazıyı… → <https://video.lichuanyang.top/tr/guides/narration-subtitles>
 
 ## ✍️ Prompt Rehberleri ve Örnekler
@@ -42,6 +43,8 @@ Bu wiki'deki her sayfa resmi bir sayfaya karşılık gelir ve web sitesindeki ka
 - [[Learn-Tools.tr]] — 2026'da hangi yapay zekâ video aracını seçmeli? 6 boyutlu bir matris üç kampı çözümlüyor — başlamak için sıfır GPU… → <https://video.lichuanyang.top/tr/learn/tools>
 - [[Learn-Outputs-Pipelines.tr]] — Kısa dizi, tanıtım videosu, şiir animasyonu, e-ticaret, dijital insan, şablonlar, eğitim — eşleşen iş akışlarıyla 7… → <https://video.lichuanyang.top/tr/learn/outputs-pipelines>
 - [[Learn-Cost-Control.tr]] — Yapay zeka video üretiminin maliyeti ne kadar? Bu makale üç hesap çözdü: tamamen ücretsiz çevrimiçi platform, yerel… → <https://video.lichuanyang.top/tr/learn/cost-control>
+- [[Free-Tokens.tr]] — AMD Radeon Cloud ve OpenRouter ücretsiz modellerini Agnes Video Generator’ın metin sağlayıcısına bağlayın, AI senaryo… → <https://video.lichuanyang.top/tr/guides/free-tokens>
+- [[Free-AI-Tools.tr]] — Manuel Mod ile birleştirip daha güçlü, ücretsiz işleme alın → <https://video.lichuanyang.top/tr/guides/free-ai-tools>
 
 ## 💬 Topluluk
 

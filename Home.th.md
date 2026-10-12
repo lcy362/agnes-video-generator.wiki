@@ -25,6 +25,7 @@
 - [[API-Docs.th]] — เปลี่ยนข้อความเป็นวิดีโอด้วยคำขอสองบรรทัด: ส่งงาน → สำรวจสถานะ → ดึงวิดีโอ ฟรี ไม่ต้องใช้การ์ดจอ เป็นมิตรกับนักพัฒนา → <https://video.lichuanyang.top/th/api-docs>
 - [[Self-Hosting.th]] — รัน Agnes Video Generator บนคอมพิวเตอร์หรือเซิร์ฟเวอร์ของคุณเอง: manual, Docker, npm หรือ AI Agent — เลือกวิธีใดก็ได้… → <https://video.lichuanyang.top/th/guides/self-hosting>
 - [[Agent-Skills.th]] — จาก "ให้เอเจนต์อ่านโปรเจกต์" ถึง "ชุดสกิลเดียวในทุกเอเจนต์" — สามระดับ → <https://video.lichuanyang.top/th/guides/agent-skills>
+- [[Manual-Mode.th]] — หยุดที่จุดตรวจสอบเพื่อตรวจสอบหรือปรับแต่งผลงาน — อัตโนมัติสำหรับอารมณ์ แมนนวลสำหรับเอาต์พุตแม่นยำ → <https://video.lichuanyang.top/th/guides/manual-mode>
 - [[Narration-Subtitles.th]] — โหมดผู้บรรยายมีเสียง TTS และการซิงค์ปากในตัว ส่วนวิดีโอจากข้อความทั่วไปต้องเพิ่มเสียงบรรยายและคำบรรยายด้วยตัวเอง → <https://video.lichuanyang.top/th/guides/narration-subtitles>
 
 ## ✍️ คู่มือและตัวอย่างพร้อมต์
@@ -42,6 +43,8 @@
 - [[Learn-Tools.th]] — ในปี 2026 ควรเลือกเครื่องมือวิดีโอ AI ตัวไหน? เมทริกซ์ 6 มิติแยกแยะสามกลุ่ม — เริ่มต้นได้โดยไม่ต้องใช้ GPU → <https://video.lichuanyang.top/th/learn/tools>
 - [[Learn-Outputs-Pipelines.th]] — ซีรีส์สั้น วิดีโอโปรโมต แอนิเมชันบทกวี อีคอมเมิร์ซ มนุษย์ดิจิทัล เทมเพลต การศึกษา — ทั้ง 7 ประเภทพร้อมไปป์ไลน์ที่ตรงกัน → <https://video.lichuanyang.top/th/learn/outputs-pipelines>
 - [[Learn-Cost-Control.th]] — การทำวิดีโอ AI มีค่าใช้จ่ายเท่าไหร่? บทความนี้คำนวณบัญชีสามบัญชี: แพลตฟอร์มออนไลน์ฟรีอย่างสมบูรณ์… → <https://video.lichuanyang.top/th/learn/cost-control>
+- [[Free-Tokens.th]] — เชื่อมโมเดลฟรีของ AMD Radeon Cloud และ OpenRouter เข้ากับผู้ให้บริการข้อความของ Agnes Video Generator แล้วรันการเขียนบท… → <https://video.lichuanyang.top/th/guides/free-tokens>
+- [[Free-AI-Tools.th]] — ใช้ร่วมกับโหมดแมนนวลเพื่อประมวลผลฟรีที่ทรงพลังขึ้น → <https://video.lichuanyang.top/th/guides/free-ai-tools>
 
 ## 💬 ชุมชน
 

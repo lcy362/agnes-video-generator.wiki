@@ -25,6 +25,7 @@
 - [[API-Docs.ar]] — استخدم طلبًا مكونًا من سطرين لتحويل النص إلى فيديو: إرسال المهمة → حالة الاستطلاع → استرداد الفيديو. مجاني ، بدون بطاقة… → <https://video.lichuanyang.top/ar/api-docs>
 - [[Self-Hosting.ar]] — شغّل Agnes Video Generator على جهازك أو خادمك: يدوي، Docker، npm أو AI Agent — اختر أي طريقة، مجاني تمامًا، بدون GPU. → <https://video.lichuanyang.top/ar/guides/self-hosting>
 - [[Agent-Skills.ar]] — من «يقرأ الوكيل المشروع» إلى «حزمة مهارات واحدة في كل وكيل» — ثلاث مستويات → <https://video.lichuanyang.top/ar/guides/agent-skills>
+- [[Manual-Mode.ar]] — توقف عند نقاط التحقق لمراجعة أو تحسين المنتجات — التلقائي للحالة، اليدوي لإخراج دقيق. → <https://video.lichuanyang.top/ar/guides/manual-mode>
 - [[Narration-Subtitles.ar]] — وضع المتحدث يوفر صوت TTS ومزامنة الشفاه بشكل مدمج؛ بينما يتطلب تحويل النص إلى فيديو العادي إضافة التعليق الصوتي… → <https://video.lichuanyang.top/ar/guides/narration-subtitles>
 
 ## ✍️ أدلة وأمثلة الأوامر
@@ -42,6 +43,8 @@
 - [[Learn-Tools.ar]] — أي أداة فيديو AI تختار في 2026؟ مصفوفة من 6 أبعاد تفكك ثلاثة معسكرات — بدون الحاجة إلى GPU للبدء. → <https://video.lichuanyang.top/ar/learn/tools>
 - [[Learn-Outputs-Pipelines.ar]] — دراما قصيرة، فيديو ترويجي، رسوم متحركة شعرية، تجارة إلكترونية، إنسان رقمي، قوالب، تعليم — جميع الأنواع السبعة مع خطوط… → <https://video.lichuanyang.top/ar/learn/outputs-pipelines>
 - [[Learn-Cost-Control.ar]] — ما هي تكلفة إنتاج الفيديو بالذكاء الاصطناعي ؟ تحسب هذه المقالة ثلاثة حسابات: منصة مجانية تمامًا عبر الإنترنت ، ونموذج… → <https://video.lichuanyang.top/ar/learn/cost-control>
+- [[Free-Tokens.ar]] — اربط نماذج AMD Radeon Cloud وOpenRouter المجانية بمزوّد النصوص في Agnes Video Generator وشغّل كتابة السيناريو بالذكاء… → <https://video.lichuanyang.top/ar/guides/free-tokens>
+- [[Free-AI-Tools.ar]] — استخدمها مع الوضع اليدوي لمعالجة مجانية أقوى → <https://video.lichuanyang.top/ar/guides/free-ai-tools>
 
 ## 💬 المجتمع
 

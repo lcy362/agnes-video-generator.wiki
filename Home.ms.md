@@ -25,6 +25,7 @@ Setiap halaman wiki ini sepadan dengan halaman rasmi dan termasuk pautan luaran 
 - [[API-Docs.ms]] — Dengan dua baris permintaan ubah teks menjadi video: hantar tugas → undi status → ambil video. Percuma, tak perlu GPU,… → <https://video.lichuanyang.top/ms/api-docs>
 - [[Self-Hosting.ms]] — Jalankan Agnes Video Generator pada komputer atau pelayan anda sendiri: manual, Docker, npm atau Ejen AI — pilih… → <https://video.lichuanyang.top/ms/guides/self-hosting>
 - [[Agent-Skills.ms]] — Daripada "ejen membaca projek" hingga "satu set kemahiran dalam semua ejen" — tiga peringkat → <https://video.lichuanyang.top/ms/guides/agent-skills>
+- [[Manual-Mode.ms]] — Berhenti seketika di titik semakan untuk menyemak atau memperhalus artifak — auto untuk vibe, manual untuk output tepat. → <https://video.lichuanyang.top/ms/guides/manual-mode>
 - [[Narration-Subtitles.ms]] — Mod penceramah menyediakan suara TTS dan penyegerakan bibir secara terbina dalam; teks-ke-video biasa memerlukan anda… → <https://video.lichuanyang.top/ms/guides/narration-subtitles>
 
 ## ✍️ Panduan & Contoh Prompt
@@ -42,6 +43,8 @@ Setiap halaman wiki ini sepadan dengan halaman rasmi dan termasuk pautan luaran 
 - [[Learn-Tools.ms]] — Bagaimana memilih alat video AI pada 2026? Matriks 6 dimensi membedah tiga kumpulan utama: sumber terbuka, platform… → <https://video.lichuanyang.top/ms/learn/tools>
 - [[Learn-Outputs-Pipelines.ms]] — Drama pendek, video promosi, animasi puisi, e-dagang, penyampai digital, kesan templat dan video pendidikan — tujuh… → <https://video.lichuanyang.top/ms/learn/outputs-pipelines>
 - [[Learn-Cost-Control.ms]] — Buat video AI sebenarnya kena bayar berapa? Artikel ini kira tiga jenis akaun: platform dalam talian percuma… → <https://video.lichuanyang.top/ms/learn/cost-control>
+- [[Free-Tokens.ms]] — Sambungkan model percuma AMD Radeon Cloud dan OpenRouter ke pembekal teks Agnes Video Generator dan jalankan penulisan… → <https://video.lichuanyang.top/ms/guides/free-tokens>
+- [[Free-AI-Tools.ms]] — Gunakan dengan Mod Manual untuk pemprosesan percuma yang lebih kuat → <https://video.lichuanyang.top/ms/guides/free-ai-tools>
 
 ## 💬 Komuniti
 

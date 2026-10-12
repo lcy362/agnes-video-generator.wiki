@@ -25,6 +25,7 @@ Setiap halaman wiki ini bersesuaian dengan halaman resmi dan menyertakan tautan 
 - [[API-Docs.id]] — Dengan dua baris request ubah teks jadi video: kirim tugas → polling status → ambil video. Gratis, tidak perlu GPU,… → <https://video.lichuanyang.top/id/api-docs>
 - [[Self-Hosting.id]] — Jalankan Agnes Video Generator di komputer atau server Anda sendiri: manual, Docker, npm, atau Agen AI — pilih salah… → <https://video.lichuanyang.top/id/guides/self-hosting>
 - [[Agent-Skills.id]] — Dari "agen membaca proyek" hingga "satu set keterampilan di semua agen" — tiga tingkat → <https://video.lichuanyang.top/id/guides/agent-skills>
+- [[Manual-Mode.id]] — Jeda di titik pemeriksaan untuk meninjau atau menyempurnakan artefak — auto untuk vibe, manual untuk output presisi. → <https://video.lichuanyang.top/id/guides/manual-mode>
 - [[Narration-Subtitles.id]] — Mode pembicara menyediakan suara TTS dan sinkronisasi bibir bawaan; teks-ke-video biasa mengharuskan Anda menambahkan… → <https://video.lichuanyang.top/id/guides/narration-subtitles>
 
 ## ✍️ Panduan & Contoh Prompt
@@ -42,6 +43,8 @@ Setiap halaman wiki ini bersesuaian dengan halaman resmi dan menyertakan tautan 
 - [[Learn-Tools.id]] — Bagaimana memilih alat video AI di tahun 2026? Matriks 6 dimensi membedah tiga kubu besar: open source, platform… → <https://video.lichuanyang.top/id/learn/tools>
 - [[Learn-Outputs-Pipelines.id]] — Drama pendek, video promosi, animasi puisi, e-commerce, penyiar digital, efek templat, dan video pendidikan — tujuh… → <https://video.lichuanyang.top/id/learn/outputs-pipelines>
 - [[Learn-Cost-Control.id]] — Bikin video AI sebenarnya bayar berapa? Artikel ini menghitung tiga jenis akun: platform online gratis sepenuhnya,… → <https://video.lichuanyang.top/id/learn/cost-control>
+- [[Free-Tokens.id]] — Sambungkan model gratis AMD Radeon Cloud dan OpenRouter ke penyedia teks Agnes Video Generator dan jalankan penulisan… → <https://video.lichuanyang.top/id/guides/free-tokens>
+- [[Free-AI-Tools.id]] — Padukan dengan Mode Manual untuk pemrosesan gratis yang lebih kuat → <https://video.lichuanyang.top/id/guides/free-ai-tools>
 
 ## 💬 Komunitas
 

@@ -20,6 +20,7 @@
 - [[API-Docs]]
 - [[Self-Hosting]]
 - [[Agent-Skills]]
+- [[Manual-Mode]]
 - [[Narration-Subtitles]]
 
 **✍️ Prompt & Examples**
@@ -45,3 +46,5 @@
 - [[Tools-Social-Media]]
 - [[Tools-TikTok]]
 - [[Tools-YouTube]]
+- [[Free-AI-Tools]]
+- [[Free-Tokens]]
