@@ -3,43 +3,35 @@
 
 # Deixe um agente de IA operar este projeto
 
-De «o agente lê o projeto» a «um conjunto de habilidades em todos os agentes» — três níveis
+Instale uma skill e depois descreva o resultado que você quer
 
-Este projeto inclui um AGENTS.md escrito para assistentes de código com IA: com esse único documento, um agente instala o projeto, gera vídeos e descobre por que uma execução falhou. Quer pular a etapa de «aprender primeiro»? Instale o conjunto de habilidades. Alterna entre agentes? Há um terceiro nível.
+A skill é autônoma — instala o serviço, produz o vídeo e descobre as falhas sozinha; este projeto é apenas o motor que ela conduz. Você não clona este repositório nem decora comando algum.
 
 > 📖 **Official page:** [Deixe um agente de IA operar este projeto](https://video.lichuanyang.top/pt/guides/agent-skills)
 > 🔗 **原文链接：** https://video.lichuanyang.top/pt/guides/agent-skills
 
-## Três níveis
+## O que ela faz: um ciclo
 
-### 1. Nível 1: aponte o agente para este repositório
+- Instalar: sondar o ambiente, pedir consentimento, instalar o serviço em `~/.agnes-video`, iniciar e verificar
+- Criar: escolher o pipeline, receber a chave de API com segurança, enviar a tarefa e reportar o progresso
+- Entregar: copiar o arquivo para o diretório de saída e informar caminho, duração e resolução
+- Diagnosticar: em caso de falha, reunir evidências e classificar como configuração, capacidade do upstream ou defeito real
+- Corrigir: após sua aprovação, corrigir um defeito pequeno, rodar a pré-verificação e abrir um PR
 
-O repositório inclui AGENTS.md com os requisitos de ambiente, a lista de verificação de implantação em quatro camadas e as convenções compartilhadas (prefixos de log, modelo de repetição, regras de i18n). Clone-o e entregue a frase abaixo ao seu agente.
-
-> Leia o AGENTS.md deste projeto, instale as dependências, configure a chave de API e inicie o servidor.
-
-> Rode as verificações de implantação.
-
-Limitação: o AGENTS.md fica no repositório, então o agente precisa conseguir lê-lo — e ele cobre tanto alterar o código quanto operá-lo.
-
-### 2. Nível 2: instale o conjunto de habilidades
-
-O conjunto reúne as operações do dia a dia em três habilidades prontas, para o agente não precisar descobrir o projeto. São apenas documentação e scripts pequenos — sem código do serviço, e nenhuma chave passa por eles.
-
-**As três habilidades**
-
-- Uso: implantar, escolher modo, enviar e acompanhar uma tarefa, editar artefatos nos pontos de verificação do modo manual
-- Diagnóstico: descobrir a causa real de uma falha e se vale corrigi-la
-- Contribuição: alterar o código e passar a PR pela CI
+## Instalação: dois comandos
 
 **Recomendado: instalar com o flint**
 
-O flint é um gerenciador de habilidades local-first e de código aberto: mantenha as habilidades num só lugar, registre-as uma vez e distribua-as por qualquer diretório de agente ou projeto. Ele lê apenas fontes locais e nunca clona por você: a fonte registrada é o diretório clonado acima. Livre e gratuito, uma estrela é bem-vinda.
+O flint é um gerenciador de skills local-first e de código aberto: registre esta skill uma vez e distribua para qualquer diretório de agente ou projeto. Ele trabalha apenas com fontes locais e nunca clona por você, então a fonte registrada é o diretório que você clonou acima. Gratuito e aberto; uma estrela é bem-vinda.
 
 ```bash
 git clone https://github.com/lcy362/agnes-video-generator-skills.git
-npx flint-skills-hub          # Sources → add the cloned directory
+npx flint-skills-hub          # Sources → add the cloned directory (flint reads its skills/ subdirectory)
 ```
+
+**O agente instala o serviço sozinho**
+
+A skill instala e inicia o serviço sob demanda, então não é preciso clonar nada antes. Runtime, configuração e vídeos finais ficam na mesma raiz de dados, e as execuções seguintes não instalam nada.
 
 **Ou: copiar à mão (sem o flint)**
 
@@ -47,9 +39,9 @@ npx flint-skills-hub          # Sources → add the cloned directory
 cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
 ```
 
-As mesmas habilidades são pastas comuns: copie-as para o .agents/skills/ de um projeto (qualquer agente que leia essa pasta). O custo: repetir em cada projeto e a cada agente novo.
+A mesma skill é um diretório comum: copie para .agents/skills/ de um projeto (qualquer agente que leia esse diretório pode usá-la). O custo: repetir por projeto e por cada novo agente.
 
-**Depois, peça resultados**
+## Depois, peça resultados
 
 - Minha tarefa falhou — descubra a causa e diga se vale corrigir.
 - O vídeo criativo saiu sem som. Quero narração e legendas — configure e execute.
@@ -58,23 +50,11 @@ As mesmas habilidades são pastas comuns: copie-as para o .agents/skills/ de um 
 - [Repositório de habilidades](https://github.com/lcy362/agnes-video-generator-skills)
 - [Guia completo (documentos do repositório)](https://github.com/lcy362/agnes-video-generator/blob/master/docs/public/agent-operations.md)
 
-### 3. Nível 3: um conjunto de habilidades, todos os agentes
-
-Se você alterna entre agentes, registre o repositório de habilidades uma vez no flint, um gerenciador de habilidades local: ele vincula ou copia as habilidades para cada diretório de agente e de projeto que você usa. Tudo roda localmente — sem nuvem, conta ou telemetria.
-
-- [Flint](https://github.com/lcy362/flint)
-
 ## Onde o agente mais ajuda: o modo manual
 
 O modo manual pausa o fluxo em um ponto de verificação: o agente lê o manifesto de artefatos, edita o arquivo no lugar, mostra quais etapas seguintes serão refeitas e aprova. «Refine a narração» vira um único pedido.
 
 - [Guia do modo manual](https://video.lichuanyang.top/pt/guides/manual-mode)
-
-## Como se diferenciam
-
-- AGENTS.md — para alterar o código deste projeto
-- O conjunto de habilidades — para operar este projeto
-- Esta página — o resumo autoritativo citado pelo site
 
 ## Comece agora
 

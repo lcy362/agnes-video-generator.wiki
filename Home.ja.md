@@ -24,7 +24,7 @@
 - [[FAQ.ja]] — Agnes Video GeneratorとAI動画作成について、知っておくべきことをすべてご紹介します。 → <https://video.lichuanyang.top/ja/faq>
 - [[API-Docs.ja]] — 2 行のリクエストを使用してテキストをビデオに変換します。タスクの送信 → ステータスのポーリング → ビデオの取得。無料、ビデオカード不要、開発者に優しい。 → <https://video.lichuanyang.top/ja/api-docs>
 - [[Self-Hosting.ja]] — Agnes Video Generator を自分のパソコンやサーバーで実行：手動、Docker、npm、AIエージェント — どれかひとつを選ぶだけで、完全無料、GPU不要。 → <https://video.lichuanyang.top/ja/guides/self-hosting>
-- [[Agent-Skills.ja]] — 「エージェントにプロジェクトを読ませる」から「1 つのスキルを全エージェントへ」まで 3 段階 → <https://video.lichuanyang.top/ja/guides/agent-skills>
+- [[Agent-Skills.ja]] — スキルを 1 つ入れたら、あとは結果を伝えるだけ → <https://video.lichuanyang.top/ja/guides/agent-skills>
 - [[Manual-Mode.ja]] — 生成のチェックポイントで一時停止し、成果物を確認・修正してから続行 — 自動は気軽な生成、手動は精密な出力。 → <https://video.lichuanyang.top/ja/guides/manual-mode>
 - [[Narration-Subtitles.ja]] — トーキングヘッドモードにはTTS音声と口元の同期が標準搭載。通常のテキスト→動画ではナレーションと字幕を自分で追加する必要があります。 → <https://video.lichuanyang.top/ja/guides/narration-subtitles>
 

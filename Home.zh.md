@@ -24,7 +24,7 @@
 - [[FAQ.zh]] — 关于 Agnes Video Generator 和 AI 视频创作，你想知道的一切。 → <https://video.lichuanyang.top/zh/faq>
 - [[API-Docs.zh]] — 用两行请求把文字变成视频：提交任务 → 轮询状态 → 取回视频。免费、不用显卡、对开发者友好。 → <https://video.lichuanyang.top/zh/api-docs>
 - [[Self-Hosting.zh]] — 把 Agnes Video Generator 跑在自己的电脑或服务器上：手动、Docker、npm 或 AI Agent，任选一种，全程免费、无 GPU 要求。 → <https://video.lichuanyang.top/zh/guides/self-hosting>
-- [[Agent-Skills.zh]] — 从"让 Agent 读懂项目"到"一套技能装进所有 Agent"，三档由浅入深 → <https://video.lichuanyang.top/zh/guides/agent-skills>
+- [[Agent-Skills.zh]] — 装一个 skill，之后对 Agent 说结果就行 → <https://video.lichuanyang.top/zh/guides/agent-skills>
 - [[Manual-Mode.zh]] — 在视频生成的检查点暂停，确认或修改产物后再继续——自动随性生成，手动精准出片。 → <https://video.lichuanyang.top/zh/guides/manual-mode>
 - [[Narration-Subtitles.zh]] — 数字人口播自带 TTS 配音与口型同步，普通文生视频则需要后期自行添加旁白与字幕。 → <https://video.lichuanyang.top/zh/guides/narration-subtitles>
 

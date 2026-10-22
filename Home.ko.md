@@ -24,7 +24,7 @@
 - [[FAQ.ko]] — Agnes Video Generator와 AI 비디오 제작에 대해 궁금한 모든 것. → <https://video.lichuanyang.top/ko/faq>
 - [[API-Docs.ko]] — 두 줄의 요청을 사용하여 텍스트를 비디오로 변환합니다. 작업 제출 → 상태 폴링 → 비디오 검색. 무료, 그래픽 카드 없음, 개발자에게 친화적입니다. → <https://video.lichuanyang.top/ko/api-docs>
 - [[Self-Hosting.ko]] — Agnes Video Generator를 자신의 컴퓨터나 서버에서 실행하세요: 수동, Docker, npm, AI 에이전트 — 하나만 선택하면 완전 무료, GPU 불필요. → <https://video.lichuanyang.top/ko/guides/self-hosting>
-- [[Agent-Skills.ko]] — "에이전트가 프로젝트를 읽게 하기"부터 "하나의 스킬 세트를 모든 에이전트에"까지 3단계 → <https://video.lichuanyang.top/ko/guides/agent-skills>
+- [[Agent-Skills.ko]] — 스킬 하나만 설치하면, 그다음엔 원하는 결과만 말하면 됩니다 → <https://video.lichuanyang.top/ko/guides/agent-skills>
 - [[Manual-Mode.ko]] — 생성 체크포인트에서 일시 정지하여 산출물을 확인·수정한 뒤 계속 — 자동은 감성 생성, 수동은 정밀 출력. → <https://video.lichuanyang.top/ko/guides/manual-mode>
 - [[Narration-Subtitles.ko]] — 토킹헤드 모드는 TTS 음성과 립싱크가 기본 제공되지만, 일반 텍스트-투-비디오는 내레이션과 자막을 직접 추가해야 합니다. → <https://video.lichuanyang.top/ko/guides/narration-subtitles>
 

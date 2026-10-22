@@ -24,7 +24,7 @@ Bu wiki'deki her sayfa resmi bir sayfaya karşılık gelir ve web sitesindeki ka
 - [[FAQ.tr]] — Agnes Video Generator ve yapay zekâ video oluşturma hakkında bilmeniz gereken her şey. → <https://video.lichuanyang.top/tr/faq>
 - [[API-Docs.tr]] — Metni videoya dönüştürmek için iki satırlık istek kullanın: Görevi gönder → Durumu anket et → Videoyu al. Ücretsiz,… → <https://video.lichuanyang.top/tr/api-docs>
 - [[Self-Hosting.tr]] — Agnes Video Generator'ı kendi bilgisayarınızda veya sunucunuzda çalıştırın: manuel, Docker, npm veya AI Agent —… → <https://video.lichuanyang.top/tr/guides/self-hosting>
-- [[Agent-Skills.tr]] — «Ajan projeyi okusun»dan «tüm ajanlarda tek beceri seti»ne — üç kademe → <https://video.lichuanyang.top/tr/guides/agent-skills>
+- [[Agent-Skills.tr]] — Bir yetenek kurun, sonra sadece istediğiniz sonucu söyleyin → <https://video.lichuanyang.top/tr/guides/agent-skills>
 - [[Manual-Mode.tr]] — Üretim kontrol noktalarında duraklayıp ürünleri gözden geçirin veya iyileştirin — otomatik vibe için, manuel hassas… → <https://video.lichuanyang.top/tr/guides/manual-mode>
 - [[Narration-Subtitles.tr]] — Konuşmacı modu TTS ses ve dudak senkronunu kendi içinde sunar; sıradan metinden videoya ise seslendirme ve altyazıyı… → <https://video.lichuanyang.top/tr/guides/narration-subtitles>
 

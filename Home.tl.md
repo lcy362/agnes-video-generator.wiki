@@ -24,7 +24,7 @@ Ang bawat pahina sa wiki na ito ay tumutugma sa isang opisyal na pahina at may k
 - [[FAQ.tl]] — Lahat ng kailangan mong malaman tungkol sa Agnes Video Generator at sa paggawa ng AI video. → <https://video.lichuanyang.top/tl/faq>
 - [[API-Docs.tl]] — Gumamit ng dalawang linya ng kahilingan upang i-convert ang teksto sa isang video: Isumite ang gawain → Poll status →… → <https://video.lichuanyang.top/tl/api-docs>
 - [[Self-Hosting.tl]] — Patakbuhin ang Agnes Video Generator sa iyong sariling computer o server: manual, Docker, npm, o AI Agent — pumili ng… → <https://video.lichuanyang.top/tl/guides/self-hosting>
-- [[Agent-Skills.tl]] — Mula sa "basahin ng agent ang proyekto" hanggang "isang skill set sa lahat ng agent" — tatlong antas → <https://video.lichuanyang.top/tl/guides/agent-skills>
+- [[Agent-Skills.tl]] — Mag-install ng isang skill, pagkatapos ay sabihin lang ang resultang gusto mo → <https://video.lichuanyang.top/tl/guides/agent-skills>
 - [[Manual-Mode.tl]] — Huminto sa mga checkpoint ng generation upang suriin o pinuhin ang mga artifact — auto para sa vibe, manwal para sa… → <https://video.lichuanyang.top/tl/guides/manual-mode>
 - [[Narration-Subtitles.tl]] — Ang talking-head mode ay may built-in na TTS voice at lip sync; ang ordinaryong text-to-video ay kailangan mong… → <https://video.lichuanyang.top/tl/guides/narration-subtitles>
 

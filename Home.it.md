@@ -24,7 +24,7 @@ Ogni pagina di questa wiki corrisponde a una pagina ufficiale e include un colle
 - [[FAQ.it]] — Tutto ciò che devi sapere su Agnes Video Generator e la creazione video IA. → <https://video.lichuanyang.top/it/faq>
 - [[API-Docs.it]] — Utilizza due righe di richiesta per convertire il testo in un video: invia un'attività → interroga lo stato → recupera… → <https://video.lichuanyang.top/it/api-docs>
 - [[Self-Hosting.it]] — Esegui Agnes Video Generator sul tuo computer o server: manuale, Docker, npm o agente IA — scegline una, completamente… → <https://video.lichuanyang.top/it/guides/self-hosting>
-- [[Agent-Skills.it]] — Da «l'agente legge il progetto» a «un set di competenze in ogni agente» — tre livelli → <https://video.lichuanyang.top/it/guides/agent-skills>
+- [[Agent-Skills.it]] — Installa una skill, poi descrivi semplicemente il risultato che vuoi → <https://video.lichuanyang.top/it/guides/agent-skills>
 - [[Manual-Mode.it]] — Pausa ai punti di controllo per rivedere o rifinire gli artefatti — auto per la vibe, manuale per output preciso. → <https://video.lichuanyang.top/it/guides/manual-mode>
 - [[Narration-Subtitles.it]] — La modalità presentatore include voce TTS e sincronizzazione labiale integrate; la normale testo-a-video richiede di… → <https://video.lichuanyang.top/it/guides/narration-subtitles>
 

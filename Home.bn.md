@@ -24,7 +24,7 @@
 - [[FAQ.bn]] — Agnes Video Generator ও AI ভিডিও তৈরি সম্পর্কে যা জানা দরকার। → <https://video.lichuanyang.top/bn/faq>
 - [[API-Docs.bn]] — অনুরোধের দুই লাইনের সাথে পাঠ্যকে ভিডিওতে পরিণত করুন: টাস্ক জমা দিন → পোল স্ট্যাটাস → ভিডিওটি পুনরুদ্ধার করুন ।… → <https://video.lichuanyang.top/bn/api-docs>
 - [[Self-Hosting.bn]] — Agnes Video Generator নিজের কম্পিউটার বা সার্ভারে চালান: ম্যানুয়াল, Docker, npm বা AI Agent — যেকোনো একটি বেছে নিন,… → <https://video.lichuanyang.top/bn/guides/self-hosting>
-- [[Agent-Skills.bn]] — "এজেন্ট প্রকল্প পড়বে" থেকে "প্রতিটি এজেন্টে একই স্কিল-সেট" — তিনটি স্তর → <https://video.lichuanyang.top/bn/guides/agent-skills>
+- [[Agent-Skills.bn]] — একটি স্কিল ইনস্টল করুন, তারপর শুধু কাঙ্ক্ষিত ফলাফল বলুন → <https://video.lichuanyang.top/bn/guides/agent-skills>
 - [[Manual-Mode.bn]] — জেনারেশন চেকপয়েন্টে বিরতি দিয়ে আর্টিফ্যাক্ট পর্যালোচনা বা পরিমার্জন করুন — অটো ভাইবের জন্য, ম্যানুয়াল নির্ভুল… → <https://video.lichuanyang.top/bn/guides/manual-mode>
 - [[Narration-Subtitles.bn]] — টকিং-হেড মোডে বিল্ট-ইন TTS ভয়েস ও ঠোঁট সিঙ্ক থাকে; সাধারণ টেক্সট-টু-ভিডিওতে ন্যারেশন ও সাবটাইটেল নিজে যোগ করতে হয়। → <https://video.lichuanyang.top/bn/guides/narration-subtitles>
 

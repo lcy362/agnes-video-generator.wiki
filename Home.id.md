@@ -24,7 +24,7 @@ Setiap halaman wiki ini bersesuaian dengan halaman resmi dan menyertakan tautan 
 - [[FAQ.id]] — Semua yang perlu Anda ketahui tentang Agnes Video Generator dan pembuatan video AI. → <https://video.lichuanyang.top/id/faq>
 - [[API-Docs.id]] — Dengan dua baris request ubah teks jadi video: kirim tugas → polling status → ambil video. Gratis, tidak perlu GPU,… → <https://video.lichuanyang.top/id/api-docs>
 - [[Self-Hosting.id]] — Jalankan Agnes Video Generator di komputer atau server Anda sendiri: manual, Docker, npm, atau Agen AI — pilih salah… → <https://video.lichuanyang.top/id/guides/self-hosting>
-- [[Agent-Skills.id]] — Dari "agen membaca proyek" hingga "satu set keterampilan di semua agen" — tiga tingkat → <https://video.lichuanyang.top/id/guides/agent-skills>
+- [[Agent-Skills.id]] — Pasang satu skill, lalu cukup sebutkan hasil yang Anda inginkan → <https://video.lichuanyang.top/id/guides/agent-skills>
 - [[Manual-Mode.id]] — Jeda di titik pemeriksaan untuk meninjau atau menyempurnakan artefak — auto untuk vibe, manual untuk output presisi. → <https://video.lichuanyang.top/id/guides/manual-mode>
 - [[Narration-Subtitles.id]] — Mode pembicara menyediakan suara TTS dan sinkronisasi bibir bawaan; teks-ke-video biasa mengharuskan Anda menambahkan… → <https://video.lichuanyang.top/id/guides/narration-subtitles>
 

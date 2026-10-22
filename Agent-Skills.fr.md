@@ -3,43 +3,35 @@
 
 # Confier ce projet à un agent IA
 
-De « l'agent lit le projet » à « un jeu de compétences dans chaque agent » — trois niveaux
+Installez une compétence, puis décrivez simplement le résultat voulu
 
-Ce projet fournit un AGENTS.md écrit pour les assistants de codage IA : après ce seul document, un agent peut installer le projet, produire des vidéos et identifier la cause d'un échec. Pour éviter l'étape « apprendre d'abord », installez le jeu de compétences. Vous alternez entre plusieurs agents ? Un troisième niveau existe.
+La compétence est autonome : elle installe le service, produit la vidéo et détermine les causes d'échec elle-même ; ce projet n'est que le moteur qu'elle pilote. Vous ne clonez pas ce dépôt et n'apprenez aucune commande.
 
 > 📖 **Official page:** [Confier ce projet à un agent IA](https://video.lichuanyang.top/fr/guides/agent-skills)
 > 🔗 **原文链接：** https://video.lichuanyang.top/fr/guides/agent-skills
 
-## Trois niveaux
+## Ce qu'elle fait : une boucle
 
-### 1. Niveau 1 : diriger l'agent vers ce dépôt
+- Installer : sonder la machine, obtenir l'accord, installer le service dans `~/.agnes-video`, le démarrer et le vérifier
+- Créer : choisir le pipeline, recevoir la clé API en sécurité, soumettre la tâche et suivre la progression
+- Livrer : copier le fichier dans le dossier de sortie et indiquer chemin, durée et résolution
+- Diagnostiquer : en cas d'échec, rassembler les preuves et classer en configuration, capacité amont ou vrai défaut
+- Corriger : après votre accord, corriger un petit défaut, lancer la pré-vérification et ouvrir une PR
 
-Le dépôt fournit AGENTS.md : prérequis d'environnement, liste de vérification du déploiement en quatre couches et conventions communes (préfixes de journal, modèle de réessai, règles i18n). Clonez-le, puis donnez la phrase ci-dessous à votre agent.
-
-> Lis le AGENTS.md de ce projet, installe les dépendances, configure la clé API et démarre le serveur.
-
-> Lance les vérifications de déploiement.
-
-Limite : AGENTS.md réside dans le dépôt, l'agent doit donc pouvoir le lire — et il couvre autant la modification du code que son exploitation.
-
-### 2. Niveau 2 : installer le jeu de compétences
-
-Le jeu de compétences regroupe les opérations courantes en trois compétences prêtes à l'emploi, pour que l'agent n'ait pas à découvrir le projet. Ce ne sont que de la documentation et de petits scripts — aucun code du service, et aucune clé n'y transite.
-
-**Les trois compétences**
-
-- Utilisation : déployer, choisir un mode, soumettre et suivre une tâche, modifier les artefacts aux points de contrôle du mode manuel
-- Dépannage : établir la vraie cause d'un échec et si elle mérite correction
-- Contribution : modifier le code et faire passer la PR par la CI
+## Installation : deux commandes
 
 **Recommandé : installer avec flint**
 
-flint est un gestionnaire de compétences local-first et open source : gardez vos compétences au même endroit, enregistrez-les une fois et déployez-les dans n'importe quel répertoire d'agent ou de projet. Il ne lit que des sources locales et ne clone jamais à votre place : la source à enregistrer est le répertoire cloné ci-dessus. Libre et gratuit, une étoile est bienvenue.
+flint est un gestionnaire de compétences local-first et open source : enregistrez cette compétence une fois et déployez-la dans n'importe quel dossier d'agent ou de projet. Il ne travaille qu'avec des sources locales et ne clone jamais à votre place — la source à enregistrer est donc le dossier cloné ci-dessus. Gratuit et open source ; une étoile est bienvenue.
 
 ```bash
 git clone https://github.com/lcy362/agnes-video-generator-skills.git
-npx flint-skills-hub          # Sources → add the cloned directory
+npx flint-skills-hub          # Sources → add the cloned directory (flint reads its skills/ subdirectory)
 ```
+
+**L'agent installe le service lui-même**
+
+La compétence installe et démarre le service à la demande : rien à cloner au préalable. Exécution, configuration et vidéos finales restent dans une même racine de données, et les lancements suivants n'installent rien.
 
 **Ou : copier à la main (sans flint)**
 
@@ -47,9 +39,9 @@ npx flint-skills-hub          # Sources → add the cloned directory
 cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
 ```
 
-Les mêmes compétences sont de simples dossiers : copiez-les dans le .agents/skills/ d'un projet (tout agent qui lit ce dossier). Le revers : à refaire pour chaque projet et chaque nouvel agent.
+La même compétence n'est qu'un dossier : copiez-la dans .agents/skills/ d'un projet (tout agent qui lit ce dossier peut l'utiliser). Le prix à payer : la répéter pour chaque projet et chaque nouvel agent.
 
-**Ensuite, demandez des résultats**
+## Ensuite, demandez des résultats
 
 - Ma tâche a échoué — trouve la cause et dis-moi si cela vaut la peine de la corriger.
 - La vidéo créative est sortie muette. Je veux une narration et des sous-titres — configure et lance.
@@ -58,23 +50,11 @@ Les mêmes compétences sont de simples dossiers : copiez-les dans le .agents/sk
 - [Dépôt des compétences](https://github.com/lcy362/agnes-video-generator-skills)
 - [Guide complet (documents du dépôt)](https://github.com/lcy362/agnes-video-generator/blob/master/docs/public/agent-operations.md)
 
-### 3. Niveau 3 : un jeu de compétences, tous les agents
-
-Si vous alternez entre agents, enregistrez le dépôt de compétences dans flint, un gestionnaire de compétences local : il lie ou copie les compétences dans chaque répertoire d'agent et de projet. Tout fonctionne en local — sans cloud, compte ni télémétrie.
-
-- [Flint](https://github.com/lcy362/flint)
-
 ## Là où l'agent aide le plus : le mode manuel
 
 Le mode manuel met le pipeline en pause à un point de contrôle : l'agent lit le manifeste des artefacts, modifie le fichier sur place, montre quelles étapes aval seront relancées, puis approuve. « Peaufine la narration » devient une seule demande.
 
 - [Guide du mode manuel](https://video.lichuanyang.top/fr/guides/manual-mode)
-
-## Comment ils diffèrent
-
-- AGENTS.md — pour modifier le code de ce projet
-- Le jeu de compétences — pour exploiter ce projet
-- Cette page — le résumé de référence cité par le site
 
 ## Commencer
 

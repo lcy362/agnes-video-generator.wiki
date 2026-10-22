@@ -3,43 +3,35 @@
 
 # Để trợ lý AI vận hành dự án này
 
-Từ "trợ lý đọc dự án" đến "một bộ kỹ năng trong mọi trợ lý" — ba cấp độ
+Cài một skill, sau đó chỉ cần nói kết quả bạn muốn
 
-Dự án này kèm AGENTS.md viết cho trợ lý lập trình AI: chỉ cần đọc tài liệu đó, trợ lý có thể cài dự án, tạo video và tìm ra vì sao một lần chạy thất bại. Muốn bỏ qua bước "học trước"? Hãy cài bộ kỹ năng. Bạn dùng nhiều trợ lý? Có cấp độ thứ ba.
+Skill này độc lập — nó tự cài dịch vụ, tự tạo video và tự tìm nguyên nhân lỗi; dự án này chỉ là cỗ máy nó điều khiển. Bạn không cần clone kho này hay nhớ bất kỳ lệnh nào.
 
 > 📖 **Official page:** [Để trợ lý AI vận hành dự án này](https://video.lichuanyang.top/vi/guides/agent-skills)
 > 🔗 **原文链接：** https://video.lichuanyang.top/vi/guides/agent-skills
 
-## Ba cấp độ
+## Nó làm gì: một vòng lặp
 
-### 1. Cấp độ 1: hướng trợ lý tới kho này
+- Cài: dò môi trường, xin đồng ý, đặt dịch vụ vào `~/.agnes-video`, khởi động và xác minh
+- Tạo: chọn pipeline, nhận khóa API an toàn, gửi tác vụ và báo tiến độ
+- Giao: chép tệp vào thư mục đầu ra và báo đường dẫn, thời lượng, độ phân giải
+- Chẩn đoán: khi lỗi, thu thập bằng chứng và phân loại là cấu hình, năng lực upstream hay lỗi thật
+- Sửa: sau khi bạn đồng ý, sửa lỗi nhỏ, chạy kiểm tra trước và mở PR
 
-Kho có AGENTS.md gồm yêu cầu môi trường, danh sách kiểm tra triển khai bốn lớp và quy ước chung (tiền tố log, mô hình thử lại, quy tắc i18n). Hãy clone rồi đưa câu dưới đây cho trợ lý.
-
-> Đọc AGENTS.md trong dự án này, cài phụ thuộc, cấu hình khóa API rồi khởi động máy chủ.
-
-> Chạy kiểm tra xác minh triển khai.
-
-Hạn chế: AGENTS.md nằm trong kho nên trợ lý phải đọc được nó — và tài liệu này bao gồm cả sửa mã lẫn vận hành.
-
-### 2. Cấp độ 2: cài bộ kỹ năng
-
-Bộ kỹ năng gói các thao tác thường ngày thành ba kỹ năng dùng ngay, để trợ lý không phải tự tìm hiểu dự án. Chúng chỉ gồm tài liệu và script nhỏ — không có mã dịch vụ, và không có khóa nào đi qua.
-
-**Ba kỹ năng**
-
-- Sử dụng: triển khai, chọn chế độ, gửi và theo dõi tác vụ, sửa sản phẩm tại điểm kiểm tra của chế độ thủ công
-- Khắc phục: tìm nguyên nhân thật sự của lỗi và liệu có đáng sửa
-- Đóng góp: sửa mã và đưa PR qua CI
+## Cài đặt: hai lệnh
 
 **Khuyến nghị: cài bằng flint**
 
-flint là trình quản lý kỹ năng mã nguồn mở, ưu tiên cục bộ: giữ kỹ năng ở một nơi, đăng ký một lần rồi phân phối tới mọi thư mục trợ lý hoặc dự án. Nó chỉ đọc nguồn cục bộ và không clone thay bạn — nguồn bạn đăng ký chính là thư mục đã clone ở trên. Miễn phí và mã nguồn mở, rất mong bạn Star.
+flint là trình quản lý skill ưu tiên cục bộ, mã nguồn mở: đăng ký skill này một lần và triển khai tới bất kỳ thư mục agent hay dự án nào. Nó chỉ đọc nguồn cục bộ và không clone thay bạn, nên nguồn cần đăng ký là thư mục bạn vừa clone ở trên. Miễn phí và mã nguồn mở; rất hoan nghênh một ngôi sao.
 
 ```bash
 git clone https://github.com/lcy362/agnes-video-generator-skills.git
-npx flint-skills-hub          # Sources → add the cloned directory
+npx flint-skills-hub          # Sources → add the cloned directory (flint reads its skills/ subdirectory)
 ```
+
+**Agent tự cài đặt dịch vụ**
+
+Skill tự cài và khởi động dịch vụ khi cần, nên không phải clone trước. Môi trường chạy, cấu hình và video thành phẩm nằm trong cùng một gốc dữ liệu, và các lần sau không cài gì thêm.
 
 **Hoặc: sao chép thủ công (không cần flint)**
 
@@ -47,9 +39,9 @@ npx flint-skills-hub          # Sources → add the cloned directory
 cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
 ```
 
-Chính các kỹ năng đó chỉ là thư mục thường — chép vào .agents/skills/ của dự án (trợ lý nào đọc thư mục đó đều dùng được). Cái giá: lặp lại cho mỗi dự án và mỗi trợ lý mới.
+Cùng một skill chỉ là thư mục thường: chép vào .agents/skills/ của dự án (agent nào đọc thư mục đó đều dùng được). Cái giá: lặp lại cho từng dự án và từng agent mới.
 
-**Sau khi cài, hãy yêu cầu kết quả**
+## Sau khi cài, hãy yêu cầu kết quả
 
 - Tác vụ của tôi thất bại — tìm nguyên nhân và cho biết có đáng sửa không.
 - Video sáng tạo ra không có tiếng. Tôi cần lời đọc và phụ đề — hãy thiết lập và chạy.
@@ -58,23 +50,11 @@ Chính các kỹ năng đó chỉ là thư mục thường — chép vào .agent
 - [Kho kỹ năng](https://github.com/lcy362/agnes-video-generator-skills)
 - [Hướng dẫn đầy đủ (tài liệu trong kho)](https://github.com/lcy362/agnes-video-generator/blob/master/docs/public/agent-operations.md)
 
-### 3. Cấp độ 3: một bộ kỹ năng, mọi trợ lý
-
-Nếu bạn dùng nhiều trợ lý, hãy đăng ký kho kỹ năng một lần trong flint — trình quản lý kỹ năng ưu tiên cục bộ: nó liên kết hoặc sao chép kỹ năng vào mọi thư mục trợ lý và dự án bạn dùng. Mọi thứ chạy cục bộ — không đám mây, không tài khoản, không telemetry.
-
-- [Flint](https://github.com/lcy362/flint)
-
 ## Nơi trợ lý giúp nhiều nhất: chế độ thủ công
 
 Chế độ thủ công tạm dừng luồng tại một điểm kiểm tra: trợ lý đọc manifest sản phẩm, sửa tệp tại chỗ, hiển thị các bước sau sẽ chạy lại rồi xác nhận. "Trau chuốt lời đọc" trở thành một yêu cầu duy nhất.
 
 - [Hướng dẫn chế độ thủ công](https://video.lichuanyang.top/vi/guides/manual-mode)
-
-## Khác biệt giữa ba thứ
-
-- AGENTS.md — để sửa mã của dự án này
-- Bộ kỹ năng — để vận hành dự án này
-- Trang này — bản tóm tắt có thẩm quyền mà website dẫn chiếu
 
 ## Bắt đầu ngay
 

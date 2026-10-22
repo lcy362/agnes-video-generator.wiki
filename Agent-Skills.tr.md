@@ -3,43 +3,35 @@
 
 # Bu projeyi bir yapay zekâ ajanı yönetsin
 
-«Ajan projeyi okusun»dan «tüm ajanlarda tek beceri seti»ne — üç kademe
+Bir yetenek kurun, sonra sadece istediğiniz sonucu söyleyin
 
-Bu projede yapay zekâ kodlama asistanları için yazılmış bir AGENTS.md var: bu tek belgeyi okuyan ajan projeyi kurar, video üretir ve bir çalışmanın neden başarısız olduğunu bulur. «Önce öğrenme» adımını atlamak için beceri setini kurun. Birden çok ajan arasında geçiş yapıyorsanız üçüncü kademe var.
+Yetenek kendi başına çalışır: servisi kurar, videoyu üretir ve hatanın nedenini kendisi bulur; bu proje yalnızca onun sürdüğü motordur. Bu depoyu clone etmez, hiçbir komutu ezberlemezsiniz.
 
 > 📖 **Official page:** [Bu projeyi bir yapay zekâ ajanı yönetsin](https://video.lichuanyang.top/tr/guides/agent-skills)
 > 🔗 **原文链接：** https://video.lichuanyang.top/tr/guides/agent-skills
 
-## Üç kademe
+## Ne yapar: tek döngü
 
-### 1. Kademe 1: ajanı bu depoya yönlendirin
+- Kur: ortamı yokla, onay al, servisi `~/.agnes-video` altına kur, başlat ve doğrula
+- Üret: ardışık düzeni seç, API anahtarını güvenle al, görevi gönder ve ilerlemeyi bildir
+- Teslim et: dosyayı çıktı dizinine kopyala; yol, süre ve çözünürlüğü bildir
+- Teşhis et: hata durumunda kanıt topla ve yapılandırma, upstream kapasitesi veya gerçek hata olarak sınıflandır
+- Düzelt: onayından sonra küçük bir hatayı gider, ön kontrolden geçir ve PR aç
 
-Depoda ortam gereksinimleri, dört katmanlı kurulum doğrulama listesi ve ortak kurallar (günlük önekleri, yeniden deneme modeli, i18n kuralları) içeren AGENTS.md var. Depoyu klonlayın ve aşağıdaki cümleyi ajanınıza verin.
-
-> Bu projedeki AGENTS.md dosyasını oku, bağımlılıkları kur, API anahtarını yapılandır ve sunucuyu başlat.
-
-> Kurulum doğrulama kontrollerini çalıştır.
-
-Sınır: AGENTS.md depoda durur, bu yüzden ajanın ona erişebilmesi gerekir — ayrıca hem kod değişikliğini hem de projeyi yönetmeyi kapsar.
-
-### 2. Kademe 2: beceri setini kurun
-
-Beceri seti günlük işleri üç hazır beceride toplar, böylece ajan projeyi baştan çözmek zorunda kalmaz. İçinde yalnızca belge ve küçük betikler var — hizmet kodu yok ve hiçbir anahtar bunlardan geçmez.
-
-**Üç beceri**
-
-- Kullanım: kurulum, mod seçimi, görev gönderme ve izleme, manuel mod kontrol noktalarında çıktıları düzenleme
-- Sorun giderme: bir başarısızlığın gerçek nedenini ve düzeltmeye değip değmediğini bulma
-- Katkı: kodu değiştirme ve PR’ı CI’dan geçirme
+## Kurulum: iki komut
 
 **Önerilen: flint ile kurun**
 
-flint yerel öncelikli, açık kaynaklı bir beceri yöneticisidir: becerileri tek yerde tutun, bir kez kaydedin ve her ajan ya da proje dizinine dağıtın. Yalnızca yerel kaynakları okur, sizin için asla clone yapmaz — kaydedeceğiniz kaynak yukarıda clone edilen dizindir. Açık kaynak ve ücretsiz, bir yıldız memnuniyet verir.
+flint, yerel öncelikli ve açık kaynak bir yetenek yöneticisidir: bu yeteneği bir kez kaydedin, herhangi bir ajan veya proje dizinine dağıtın. Yalnızca yerel kaynaklarla çalışır ve sizin yerinize asla clone yapmaz; kaynak olarak yukarıda clone ettiğiniz dizini gösterirsiniz. Ücretsiz ve açık kaynak; yıldız memnuniyetle karşılanır.
 
 ```bash
 git clone https://github.com/lcy362/agnes-video-generator-skills.git
-npx flint-skills-hub          # Sources → add the cloned directory
+npx flint-skills-hub          # Sources → add the cloned directory (flint reads its skills/ subdirectory)
 ```
+
+**Ajan hizmeti kendisi kurar**
+
+Yetenek servisi gerektiğinde kurup başlatır; önceden clone gerekmez. Çalışma ortamı, yapılandırma ve bitmiş videolar tek bir veri kökünde kalır, sonraki çalıştırmalar hiçbir şey kurmaz.
 
 **Ya da: elle kopyalayın (flint olmadan)**
 
@@ -47,9 +39,9 @@ npx flint-skills-hub          # Sources → add the cloned directory
 cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
 ```
 
-Aynı beceriler sıradan dizinlerdir — projenin .agents/skills/ dizinine kopyalayın (o dizini okuyan her ajan). Bedeli: her projede ve her yeni ajanda tekrarlamak.
+Aynı yetenek sıradan bir dizindir: projenin .agents/skills/ altına kopyalayın (o dizini okuyan her ajan kullanabilir). Bedeli: her proje ve her yeni ajan için tekrarlamak.
 
-**Kurduktan sonra sonuç isteyin**
+## Kurduktan sonra sonuç isteyin
 
 - Görevim başarısız oldu — nedenini bul ve düzeltmeye değip değmeyeceğini söyle.
 - Yaratıcı video sessiz çıktı. Anlatım ve altyazı istiyorum — ayarla ve çalıştır.
@@ -58,23 +50,11 @@ Aynı beceriler sıradan dizinlerdir — projenin .agents/skills/ dizinine kopya
 - [Beceri deposu](https://github.com/lcy362/agnes-video-generator-skills)
 - [Tam kılavuz (depo belgeleri)](https://github.com/lcy362/agnes-video-generator/blob/master/docs/public/agent-operations.md)
 
-### 3. Kademe 3: tek beceri seti, tüm ajanlar
-
-Birden çok ajan arasında geçiş yapıyorsanız beceri deposunu flint’e bir kez kaydedin — yerel öncelikli bir beceri yöneticisi: becerileri kullandığınız her ajan ve proje dizinine symlink veya kopya ile ulaştırır. Her şey yerelde çalışır: bulut, hesap ve telemetri yok.
-
-- [Flint](https://github.com/lcy362/flint)
-
 ## Ajanın en çok yardımcı olduğu yer: manuel mod
 
 Manuel mod akışı bir kontrol noktasında duraklatır: ajan çıktı bildirimini okur, dosyayı yerinde düzenler, hangi sonraki adımların yeniden çalışacağını gösterir ve onaylar. «Anlatımı düzelt» tek bir istek hâline gelir.
 
 - [Manuel mod kılavuzu](https://video.lichuanyang.top/tr/guides/manual-mode)
-
-## Üçünün farkı
-
-- AGENTS.md — bu projenin kodunu değiştirmek için
-- Beceri seti — bu projeyi yönetmek için
-- Bu sayfa — sitenin atıf yaptığı yetkili özet
 
 ## Hemen başlayın
 

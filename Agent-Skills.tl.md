@@ -3,43 +3,35 @@
 
 # Hayaan ang AI agent na magpatakbo ng proyektong ito
 
-Mula sa "basahin ng agent ang proyekto" hanggang "isang skill set sa lahat ng agent" — tatlong antas
+Mag-install ng isang skill, pagkatapos ay sabihin lang ang resultang gusto mo
 
-May kasamang AGENTS.md ang proyektong ito na isinulat para sa AI coding assistants: sa isang dokumentong ito, maikakabit ng agent ang proyekto, makakagawa ng video at matutukoy kung bakit nabigo ang isang run. Ayaw mo sa hakbang na "mag-aral muna"? I-install ang skill set. Marami kang ginagamit na agent? May ikatlong antas.
+Standalone ang skill na ito — siya mismo ang nag-i-install ng serbisyo, gumagawa ng video at umaalamin kung bakit nabigo; ang proyektong ito ang engine na pinapagana niya. Hindi mo kailangang i-clone ang repo na ito o kabisaduhin ang anumang command.
 
 > 📖 **Official page:** [Hayaan ang AI agent na magpatakbo ng proyektong ito](https://video.lichuanyang.top/tl/guides/agent-skills)
 > 🔗 **原文链接：** https://video.lichuanyang.top/tl/guides/agent-skills
 
-## Tatlong antas
+## Ano ang ginagawa: isang loop
 
-### 1. Antas 1: ituro ang agent sa repositoryong ito
+- I-install: siyasatin ang environment, humingi ng pahintay, ilagay ang serbisyo sa `~/.agnes-video`, simulan at i-verify
+- Gumawa: pumili ng pipeline, tanggapin nang ligtas ang API key, isumite ang task at i-ulat ang progreso
+- Ihatid: kopyahin ang file sa output directory at i-ulat ang path, tagal at resolution
+- I-diagnose: kapag nabigo, kumuha ng ebidensya at uriin kung configuration, upstream capacity o tunay na depekto
+- Ayusin: pagkatapos mong pumayag, ayusin ang maliit na depekto, patakbuhin ang pre-flight at magbukas ng PR
 
-May AGENTS.md ang repo: mga kinakailangan sa kapaligiran, ang apat na antas na checklist ng deployment at ang mga karaniwang kombensiyon (log prefix, retry model, i18n rules). I-clone ito at ibigay sa agent ang pangungusap sa ibaba.
-
-> Basahin ang AGENTS.md sa proyektong ito, i-install ang dependencies, i-configure ang API key, at simulan ang server.
-
-> Patakbuhin ang deployment verification checks.
-
-Limitasyon: nasa repo ang AGENTS.md, kaya kailangang mabasa ito ng agent — at saklaw nito ang pagbabago ng code at ang pagpapatakbo ng proyekto.
-
-### 2. Antas 2: i-install ang skill set
-
-Pinagsasama ng skill set ang pang-araw-araw na gawain sa tatlong ready-made na skill, kaya hindi na kailangang pag-aralan ng agent ang proyekto. Dokumentasyon at maliliit na script lamang — walang service code, at walang key na dumadaan.
-
-**Ang tatlong skill**
-
-- Paggamit: mag-deploy, pumili ng mode, magsumite at magsubaybay ng task, mag-edit ng artifact sa checkpoints ng manual mode
-- Pag-troubleshoot: alamin ang tunay na dahilan ng kabiguan at kung sulit bang ayusin
-- Pag-ambag: baguhin ang code at ipasa ang PR sa CI
+## Pag-install: dalawang command
 
 **Inirerekomenda: i-install gamit ang flint**
 
-Ang flint ay isang local-first, open-source na skill manager: itago ang mga skill sa isang lugar, irehistro nang isang beses at ipamahagi sa alinmang agent o project directory. Lokal na source lang ang binabasa nito at hindi ito nag-clone para sa iyo — ang source na irehistro mo ay ang directory na na-clone sa itaas. Bukas at libre, malugod ang isang star.
+Ang flint ay isang local-first, open-source na skill manager: irehistro ang skill na ito nang isang beses at ipamahagi sa anumang agent o project directory. Lokal na source lang ang binabasa nito at hindi ito nagko-clone para sa iyo, kaya ang irehistro mo ay ang directory na na-clone mo sa itaas. Libre at open source; malugod ang star.
 
 ```bash
 git clone https://github.com/lcy362/agnes-video-generator-skills.git
-npx flint-skills-hub          # Sources → add the cloned directory
+npx flint-skills-hub          # Sources → add the cloned directory (flint reads its skills/ subdirectory)
 ```
+
+**Ang agent ang nag-i-install ng serbisyo**
+
+Ini-install at sinisimulan ng skill ang serbisyo kapag kailangan, kaya wala nang kailangang i-clone bago. Ang runtime, configuration at mga tapos na video ay nasa isang data root, at wala nang ini-install sa mga susunod na paggamit.
 
 **O: kopyahin nang manu-mano (walang flint)**
 
@@ -47,9 +39,9 @@ npx flint-skills-hub          # Sources → add the cloned directory
 cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
 ```
 
-Ang parehong mga skill ay karaniwang direktoryo — kopyahin sa .agents/skills/ ng proyekto (anumang agent na nagbabasa ng direktoryong iyon). Ang kapalit: ulitin para sa bawat proyekto at bawat bagong agent.
+Ang parehong skill ay ordinaryong directory: kopyahin sa .agents/skills/ ng proyekto (magagamit ito ng kahit anong agent na nagbabasa ng directory na iyon). Ang kapalit: uulitin mo ito sa bawat proyekto at bawat bagong agent.
 
-**Pagkatapos i-install, humingi ng resulta**
+## Pagkatapos i-install, humingi ng resulta
 
 - Nabigo ang task ko — alamin ang dahilan at sabihin kung sulit bang ayusin.
 - Walang tunog ang creative video. Gusto ko ng narration at subtitles — i-set up at patakbuhin.
@@ -58,23 +50,11 @@ Ang parehong mga skill ay karaniwang direktoryo — kopyahin sa .agents/skills/ 
 - [Skill repository](https://github.com/lcy362/agnes-video-generator-skills)
 - [Buong gabay (mga dokumento sa repo)](https://github.com/lcy362/agnes-video-generator/blob/master/docs/public/agent-operations.md)
 
-### 3. Antas 3: isang skill set, lahat ng agent
-
-Kung palipat-lipat ka ng agent, irehistro ang skill repo isang beses sa flint, isang local-first na skill manager: nili-link o kinokopya nito ang mga skill sa bawat agent at project directory na ginagamit mo. Lokal ang lahat — walang cloud, account o telemetry.
-
-- [Flint](https://github.com/lcy362/flint)
-
 ## Kung saan pinakamalaking tulong ang agent: manual mode
 
 Pinapahinto ng manual mode ang pipeline sa isang checkpoint: binabasa ng agent ang artifact manifest, ina-edit ang file doon mismo, ipinapakita kung aling downstream steps ang muling tatakbo, at nag-aapruba. Ang "pakinisin ang narration" ay nagiging isang kahilingan.
 
 - [Gabay sa manual mode](https://video.lichuanyang.top/tl/guides/manual-mode)
-
-## Pagkakaiba ng tatlo
-
-- AGENTS.md — para sa pagbabago ng code ng proyektong ito
-- Skill set — para sa pagpapatakbo ng proyektong ito
-- Ang page na ito — ang makapangyarihang buod na tinutukoy ng site
 
 ## Magsimula na
 

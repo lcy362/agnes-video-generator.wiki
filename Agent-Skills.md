@@ -1,54 +1,44 @@
-# Let an AI Agent Operate This Project — Three Levels
+# Let an AI Agent Operate This Project
 
-Agnes Video Generator is built to be operated by AI coding assistants: hand your agent AGENTS.md, install the companion skill set, or distribute the same skills to every agent with flint.
+Install one skill, then just describe the result you want
 
 > 📖 **Official page:** [Let an AI Agent Operate This Project](https://video.lichuanyang.top/en/guides/agent-skills)
 > 🔗 **原文链接：** https://video.lichuanyang.top/en/guides/agent-skills
 
-This project ships an AGENTS.md written for AI coding assistants: read that one document and an agent can install the project, generate videos and work out why a run failed. Want to skip the learning step? Install the companion skill set. Switching between agents? There is a third level.
+The skill is standalone — it installs the service, makes the video and works out failures itself; this project is the engine it drives. You never clone this repository or memorise a command.
 
-## Three Levels
+## What it does: one loop
 
-### Level 1: point your agent at this repository
+- Install: probe the machine, get consent, put the service under `~/.agnes-video`, start and verify it
+- Create: pick the pipeline, take the API key safely, submit the task and report progress
+- Deliver: copy the file to the output directory and report path, duration and resolution
+- Diagnose: on failure, collect evidence and classify it as configuration, upstream capacity or a real defect
+- Fix: after you agree, patch a small defect, run the pre-flight and open a PR
 
-The repo ships AGENTS.md with the environment requirements, the four-layer deployment checklist and the shared conventions (log prefixes, retry model, i18n rules). Clone it, then give your agent the sentence below.
+## Install: two commands
 
-> Read the AGENTS.md in this project, install dependencies, configure the API key, and start the server.
+**Recommended: install with flint**
 
-> Run the deployment verification checks.
-
-Limitation: AGENTS.md lives in the repository, so the agent must be able to read it — and it covers changing the project as much as operating it.
-
-### Level 2: install the companion skill set
-
-The skill set packages everyday operations into three ready-made skills, so the agent does not have to work the project out first. They are documentation and small scripts only — no service code, and no credentials pass through them.
-
-**The three skills**
-
-- Usage: deploy, pick a mode, submit and watch a task, edit artifacts at Manual Mode checkpoints
-- Troubleshoot: find out why a run failed, and whether it is worth fixing
-- Contrib: change the code and get the PR through CI
-
-**Recommended: install it with flint**
-
-flint is a local-first, open-source skills manager: it keeps your skill directories in one place and deploys them into any agent or project directory by symlink or copy. It works on **local sources only — it never clones anything for you** — so the source you register is the directory you clone first:
+flint is a local-first, open-source skills manager: register this skill once and deploy it into any agent or project directory. It works on local sources only — it never clones anything for you — so the source you register is the directory you cloned above. Free and open source; a star is welcome.
 
 ```bash
 git clone https://github.com/lcy362/agnes-video-generator-skills.git
 npx flint-skills-hub          # Sources → add the cloned directory (flint reads its skills/ subdirectory)
 ```
 
-**Or copy it in by hand (no flint)**
+**The agent installs the service itself**
 
-The same skills are just plain directories:
+The skill installs and starts the service on demand, so nothing has to be cloned first. Runtime, configuration and finished videos stay in one data root, and later runs install nothing.
+
+**Or: copy it in by hand (no flint)**
 
 ```bash
 cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
 ```
 
-The trade-off of the by-hand route is that you repeat it for every project and every new agent.
+The same skill is just a plain directory: copy it into a project's `.agents/skills/` (any agent that reads that directory can use it). The trade-off is that you repeat it per project and per new agent.
 
-**Once installed, ask for outcomes**
+## Once installed, ask for outcomes
 
 - My task failed — find out why and tell me if it is worth fixing.
 - The creative video came out silent. I want narration and subtitles — set it up and run it.
@@ -57,23 +47,11 @@ The trade-off of the by-hand route is that you repeat it for every project and e
 - [Skill repository](https://github.com/lcy362/agnes-video-generator-skills)
 - [Full guide (repository docs)](https://github.com/lcy362/agnes-video-generator/blob/master/docs/public/agent-operations.md)
 
-### Level 3: one skill set, every agent
-
-Installing once is the point: when you switch between agents (Cursor today, Claude Code tomorrow, TRAE next week) nothing is re-copied by hand, a new agent is one toggle away, and a project keeps its skills in `<project>/.agents/skills/` so a team can commit them. Likewise the skills stay plain directories on your disk, so they keep working even if you stop using flint.
-
-- [Flint](https://github.com/lcy362/flint)
-
 ## Where an agent helps most: Manual Mode
 
 Manual Mode pauses the pipeline at a checkpoint: the agent reads the artifact manifest, edits the file in place, previews which downstream steps will re-run, then approves. "Polish the narration" becomes one request.
 
 - [Manual Mode guide](https://video.lichuanyang.top/en/guides/manual-mode)
-
-## How the three differ
-
-- AGENTS.md — for changing this project's code
-- The companion skill set — for operating this project
-- This page — the authoritative summary referenced by the website
 
 ## Get started
 

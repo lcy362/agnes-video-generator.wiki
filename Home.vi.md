@@ -24,7 +24,7 @@ Mỗi trang trong wiki này tương ứng với một trang chính thức và ba
 - [[FAQ.vi]] — Mọi điều bạn cần biết về Agnes Video Generator và tạo video AI. → <https://video.lichuanyang.top/vi/faq>
 - [[API-Docs.vi]] — Sử dụng hai dòng yêu cầu để chuyển văn bản thành video: Gửi nhiệm vụ → Trạng thái thăm dò → Lấy lại video. Miễn phí,… → <https://video.lichuanyang.top/vi/api-docs>
 - [[Self-Hosting.vi]] — Chạy Agnes Video Generator trên máy tính hoặc máy chủ của riêng bạn: thủ công, Docker, npm hoặc AI Agent — chọn một… → <https://video.lichuanyang.top/vi/guides/self-hosting>
-- [[Agent-Skills.vi]] — Từ "trợ lý đọc dự án" đến "một bộ kỹ năng trong mọi trợ lý" — ba cấp độ → <https://video.lichuanyang.top/vi/guides/agent-skills>
+- [[Agent-Skills.vi]] — Cài một skill, sau đó chỉ cần nói kết quả bạn muốn → <https://video.lichuanyang.top/vi/guides/agent-skills>
 - [[Manual-Mode.vi]] — Tạm dừng tại điểm kiểm tra để xem xét hoặc tinh chỉnh sản phẩm — tự động cho cảm hứng, thủ công cho đầu ra chính xác. → <https://video.lichuanyang.top/vi/guides/manual-mode>
 - [[Narration-Subtitles.vi]] — Chế độ người dẫn tự có TTS và đồng bộ khẩu hình; văn bản-tạo-video thông thường cần bạn tự thêm lồng tiếng và phụ đề. → <https://video.lichuanyang.top/vi/guides/narration-subtitles>
 

@@ -3,43 +3,35 @@
 
 # Deja que un agente de IA opere este proyecto
 
-De «el agente lee el proyecto» a «un conjunto de habilidades en todos los agentes» — tres niveles
+Instala una skill y luego describe el resultado que quieres
 
-Este proyecto incluye un AGENTS.md escrito para asistentes de código con IA: con ese único documento un agente puede instalar el proyecto, producir vídeos y averiguar por qué falló una ejecución. ¿Quieres saltarte el paso de «aprender primero»? Instala el conjunto de habilidades. ¿Alternas entre agentes? Existe un tercer nivel.
+La skill es autónoma: instala el servicio, produce el vídeo y averigua los fallos por sí misma; este proyecto es solo el motor que maneja. No clonas este repositorio ni memorizas ningún comando.
 
 > 📖 **Official page:** [Deja que un agente de IA opere este proyecto](https://video.lichuanyang.top/es/guides/agent-skills)
 > 🔗 **原文链接：** https://video.lichuanyang.top/es/guides/agent-skills
 
-## Tres niveles
+## Qué hace: un ciclo
 
-### 1. Nivel 1: dirige tu agente a este repositorio
+- Instalar: sondear el entorno, pedir consentimiento, instalar el servicio en `~/.agnes-video`, arrancarlo y verificarlo
+- Crear: elegir el pipeline, recibir la clave API de forma segura, enviar la tarea e informar del progreso
+- Entregar: copiar el archivo al directorio de salida e informar ruta, duración y resolución
+- Diagnosticar: ante un fallo, reunir pruebas y clasificarlo como configuración, capacidad del upstream o defecto real
+- Corregir: tras tu aprobación, arreglar un defecto pequeño, pasar la pre-verificación y abrir una PR
 
-El repositorio incluye AGENTS.md con los requisitos de entorno, la lista de verificación de despliegue de cuatro capas y las convenciones compartidas (prefijos de registro, modelo de reintentos, reglas de i18n). Clónalo y entrega la frase de abajo a tu agente.
-
-> Lee el AGENTS.md de este proyecto, instala las dependencias, configura la clave de API y arranca el servidor.
-
-> Ejecuta las comprobaciones de despliegue.
-
-Limitación: AGENTS.md vive en el repositorio, así que el agente debe poder leerlo, y cubre tanto modificar el código como operarlo.
-
-### 2. Nivel 2: instala el conjunto de habilidades
-
-El conjunto agrupa las operaciones diarias en tres habilidades listas para usar, para que el agente no tenga que descubrir el proyecto. Son solo documentación y scripts pequeños: sin código del servicio y sin que pasen claves por ellos.
-
-**Las tres habilidades**
-
-- Uso: desplegar, elegir modo, enviar y seguir una tarea, editar artefactos en los puntos de control del modo manual
-- Diagnóstico: hallar la causa real de un fallo y si merece la pena corregirlo
-- Contribución: modificar el código y pasar la PR por la CI
+## Instalación: dos comandos
 
 **Recomendado: instalar con flint**
 
-flint es un gestor de habilidades local-first y de código abierto: mantén tus habilidades en un solo lugar, regístralas una vez y despliégalas en cualquier directorio de agente o proyecto. Solo lee fuentes locales y nunca clona por ti: la fuente que registras es el directorio clonado arriba. Libre y gratuito, una estrella es bienvenida.
+flint es un gestor de skills local-first y de código abierto: registra esta skill una vez y despliégala en cualquier directorio de agente o proyecto. Solo trabaja con fuentes locales y nunca clona por ti, así que la fuente que registras es el directorio que clonaste arriba. Gratis y abierto; una estrella es bienvenida.
 
 ```bash
 git clone https://github.com/lcy362/agnes-video-generator-skills.git
-npx flint-skills-hub          # Sources → add the cloned directory
+npx flint-skills-hub          # Sources → add the cloned directory (flint reads its skills/ subdirectory)
 ```
+
+**El agente instala el servicio por su cuenta**
+
+La skill instala y arranca el servicio cuando hace falta, así que no hay que clonar nada antes. El entorno de ejecución, la configuración y los vídeos finales quedan en una misma raíz de datos, y las siguientes ejecuciones no instalan nada.
 
 **O bien: copiar a mano (sin flint)**
 
@@ -47,9 +39,9 @@ npx flint-skills-hub          # Sources → add the cloned directory
 cp -R agnes-video-generator-skills/skills/* <project>/.agents/skills/
 ```
 
-Las mismas habilidades son carpetas normales: cópialas en el .agents/skills/ de un proyecto (cualquier agente que lea esa carpeta). El precio: repetirlo en cada proyecto y con cada agente nuevo.
+La misma skill es un directorio normal: cópiala en .agents/skills/ de un proyecto (cualquier agente que lea ese directorio puede usarla). El coste: repetirlo por proyecto y por cada agente nuevo.
 
-**Después, pide resultados**
+## Después, pide resultados
 
 - Mi tarea ha fallado: averigua la causa y dime si merece la pena arreglarla.
 - El vídeo creativo salió sin sonido. Quiero narración y subtítulos: configúralo y ejecútalo.
@@ -58,23 +50,11 @@ Las mismas habilidades son carpetas normales: cópialas en el .agents/skills/ de
 - [Repositorio de habilidades](https://github.com/lcy362/agnes-video-generator-skills)
 - [Guía completa (documentación del repositorio)](https://github.com/lcy362/agnes-video-generator/blob/master/docs/public/agent-operations.md)
 
-### 3. Nivel 3: un conjunto de habilidades, todos los agentes
-
-Si alternas entre agentes, registra el repositorio de habilidades una vez en flint, un gestor de habilidades local: enlaza o copia las habilidades en cada directorio de agente y de proyecto que uses. Todo funciona en local: sin nube, cuenta ni telemetría.
-
-- [Flint](https://github.com/lcy362/flint)
-
 ## Donde más ayuda un agente: el modo manual
 
 El modo manual pausa la canalización en un punto de control: el agente lee el manifiesto de artefactos, edita el archivo in situ, muestra qué pasos posteriores se repetirán y aprueba. «Pule la narración» pasa a ser una sola petición.
 
 - [Guía del modo manual](https://video.lichuanyang.top/es/guides/manual-mode)
-
-## En qué se diferencian
-
-- AGENTS.md — para modificar el código de este proyecto
-- El conjunto de habilidades — para operar este proyecto
-- Esta página — el resumen autorizado que cita el sitio
 
 ## Empieza ahora
 

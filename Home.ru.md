@@ -24,7 +24,7 @@
 - [[FAQ.ru]] — Всё, что нужно знать об Agnes Video Generator и создании AI-видео. → <https://video.lichuanyang.top/ru/faq>
 - [[API-Docs.ru]] — Превратите текст в видео с помощью двухстрочного запроса: отправить задание → опросить статус → получить видео.… → <https://video.lichuanyang.top/ru/api-docs>
 - [[Self-Hosting.ru]] — Запустите Agnes Video Generator на своём компьютере или сервере: вручную, через Docker, npm или ИИ-агента — выберите… → <https://video.lichuanyang.top/ru/guides/self-hosting>
-- [[Agent-Skills.ru]] — От «агент читает проект» до «один набор навыков во всех агентах» — три уровня → <https://video.lichuanyang.top/ru/guides/agent-skills>
+- [[Agent-Skills.ru]] — Установите один навык — дальше просто опишите результат → <https://video.lichuanyang.top/ru/guides/agent-skills>
 - [[Manual-Mode.ru]] — Пауза на контрольных точках генерации, чтобы проверить и доработать артефакты — авто для настроения, ручной для точного… → <https://video.lichuanyang.top/ru/guides/manual-mode>
 - [[Narration-Subtitles.ru]] — Режим диктора даёт встроенный TTS-голос и синхронизацию губ; обычная генерация видео из текста требует добавлять… → <https://video.lichuanyang.top/ru/guides/narration-subtitles>
 
