@@ -5,7 +5,7 @@ Join the community and create AI videos together.
 > 📖 **Official page:** [Community](https://video.lichuanyang.top/en/community)
 > 🔗 **原文链接：** https://video.lichuanyang.top/en/community
 
-The official community board is coming soon. In the meantime, feel free to join the discussion, share your work, and give feedback on [GitHub Discussions](https://github.com/lcy362/agnes-video-generator/discussions).
+The Agnes community is open and active on [GitHub Discussions](https://github.com/lcy362/agnes-video-generator/discussions): share your creations, ask questions, suggest features and help other creators. There is no waiting list and no launch date — join a discussion whenever you like.
 
 ## Get Involved
 
