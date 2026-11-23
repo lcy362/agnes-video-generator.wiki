@@ -16,7 +16,7 @@ Agnes ওপেন API (বেস URL হল https://apihub.agnes-ai.com), য�
 | --- | --- | --- |
 | POST | /v1/videos | ভিডিও টাস্ক তৈরি করে। model, prompt, width/height, num_frames, frame_rate। টাস্ক id দেয়। |
 | GET | /agnesapi | video_id দিয়ে স্ট্যাটাস পায় status, progress ও video_url দেয়। |
-| POST | /v1/images/generations | agnes-image-2.1-flash মডেল দিয়ে ইমেজ টাস্ক তৈরি করে। |
+| POST | /v1/images/generations | agnes-image-2.5-flash মডেল দিয়ে ইমেজ টাস্ক তৈরি করে। |
 | GET | /v1/models | টেবল/ইমেজ/ভিডিও মডেলগুলোর তালিকা ও ids দেয়। |
 
 ## API ফিচার
@@ -39,7 +39,7 @@ BASE = "https://apihub.agnes-ai.com"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "A white fox walking in a misty bamboo grove at dawn",
     "width": 1152, "height": 768,   # 16:9
     "num_frames": 121,              # ~5s @24fps

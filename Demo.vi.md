@@ -5,7 +5,7 @@
 
 Nhập prompt và tạo video cùng hình ảnh AI ngay lập tức
 
-Agnes Video Generator là một công cụ tạo AI trên web hoàn toàn miễn phí. Mở trình duyệt, nhập lời nhắc văn bản và bạn có thể gọi mô hình Agnes AI trực tuyến để biến văn bản thành video AI (video Vincent) hoặc hình ảnh AI (hình ảnh Vincent). Hoàn toàn miễn phí, mở và sử dụng, không cần cài đặt phần mềm, không cần thẻ tín dụng; Chỉ cần điền vào khóa API Agnes miễn phí của riêng bạn ở phía trước trước trước khi bắt đầu (chỉ tồn tại trong trình duyệt cục bộ, không tải lên máy chủ). Từ cảm hứng đến bộ phim, chỉ cần vài bước là đủ.
+Trang này là bàn làm việc của Agnes Video Generator. Ảnh, video đơn và video sáng tạo là ba tab của cùng một công cụ. Mặc định là video đơn. Cổng bản web mở thẳng video sáng tạo. Mô hình video là Video 2.5 Flash (agnes-video-2.5-flash), miễn phí trong thời gian có hạn. Dán API key Agnes miễn phí ở phía trên. Key chỉ lưu trên trình duyệt này.
 
 > 📖 **Official page:** [Trình tạo video & hình ảnh AI miễn phí trực tuyến](https://video.lichuanyang.top/vi/demo)
 > 🔗 **原文链接：** https://video.lichuanyang.top/vi/demo
@@ -14,10 +14,11 @@ Agnes Video Generator là một công cụ tạo AI trên web hoàn toàn miễn
 
 | Tính năng | Chi tiết |
 | --- | --- |
-| Hoàn toàn miễn phí, không cần thẻ tín dụng | Công cụ dùng miễn phí; chỉ cần mang theo khóa API Agnes miễn phí của riêng bạn. Không thanh toán, không cần thẻ tín dụng. |
-| Trực tuyến & không cần cài đặt | Chạy hoàn toàn trong trình duyệt. Mở trang là tạo — không cần tải phần mềm, hoạt động trên cả desktop và di động. |
-| Text to video | Gõ prompt và agnes-video-v2.0 biến nó thành video AI 5/10 giây với nhiều tỷ lệ khung hình. |
-| Text to image | Gõ prompt và agnes-image-2.1-flash tạo ra hình ảnh AI chất lượng cao và minh họa nghệ thuật. |
+| Miễn phí, không cần thẻ | Trang không thu phí. Chỉ cần API key Agnes miễn phí. |
+| Ngay trên trình duyệt | Ảnh, một đoạn và ghép nhiều cảnh đều diễn ra trên trang. Video sáng tạo được tải từ trình duyệt. |
+| Tạo ảnh | agnes-image-2.5-flash, vuông, ngang hoặc dọc. |
+| Video đơn | Video 2.5 Flash: chữ, tối đa 5 ảnh tham chiếu, khung đầu và cuối. 4–12 giây. Tỷ lệ 21:9, 16:9, 4:3, 1:1, 3:4, 9:16. |
+| Video sáng tạo | Một ý tưởng tách thành 2–5 cảnh, mỗi cảnh 5, 8, 10 hoặc 12 giây, rồi ghép trong trình duyệt. Bản web mở đúng tab này. |
 
 ## Trường hợp sử dụng
 
@@ -30,37 +31,33 @@ Agnes Video Generator là một công cụ tạo AI trên web hoàn toàn miễn
 
 ## Câu hỏi thường gặp
 
-**Trình tạo video AI này có miễn phí không?**
+**Trình tạo trực tuyến này có miễn phí không?**
 
-Có. Agnes Video Generator hoàn toàn miễn phí. Bạn chỉ cần khóa API Agnes miễn phí của riêng mình (nhập trong trình duyệt, lưu cục bộ) — không thanh toán, không thẻ tín dụng.
+Trang không thu phí và không hỏi thẻ. Bạn cần API key Agnes miễn phí. Key chỉ nằm trong localStorage của trình duyệt này.
 
-**Tôi có cần tải hoặc cài đặt phần mềm không?**
+**Tôi có cần cài gì không?**
 
-Không. Đây là công cụ thuần web; mở nó trong trình duyệt để tạo video và hình ảnh AI trực tuyến, trên desktop hoặc di động.
+Không. Cả ba tab chạy trên trình duyệt. Ghép video sáng tạo dùng ffmpeg.wasm, không cần tự cài ffmpeg.
 
-**Có hỗ trợ text to video không?**
+**Video đơn dùng mô hình nào và chờ bao lâu?**
 
-Có. Gõ prompt và agnes-video-v2.0 tạo video AI 5 hoặc 10 giây với nhiều tỷ lệ khung hình.
+Mô hình là agnes-video-2.5-flash (Video 2.5 Flash), một đoạn 4–12 giây. Trang hỏi trạng thái mỗi 30 giây, tối đa 15 phút. Hàng miễn phí vắng thì thường vài phút; đông thì lâu hơn.
 
-**Có hỗ trợ text to image không?**
+**Có dùng ảnh tham chiếu và khung đầu/cuối không?**
 
-Có. Gõ prompt và agnes-image-2.1-flash tạo hình ảnh AI và minh họa nghệ thuật.
+Có. Tối đa 5 ảnh tham chiếu, kèm URL âm thanh. Chế độ khung bắt buộc có khung đầu; khung cuối là tùy chọn. Tỷ lệ của chế độ này bị dịch vụ cố định thành hình vuông.
 
-**Tôi có cần thẻ tín dụng không?**
+**Video sáng tạo khác video đơn thế nào?**
 
-Không cần thẻ tín dụng và không phải thanh toán. Công cụ miễn phí; bạn chỉ cần nhập khóa API Agnes miễn phí của riêng mình.
+Video đơn tạo một đoạn. Video sáng tạo tách một ý tưởng thành 2–5 cảnh, tạo từng cảnh rồi ghép trong trình duyệt. Liên kết bản web trên điều hướng mở thẳng video sáng tạo.
 
-**Prompt và tài nguyên của tôi có được tải lên không?**
+**503 hoặc “video queue is full” nghĩa là gì?**
 
-Khóa API Agnes của bạn chỉ được lưu trong localStorage của trình duyệt và không bao giờ được tải lên máy chủ của chúng tôi; quá trình tạo chạy trực tiếp từ trình duyệt của bạn đến các mô hình Agnes.
+Hàng miễn phí đã đầy. Chưa tạo tác vụ và chưa tốn hạn mức. Trang tự thử lại. Nếu vẫn đầy, hãy thử lúc vắng hơn. Trang hỏi đáp về hàng đợi nói rõ phần còn lại.
 
-**Bản miễn phí có giới hạn gì không?**
+**Vì sao video 9:16 bị nằm ngang?**
 
-Tạo video hỗ trợ thời lượng 5s và 10s cùng nhiều tỷ lệ khung hình; hạn mức của bạn phụ thuộc vào khóa API Agnes miễn phí bạn cung cấp.
-
-**Tôi có thể dùng video và hình ảnh cho mục đích thương mại không?**
-
-Việc sử dụng thương mại phụ thuộc vào điều khoản giấy phép của khóa API Agnes; vui lòng xác nhận quyền sử dụng khóa của bạn trước khi dùng thương mại.
+Video 2.5 Flash đôi khi trả 9:16 bị xoay 90°. Bố cục vẫn là dọc. Xoay tệp sau khi tải. Đây là lỗi đã biết từ phía dịch vụ.
 
 ## Official Resources
 

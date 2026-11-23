@@ -5,7 +5,7 @@
 
 Bir prompt girin ve anında yapay zekâ videoları ve görselleri oluşturun
 
-Agnes Video Generator tamamen ücretsiz bir web yapay zeka oluşturma aracıdır. Tarayıcıyı açın, bir metin istemi girin ve Agnes AI modelini çevrimiçi olarak çağırabilir ve metni AI videolarına (Vincent Videoları) veya AI resimlerine (Vincent Resimleri) dönüştürebilirsiniz. Tamamen ücretsiz, açılıp kullanılabilir, yazılım yüklemeye veya kredi kartı yüklemeye gerek yok; Başlamadan önce ön ucunuza kendi ücretsiz Agnes API anahtarınızı doldurun (yalnızca yerel tarayıcıda mevcuttur, sunucuya yüklenmez). İlhamdan filme kadar birkaç adım yeterlidir.
+Bu sayfa Agnes Video Generator çalışma alanıdır. Görsel, basit video ve yaratıcı video aynı aracın üç sekmesidir. Varsayılan basit videodur. Web stüdyosu girişi doğrudan yaratıcı videoyu açar. Video modeli sınırlı süre ücretsiz Video 2.5 Flash’tır (agnes-video-2.5-flash). Ücretsiz Agnes API anahtarını üste yapıştırın. Anahtar yalnızca bu tarayıcıda durur.
 
 > 📖 **Official page:** [Ücretsiz Çevrimiçi Yapay Zekâ Video ve Görsel Oluşturucu](https://video.lichuanyang.top/tr/demo)
 > 🔗 **原文链接：** https://video.lichuanyang.top/tr/demo
@@ -14,10 +14,11 @@ Agnes Video Generator tamamen ücretsiz bir web yapay zeka oluşturma aracıdır
 
 | Özellik | Ayrıntılar |
 | --- | --- |
-| Tamamen ücretsiz, kredi kartı yok | Araç ücretsizdir; yalnızca kendi ücretsiz Agnes API Anahtarınızı getirin. Ödeme yok, kredi kartı gerekmez. |
-| Çevrimiçi ve kurulum yok | Tamamen tarayıcıda çalışır. Sayfayı açın ve oluşturun — indirilecek yazılım yok, masaüstü ve mobilde çalışır. |
-| Metinden videoya | Bir prompt yazın ve agnes-video-v2.0 onu birden çok en-boy oranında 5/10 saniyelik bir yapay zekâ videosuna dönüştürür. |
-| Metinden görsele | Bir prompt yazın ve agnes-image-2.1-flash yüksek kaliteli yapay zekâ görselleri ve sanat illüstrasyonları üretir. |
+| Ücretsiz, kart yok | Site ücret almaz. Ücretsiz bir Agnes API anahtarı yeter. |
+| Tarayıcıda biter | Görseller, tek klip ve sahne birleştirme bu sayfada olur. Yaratıcı video tarayıcıdan indirilir. |
+| Görsel | agnes-image-2.5-flash; kare, yatay veya dikey. |
+| Basit video | Video 2.5 Flash: metin, en fazla 5 referans görsel, ilk ve son kare. 4–12 sn. Oranlar 21:9, 16:9, 4:3, 1:1, 3:4, 9:16. |
+| Yaratıcı video | Bir fikir 5, 8, 10 veya 12 saniyelik 2–5 sahneye bölünüp tarayıcıda birleştirilir. Web stüdyosu bu sekmeyi açar. |
 
 ## Kullanım Alanları
 
@@ -30,37 +31,33 @@ Agnes Video Generator tamamen ücretsiz bir web yapay zeka oluşturma aracıdır
 
 ## SSS
 
-**Bu yapay zekâ video oluşturucu ücretsiz mi?**
+**Bu çevrimiçi üretici ücretsiz mi?**
 
-Evet. Agnes Video Generator tamamen ücretsizdir. Yalnızca kendi ücretsiz Agnes API Anahtarınıza ihtiyacınız var (tarayıcıya girilir, yerel olarak saklanır) — ödeme yok, kredi kartı yok.
+Site ücret almaz ve kart istemez. Ücretsiz bir Agnes API anahtarı gerekir. Yalnızca bu tarayıcının localStorage alanında durur.
 
-**Yazılım indirmem veya kurmam gerekir mi?**
+**Bir şey kurmam gerekir mi?**
 
-Hayır. Tamamen web tabanlı bir araçtır; masaüstünde veya mobilde, tarayıcıda açarak çevrimiçi yapay zekâ videosu ve görseli üretebilirsiniz.
+Hayır. Üç sekme de tarayıcıda çalışır. Yaratıcı videonun birleştirilmesi ffmpeg.wasm kullanır, ffmpeg kurmazsınız.
 
-**Metinden videoyu destekliyor mu?**
+**Basit video hangi modeli kullanır ve ne kadar sürer?**
 
-Evet. Bir prompt yazın ve agnes-video-v2.0 birden çok en-boy oranında 5 veya 10 saniyelik bir yapay zekâ videosu üretir.
+Model agnes-video-2.5-flash (Video 2.5 Flash), klip 4–12 saniyedir. Sayfa durumu 30 saniyede bir, en fazla 15 dakika sorar. Ücretsiz kuyruk sakinken genellikle birkaç dakika, doluyken daha uzun sürer.
 
-**Metinden görseli destekliyor mu?**
+**Referans görsel ve ilk/son kare var mı?**
 
-Evet. Bir prompt yazın ve agnes-image-2.1-flash yapay zekâ görselleri ve sanat illüstrasyonları üretir.
+Var. En fazla 5 referans görsel ve ses URL’si. Kare modunda ilk kare zorunlu, son kare isteğe bağlıdır. Bu modun oranı hizmet tarafından kareye sabitlenir.
 
-**Kredi kartı gerekir mi?**
+**Yaratıcı video ile basit video arasındaki fark nedir?**
 
-Kredi kartı ve ödeme yok. Araç ücretsizdir; yalnızca kendi ücretsiz Agnes API Anahtarınızı girersiniz.
+Basit video tek klip üretir. Yaratıcı video bir fikri 2–5 sahneye böler, üretir ve tarayıcıda birleştirir. Gezintideki web stüdyosu bağlantısı yaratıcı videoyu açar.
 
-**Prompt'larım ve varlıklarım yükleniyor mu?**
+**503 veya “video queue is full” ne demek?**
 
-Agnes API Anahtarınız yalnızca tarayıcınızın localStorage'ında saklanır ve asla sunucularımıza yüklenmez; üretim doğrudan tarayıcınızdan Agnes modellerine çalışır.
+Ücretsiz kuyruk dolu. Görev oluşmadı ve kota harcanmadı. Sayfa kendisi yeniden dener. Dolu kalırsa daha sakin bir zamanda deneyin. Kuyruk SSS kalanını anlatır.
 
-**Ücretsiz sürümde limit var mı?**
+**9:16 video neden yan görünüyor?**
 
-Video üretimi 5s ve 10s süreleri ve birden çok en-boy oranını destekler; mevcut kotanız, sağladığınız ücretsiz Agnes API Anahtarına bağlıdır.
-
-**Video ve görselleri ticari olarak kullanabilir miyim?**
-
-Ticari kullanım, Agnes API Anahtarının lisans koşullarına bağlıdır; ticari kullanımdan önce lütfen Anahtarınızın kullanım haklarını teyit edin.
+Video 2.5 Flash bazen 9:16 sonucu 90° döndürülmüş verir. Kadraj yine dikeydir. İndirdikten sonra dosyayı çevirin. Bu, hizmetin bilinen bir sorunudur.
 
 ## Official Resources
 

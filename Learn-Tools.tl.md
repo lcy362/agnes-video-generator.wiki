@@ -28,7 +28,7 @@ Ang mga AI video generation tools ay software na awtomatikong gumagawa ng video 
 
 **Mga pangunahing kakayahan:**
 
-- **Text-to-video: ** Magbigay lang ng text prompt, at bubuo ang model ng visuals mula sa simula. Ito ang isa sa mga pangunahing capabilities na sinusuportahan ng Agnes model agnes-video-v2.0.
+- **Text-to-video: ** Magbigay lang ng text prompt, at bubuo ang model ng visuals mula sa simula. Ito ang isa sa mga pangunahing capabilities na sinusuportahan ng Agnes model agnes-video-2.5-flash.
 - **Image-to-video: ** Mag-upload ng image, at binubuhay ito ng model o pinalalawak ito sa video. Sinusuportahan ng Agnes model ang image-to-video na may **isang reference image**.
 - **Reference image conditioning: ** Gumamit ng reference images upang i-lock ang appearance, style, o scene ng subject. Pinaka-malalim itong ginagawa ng mga industrial platforms — sumusuporta ang Kling ng 1–4 multi-image references, nagdaragdag ang Seedance ng hiwalay na reference images kada character, at ginagamit ng Sora 2 ang "character profiles" para sa cross-clip reuse.
 

@@ -27,8 +27,8 @@ AI video generation tools are software that automatically produces video clips f
 
 **Core capabilities:**
 
-- **Text-to-video:** give just a text prompt, and the model generates visuals from scratch. This is one of the main capabilities supported by the Agnes model `agnes-video-v2.0`.
-- **Image-to-video:** upload an image, and the model brings it to life or extends it into a video. The Agnes model supports image-to-video with **a single reference image**.
+- **Text-to-video:** give just a text prompt, and the model generates visuals from scratch. This is one of the main capabilities of the free `agnes-video-2.5-flash` model (4–12 s, 720P).
+- **Image-to-video:** upload an image, and the model brings it to life or extends it into a video. The 2.5-series API supports first/last frames and up to 5 reference images on Flash (8 on 2.5).
 - **Reference image conditioning:** use reference images to lock in subject appearance, style, or scene. Industrial platforms do this most thoroughly — Kling supports 1–4 multi-image references, Seedance adds separate reference images per character, and Sora 2 uses "character profiles" for cross-clip reuse.
 
 ### It ≠ Video Editors: Generative vs Editing

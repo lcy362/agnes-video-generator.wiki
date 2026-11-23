@@ -16,7 +16,7 @@ API แบบเปิดของ Agnes (URL ฐานคือ https://apihub.
 | --- | --- | --- |
 | POST | /v1/videos | สร้างงานวิดีโอ (model, prompt, width/height, num_frames, frame_rate). |
 | GET | /agnesapi | ตรวจสถานะด้วย video_id ส่งกลับ status, progress, video_url |
-| POST | /v1/images/generations | สร้างงานรูปด้วย agnes-image-2.1-flash |
+| POST | /v1/images/generations | สร้างงานรูปด้วย agnes-image-2.5-flash |
 | GET | /v1/models | รายการโมเดลข้อความ/วิดีโอ/วิดีโอ พร้อม id |
 
 ## ฟีเจอร์ API
@@ -39,7 +39,7 @@ BASE = "https://apihub.agnes-ai.com"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "A white fox walking in a misty bamboo grove at dawn",
     "width": 1152, "height": 768,   # 16:9
     "num_frames": 121,              # ~5s @24fps

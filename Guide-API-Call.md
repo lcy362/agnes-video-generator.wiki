@@ -37,22 +37,24 @@ import requests, time
 
 API_KEY = "your-api-key"   # get it free at platform.agnes-ai.com
 BASE = "https://apihub.agnes-ai.com"
+MODEL = "agnes-video-2.5-flash"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": MODEL,
     "prompt": "A white fox walking in a misty bamboo grove at dawn",
-    "width": 1152, "height": 768,   # 16:9
-    "num_frames": 121,              # ~5s @24fps
-    "frame_rate": 24,
+    "mode": "text",
+    "seconds": "5",                 # 4-12 s
+    "size": "720P",
+    "aspect_ratio": "16:9",
 })
 resp.raise_for_status()
 video_id = resp.json().get("video_id") or resp.json().get("task_id")
 
-# Poll the task until done
+# Poll the task until done (2.5-series tasks need model_name)
 while True:
     r = requests.get(f"{BASE}/agnesapi", headers=headers,
-                     params={"video_id": video_id}).json()
+                     params={"video_id": video_id, "model_name": MODEL}).json()
     if r["status"] == "completed":
         print("Video URL:", r["video_url"]); break
     if r["status"] == "failed":

@@ -1,54 +1,60 @@
 # Video Generation API: Free AI Video & Image API
 
-Turn text into video in two simple steps: submit a task, poll its status, then grab the result. Free, no GPU, developer-friendly.
+Turn text into video in three steps: submit a task, poll its status, then download the result. Free, no GPU, developer-friendly.
 
 > 📖 **Official page:** [Video Generation API](https://video.lichuanyang.top/en/api-docs)
 > 🔗 **原文链接：** https://video.lichuanyang.top/en/api-docs
 
-The Agnes open API (Base URL: `https://apihub.agnes-ai.com`) gives programmatic access to free video and image models. The standard flow is a POST to create a task, then polling until done, then reading `video_url` from the response. Authenticate with a Bearer token; the quota is 16 requests per minute with automatic exponential backoff on 429.
+The Agnes open API (Base URL: `https://apihub.agnes-ai.com`) gives programmatic access to free video and image models. The current video model is **`agnes-video-2.5-flash`** (4–12 s, 720P); the image model is **`agnes-image-2.5-flash`**. The older `agnes-video-v2.0` / `agnes-image-2.1-flash` channels have been retired, and their `width` / `height` / `num_frames` request format no longer applies. Authenticate with a Bearer token. The app's local token bucket paces requests at about 16/min per key; the free shared queue may reject submissions with `503 video_queue_full` — a rejection creates no job and consumes nothing.
+
+> Looking for **this application's REST API** (tasks, progress, config, resume)? See the [repository API reference](https://github.com/lcy362/agnes-video-generator/blob/master/docs/public/api.md).
 
 ## API Endpoints
 
 | Method | Endpoint | Description |
 | --- | --- | --- |
-| POST | `/v1/videos` | Create a video generation task. Body: model (agnes-video-v2.0), prompt, width/height, num_frames, frame_rate. Returns a task id. |
-| GET | `/agnesapi` | Poll a video task by video_id; returns status (pending/completed/failed), progress, and video_url when done. |
-| POST | `/v1/images/generations` | Create an image generation task with model agnes-image-2.1-flash, a prompt and a size. |
-| GET | `/v1/models` | List the available text, image and video models with their model ids. |
+| POST | `/v1/videos` | Create a video task. Body: `model`, `prompt`, `mode` (`text` / `keyframe` / `reference`), `seconds` (`"4"`–`"12"`), `size` (`720P`), `aspect_ratio`, `seed`, plus mode-specific media fields. Returns `id` / `video_id` / `task_id` — **poll with `video_id`**. |
+| GET | `/agnesapi?video_id=<id>&model_name=<model>` | Global-site polling endpoint; returns status, progress, failure reason and `video_url` when done. 2.5-series tasks need `model_name`. |
+| GET | `/v1/videos/<id>` | China-site query endpoint (200 + `metadata.url`); the global site may answer `400 task_not_exist` for these tasks. |
+| POST | `/v1/images/generations` | Synchronous text-to-image / image-to-image with `agnes-image-2.5-flash`. |
+| GET | `/v1/models` | List available text, image and video model ids. |
 
 ## API Features
 
-- Completely free, no GPU or credit card needed
+- Completely free for the Flash models; no GPU or credit card needed
 - One key for text, image and video models
-- Async tasks polled every ~30s (up to 15 minutes)
+- Async video jobs with polling; inference has an upstream ~15-minute hard cut-off
 - Prompts in Chinese and many other languages
-- Selectable resolution, frames and duration up to 720p
-- 16 requests/min rate limit with automatic backoff
+- Six aspect ratios (21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16), 4–12 s at 720P
+- `keyframe` mode accepts `first_frame` / `last_frame`; `reference` mode accepts up to 5 images on Flash (8 on 2.5) and up to 3 public audio URLs
 
 ## Quick Start Example
 
 ```python
-# Step 1 — create a video job
+# Step 1 — create a free video job with the current 2.5 Flash parameters
 import requests, time
 
-API_KEY = "your-api-key"   # get it free at platform.agnes-ai.com
+API_KEY = "your-api-key"   # free at platform.agnes-ai.com
 BASE = "https://apihub.agnes-ai.com"
-
+MODEL = "agnes-video-2.5-flash"
 headers = {"Authorization": f"Bearer {API_KEY}"}
+
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": MODEL,
     "prompt": "A white fox walking in a misty bamboo grove at dawn",
-    "width": 1152, "height": 768,   # 16:9
-    "num_frames": 121,              # ~5s @24fps
-    "frame_rate": 24,
+    "mode": "text",
+    "seconds": "5",
+    "size": "720P",
+    "aspect_ratio": "16:9",
 })
 resp.raise_for_status()
-video_id = resp.json().get("video_id") or resp.json().get("task_id")
+data = resp.json()
+video_id = data.get("video_id") or data.get("task_id") or data.get("id")
 
-# Step 2 — poll the task until done
+# Step 2 — poll the task until done (always use video_id)
 while True:
     r = requests.get(f"{BASE}/agnesapi", headers=headers,
-                     params={"video_id": video_id}).json()
+                     params={"video_id": video_id, "model_name": MODEL}).json()
     if r["status"] == "completed":
         print("Video URL:", r["video_url"]); break
     if r["status"] == "failed":
@@ -56,27 +62,31 @@ while True:
     time.sleep(30)
 ```
 
-## Quick Parameter Reference
+## Quick Parameter Reference (2.5 Flash)
 
 | Parameter | Value |
 | --- | --- |
-| Video model | agnes-video-v2.0 (text-to-video / image-to-video) |
-| Max resolution | 720p (1152×768 @16:9 or 768×1152 @9:16) |
-| Clip length | Up to 20 seconds (choose 5 / 10 / 15 / 18 / 20 s) |
-| Frame rate | 24 fps; total frames = seconds × 24 (≈121 at 5 s) |
-| Narration & subtitles | Generate with the presenter avatar mode (see "Narration & Subtitles") |
-| Free quota | Completely free; about 16 requests / minute |
+| Video model | `agnes-video-2.5-flash` (free) / `agnes-video-2.5` (paid, 1080P / 1K / 2K) |
+| Image model | `agnes-image-2.5-flash` |
+| `mode` | `text` / `keyframe` / `reference` |
+| `seconds` | `"4"`–`"12"`, default `"5"` |
+| `size` | `720P` fixed on Flash |
+| `aspect_ratio` | `21:9` / `16:9` / `4:3` / `1:1` / `3:4` / `9:16` (9:16 has an upstream rotation defect) |
+| Media fields | `first_frame` / `last_frame` (keyframe), `images` / `audios` / `videos` (reference) |
+| Narration & subtitles | Provided by the self-hosted app via Edge TTS, not by this raw API |
+| Quota | Free, no per-user quota; shared queue can return `503 video_queue_full` |
 
 ## Conclusion
 
-Agnes API lets any developer plug real AI video generation into an app for free. Call `GET /v1/models` to see current model ids, `POST /v1/videos` to submit a task, then poll to fetch the clip. Combined with the rate-limit notes above, it is enough to ship quickly.
+Call `GET /v1/models` for current model ids, `POST /v1/videos` with the 2.5-series parameters, then poll with `video_id` to fetch the clip. For narration, subtitles, multi-shot stories, checkpoint resume and queue handling, use the [self-hosted app](https://github.com/lcy362/agnes-video-generator) instead of re-implementing them.
 
 ## Related Guides
 
-- [Get a Free API Key](https://video.lichuanyang.top/en/guides/api-key)
-- [Self-Hosting Guide](https://video.lichuanyang.top/en/guides/self-hosting)
-- [FAQ](https://video.lichuanyang.top/en/faq)
-- [Simple Video Prompt Examples](https://video.lichuanyang.top/en/guides/prompt-examples-simple)
+- [[API-Key]] — Get a Free API Key
+- [[Self-Hosting]] — Self-Hosting Guide
+- [[FAQ]] — Frequently asked questions
+- [[Prompt-Examples-Simple]] — Single-shot clip prompt examples
+- [Repository API reference](https://github.com/lcy362/agnes-video-generator/blob/master/docs/public/api.md)
 
 ## Official Resources
 

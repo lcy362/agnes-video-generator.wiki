@@ -14,9 +14,9 @@ Agnes ओपन API (Base URL है https://apihub.agnes-ai.com) मुफ़�
 
 | Method | Endpoint | विवरण |
 | --- | --- | --- |
-| POST | /v1/videos | वीडियो टास्क बनाता है। Body: model (agnes-video-v2.0), prompt, width/height, num_frames, frame_rate। टास्क id लौटाता है। |
+| POST | /v1/videos | वीडियो टास्क बनाता है। Body: model (agnes-video-2.5-flash), prompt, width/height, num_frames, frame_rate। टास्क id लौटाता है। |
 | GET | /agnesapi | video_id से टास्क पोल करता है — status (pending/completed/failed), progress, समाप्त होने पर video_url। |
-| POST | /v1/images/generations | agnes-image-2.1-flash मॉडल व prompt व size से इमेज टास्क बनाता है। |
+| POST | /v1/images/generations | agnes-image-2.5-flash मॉडल व prompt व size से इमेज टास्क बनाता है। |
 | GET | /v1/models | उपलब्ध टेक्स्ट, इमेज व वीडियो मॉडल व उनके ids की सूची। |
 
 ## API फ़ीचर्स
@@ -39,7 +39,7 @@ BASE = "https://apihub.agnes-ai.com"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "A white fox walking in a misty bamboo grove at dawn",
     "width": 1152, "height": 768,   # 16:9
     "num_frames": 121,              # ~5s @24fps

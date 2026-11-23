@@ -14,9 +14,9 @@ La API abierta de Agnes (la URL Base es https: / /apihub.agnes-ai.com) proporcio
 
 | Method | Endpoint | Descripción |
 | --- | --- | --- |
-| POST | /v1/videos | Crea una tarea de vídeo. Body: model (agnes-video-v2.0), prompt, width/height, num_frames, frame_rate. Devuelve un id de tarea. |
+| POST | /v1/videos | Crea una tarea de vídeo. Body: model (agnes-video-2.5-flash), prompt, width/height, num_frames, frame_rate. Devuelve un id de tarea. |
 | GET | /agnesapi | Consulta una tarea por video_id; devuelve status (pending/completed/failed), progress y video_url al terminar. |
-| POST | /v1/images/generations | Crea una tarea de imagen con el modelo agnes-image-2.1-flash, un prompt y un size. |
+| POST | /v1/images/generations | Crea una tarea de imagen con el modelo agnes-image-2.5-flash, un prompt y un size. |
 | GET | /v1/models | Lista los modelos disponibles (texto, imagen, vídeo) con sus ids. |
 
 ## Características de la API
@@ -39,7 +39,7 @@ BASE = "https://apihub.agnes-ai.com"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "A white fox walking in a misty bamboo grove at dawn",
     "width": 1152, "height": 768,   # 16:9
     "num_frames": 121,              # ~5s @24fps

@@ -5,7 +5,7 @@
 
 Entrez un prompt et générez instantanément des vidéos et images IA
 
-Agnes Video Generator est un outil de création d'IA web entièrement gratuit. Ouvrez le navigateur, saisissez un mot d'invite textuel et vous pouvez appeler le modèle Agnes AI en ligne pour convertir le texte en vidéo IA (vidéo Vincent) ou image IA (image Vincent). Complètement gratuit, ouvert et utilisé, aucun logiciel ni carte de crédit nécessaire; Remplissez simplement votre propre clé API Agnes gratuite sur le front-end avant de commencer (elle existe uniquement dans le navigateur local et ne sera pas téléchargée sur le serveur). De l'inspiration au film, quelques étapes suffisent.
+Cette page est l’espace de travail d’Agnes Video Generator. Image, vidéo simple et vidéo créative sont trois onglets du même outil. La vidéo simple est l’entrée par défaut. Le studio web ouvre directement la vidéo créative. Le modèle vidéo est Video 2.5 Flash (agnes-video-2.5-flash), gratuit pour une durée limitée. Collez une clé Agnes gratuite en haut. Elle reste dans ce navigateur.
 
 > 📖 **Official page:** [Générateur d'images et de vidéos IA en ligne gratuit](https://video.lichuanyang.top/fr/demo)
 > 🔗 **原文链接：** https://video.lichuanyang.top/fr/demo
@@ -14,10 +14,11 @@ Agnes Video Generator est un outil de création d'IA web entièrement gratuit. O
 
 | Fonctionnalité | Détails |
 | --- | --- |
-| Entièrement gratuit, sans carte bancaire | L'outil est gratuit à utiliser ; il vous suffit d'apporter votre propre clé API Agnes gratuite. Aucun paiement, aucune carte bancaire requise. |
-| En ligne & sans installation | Fonctionne entièrement dans le navigateur. Ouvrez la page et créez—aucun logiciel à télécharger, fonctionne sur ordinateur et mobile. |
-| Texte vers vidéo | Saisissez un prompt et agnes-video-v2.0 le transforme en une vidéo IA de 5/10 secondes dans plusieurs formats. |
-| Texte vers image | Saisissez un prompt et agnes-image-2.1-flash génère des images IA et des illustrations artistiques de haute qualité. |
+| Gratuit, sans carte | Le site ne facture rien. Une clé Agnes gratuite suffit. |
+| Dans le navigateur | Images, clip unique et assemblage se font sur la page. La vidéo créative se télécharge depuis le navigateur. |
+| Image | agnes-image-2.5-flash, carré, paysage ou portrait. |
+| Vidéo simple | Video 2.5 Flash : texte, jusqu’à 5 images de référence, première/dernière image. 4–12 s. Formats 21:9, 16:9, 4:3, 1:1, 3:4, 9:16. |
+| Vidéo créative | Une idée est découpée en 2 à 5 plans de 5, 8, 10 ou 12 secondes, puis assemblée dans le navigateur. Le studio web ouvre cet onglet. |
 
 ## Cas d'usage
 
@@ -30,37 +31,33 @@ Agnes Video Generator est un outil de création d'IA web entièrement gratuit. O
 
 ## FAQ
 
-**Ce générateur de vidéos IA est-il gratuit ?**
+**Ce générateur en ligne est-il gratuit ?**
 
-Oui. Agnes Video Generator est entièrement gratuit. Vous n'avez besoin que de votre propre clé API Agnes gratuite (saisie dans le navigateur, stockée localement)—aucun paiement, aucune carte bancaire.
+Le site ne facture rien et ne demande pas de carte. Il faut une clé Agnes gratuite. Elle reste dans le localStorage de ce navigateur.
 
-**Dois-je télécharger ou installer un logiciel ?**
+**Faut-il installer quelque chose ?**
 
-Non. C'est un outil entièrement basé sur le web ; ouvrez-le dans un navigateur pour générer des vidéos et images IA en ligne, sur ordinateur ou mobile.
+Non. Les trois onglets tournent dans le navigateur. L’assemblage de la vidéo créative utilise ffmpeg.wasm, sans installer ffmpeg.
 
-**Prend-il en charge le texte vers vidéo ?**
+**Quel modèle pour la vidéo simple, et combien de temps ?**
 
-Oui. Saisissez un prompt et agnes-video-v2.0 génère une vidéo IA de 5 ou 10 secondes dans plusieurs formats.
+Le modèle est agnes-video-2.5-flash (Video 2.5 Flash), un clip de 4 à 12 secondes. La page interroge l’état toutes les 30 secondes, jusqu’à 15 minutes. Quelques minutes si la file gratuite est calme, plus longtemps si elle est pleine.
 
-**Prend-il en charge le texte vers image ?**
+**Puis-je utiliser des images de référence ou une première et dernière image ?**
 
-Oui. Saisissez un prompt et agnes-image-2.1-flash génère des images IA et des illustrations artistiques.
+Oui. Jusqu’à 5 images de référence, et des URL audio. Le mode première/dernière image exige la première ; la dernière est facultative. Le service fixe le format de ce mode au carré.
 
-**Une carte bancaire est-elle nécessaire ?**
+**Quelle différence entre vidéo créative et vidéo simple ?**
 
-Aucune carte bancaire et aucun paiement. L'outil est gratuit ; il vous suffit de saisir votre propre clé API Agnes gratuite.
+La vidéo simple produit un seul clip. La vidéo créative découpe une idée en 2 à 5 plans, les génère, puis les assemble dans le navigateur. Le lien studio web du menu ouvre directement la vidéo créative.
 
-**Mes prompts et ressources sont-ils téléversés ?**
+**Que veut dire 503 ou « video queue is full » ?**
 
-Votre clé API Agnes est stockée uniquement dans le localStorage de votre navigateur et n'est jamais téléversée vers nos serveurs ; la génération s'effectue directement de votre navigateur vers les modèles Agnes.
+La file gratuite est pleine. Aucune tâche n’a été créée et aucun quota n’a été consommé. La page réessaie seule. Si la file reste pleine, réessayez plus tard. La FAQ file d’attente détaille le reste.
 
-**Y a-t-il des limites sur la version gratuite ?**
+**Pourquoi une vidéo 9:16 apparaît-elle couchée ?**
 
-La génération vidéo prend en charge des durées de 5s et 10s ainsi que plusieurs formats ; votre quota disponible dépend de la clé API Agnes gratuite que vous fournissez.
-
-**Puis-je utiliser les vidéos et images à des fins commerciales ?**
-
-L'utilisation commerciale dépend des conditions de licence de la clé API Agnes ; veuillez confirmer les droits d'utilisation de votre clé avant toute utilisation commerciale.
+Video 2.5 Flash livre parfois le 9:16 tourné de 90°. Le cadrage reste vertical. Faites pivoter le fichier après téléchargement. C’est un problème connu du service.
 
 ## Official Resources
 

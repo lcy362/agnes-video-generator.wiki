@@ -16,7 +16,7 @@ Agnes açık API (temel URL https: / /apihub.agnes-ai.com), ücretsiz video ve r
 | --- | --- | --- |
 | POST | /v1/videos | Video görevi oluşturur: body model, prompt, width/height, num_frames, frame_rate. |
 | GET | /agnesapi | video_id ile durum toplar; status, progress ve video_url döner. |
-| POST | /v1/images/generations | Görsel görev oluşturur (agnes-image-2.1-flash). |
+| POST | /v1/images/generations | Görsel görev oluşturur (agnes-image-2.5-flash). |
 | GET | /v1/models | Mevcut metin, görsel ve video modellerini listeler. |
 
 ## API Özellikleri
@@ -39,7 +39,7 @@ BASE = "https://apihub.agnes-ai.com"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "A white fox walking in a misty bamboo grove at dawn",
     "width": 1152, "height": 768,   # 16:9
     "num_frames": 121,              # ~5s @24fps

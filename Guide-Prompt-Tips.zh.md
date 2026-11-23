@@ -1,16 +1,16 @@
 > 🌐 **Languages:** [中文](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.zh) · [English](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips) · [Русский](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.ru) · [日本語](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.ja) · [한국어](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.ko) · [Bahasa Melayu](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.ms) · [Bahasa Indonesia](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.id) · [Deutsch](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.de) · [Français](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.fr) · [Nederlands](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.nl) · [Español](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.es)
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Português](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.pt) · [Italiano](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.it) · [हिन्दी](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.hi) · [Türkçe](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.tr) · [Tiếng Việt](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.vi) · [বাংলা](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.bn) · [ไทย](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.th) · [Filipino](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.tl) · [العربية](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.ar) · [اردو](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.ur) · [فارسی](https://github.com/lcy362/agnes-video-generator/wiki/Guide-Prompt-Tips.fa)
 
-# 五种模式的提示词写法
+# 六种任务类型的提示词写法
 
-文生视频、创意长视频、稿件长视频、诗词视频、数字人口播——一页说清五种 Prompt 的写法
+文生视频、创意长视频、稿件长视频、诗词视频、数字人口播——一页说清六种任务类型的 Prompt 写法
 
-写提示词之前，先想清楚你要用哪种模式：文生视频（单段描述，也可附参考图锁定主体）、创意长视频（故事线 + 场景清单）、稿件长视频（整篇稿件自动拆段）、诗词视频（逐句拆分原诗生成画面）还是数字人口播（参考形象图 + 口播稿件，配音和字幕自动生成，详见「旁白与字幕」）。五种模式写法各有侧重，下面逐一拆开讲。所有模式都受同一套限制：约 16 次请求/分钟、最高 720p、单镜头最长 20 秒。
+写提示词之前，先想清楚你要用哪种模式：文生视频（单段描述，也可附参考图锁定主体）、多镜头故事（故事线 + 场景清单）、稿件长视频（整篇稿件自动拆段）、诗词视频（逐句拆分原诗生成画面）还是数字人口播（参考形象图 + 口播稿件，配音和字幕自动生成，详见「旁白与字幕」）。六种模式写法各有侧重，下面逐一拆开讲。所有模式都受同一套限制：约 16 次请求/分钟、最高 720P、单段 4–12 秒。
 
-> 📖 **Official page:** [五种模式的提示词写法](https://video.lichuanyang.top/zh/guides/prompt-tips)
+> 📖 **Official page:** [六种任务类型的提示词写法](https://video.lichuanyang.top/zh/guides/prompt-tips)
 > 🔗 **原文链接：** https://video.lichuanyang.top/zh/guides/prompt-tips
 
-## 五种模式，五套写法
+## 六种任务类型，六套写法
 
 由模式决定写法重点，再套用通用要点。
 

@@ -16,7 +16,7 @@ API باز Agnes (URL پایه https://apihub.agnes-ai.com است) یک رابط
 | --- | --- | --- |
 | POST | /v1/videos | ورود تولد ویدیو ایجاد می‌کند. Body: model، prompt، width/height، num_frames و frame_rate. |
 | GET | /agnesapi | وضعیت را با video_id می‌پرسید؛ status، progress و video_url نهایی را می‌دهد. |
-| POST | /v1/images/generations | ورود تولد تصویر با agnes-image-2.1-flash، prompt و size. |
+| POST | /v1/images/generations | ورود تولد تصویر با agnes-image-2.5-flash، prompt و size. |
 | GET | /v1/models | فهرست مدل‌های متن، تصویر و ویدیو با شناسه‌های آن‌ها. |
 
 ## امکانات API
@@ -39,7 +39,7 @@ BASE = "https://apihub.agnes-ai.com"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "A white fox walking in a misty bamboo grove at dawn",
     "width": 1152, "height": 768,   # 16:9
     "num_frames": 121,              # ~5s @24fps

@@ -21,7 +21,7 @@ Click create, then copy your API key — a long string of letters and numbers. S
 
 **4. Start using it for free**
 
-Paste the key into the Web UI or set it as an environment variable, and start generating videos for free, without limits. (max 16 API requests per minute)
+Paste the key into the Web UI or set it as an environment variable, and start generating videos for free, with no per-user quota. The app paces requests with a local token bucket (about 16 requests/min per key, scaling with the number of keys); the free upstream queue can also be busy, which v8.2.0 handles with fast retry and long task mode.
 
 ## Three Ways to Configure
 
@@ -43,12 +43,11 @@ AGNES_API_KEY=your-api-key ./start.sh
 
 ### Method 3: Set via API
 
-Equivalent to filling in the Web UI — good for scripted configuration.
+Equivalent to filling in the Web UI — good for scripted configuration. The endpoint accepts **form data**, not a JSON body:
 
 ```bash
 curl -X POST http://localhost:8765/api/config \
-  -H "Content-Type: application/json" \
-  -d '{"api_key": "your-api-key"}'
+  -F 'api_key=your-api-key'
 ```
 
 ## How to Verify the Key Works

@@ -5,7 +5,7 @@
 
 Masukkan prompt dan hasilkan video dan gambar AI
 
-Agnes Video Generator adalah tools kreasi AI berbasis web yang gratis sepenuhnya. Buka browser, ketik satu paragraf prompt, langsung bisa panggil model Agnes AI secara online, ubah teks jadi video AI (text-to-video) atau gambar AI (text-to-image). Gratis sepenuhnya, buka langsung pakai, tidak perlu install software, tidak perlu kartu kredit; sebelum mulai cukup isi API Key Agnes gratis kamu di frontend (hanya disimpan di browser lokal, tidak diupload ke server). Dari inspirasi sampai hasil jadi, beberapa langkah saja.
+Halaman ini adalah meja kerja Agnes Video Generator. Gambar, video sederhana, dan video kreatif adalah tiga tab alat yang sama. Video sederhana adalah pintu bawaan. Studio web langsung membuka video kreatif. Model video adalah Video 2.5 Flash (agnes-video-2.5-flash) yang gratis untuk waktu terbatas. Tempel API key Agnes gratis di atas. Key hanya tersimpan di browser ini.
 
 > 📖 **Official page:** [Generator Video & Gambar AI Online Gratis](https://video.lichuanyang.top/id/demo)
 > 🔗 **原文链接：** https://video.lichuanyang.top/id/demo
@@ -14,10 +14,11 @@ Agnes Video Generator adalah tools kreasi AI berbasis web yang gratis sepenuhnya
 
 | Kemampuan | Detail |
 | --- | --- |
-| Sepenuhnya gratis, tanpa kartu kredit | Alat ini gratis digunakan; cukup bawa Agnes API Key gratis Anda sendiri. Tanpa pembayaran, tanpa kartu kredit. |
-| Online & tanpa instalasi | Berjalan sepenuhnya di browser. Buka halaman dan buat—tanpa perangkat lunak yang diunduh, berfungsi di desktop dan seluler. |
-| Teks ke video | Ketik prompt dan agnes-video-v2.0 mengubahnya menjadi video AI 5/10 detik dalam beberapa rasio aspek. |
-| Teks ke gambar | Ketik prompt dan agnes-image-2.1-flash menghasilkan gambar AI dan ilustrasi seni berkualitas tinggi. |
+| Gratis, tanpa kartu | Situs ini tidak menagih. Cukup API key Agnes gratis. |
+| Di browser | Gambar, satu klip, dan penyambungan adegan terjadi di halaman ini. Video kreatif diunduh dari browser. |
+| Gambar | agnes-image-2.5-flash, persegi, lanskap, atau potret. |
+| Video sederhana | Video 2.5 Flash: teks, hingga 5 gambar referensi, bingkai awal dan akhir. 4–12 detik. Rasio 21:9, 16:9, 4:3, 1:1, 3:4, 9:16. |
+| Video kreatif | Satu ide dipecah menjadi 2–5 adegan berdurasi 5, 8, 10, atau 12 detik, lalu digabung di browser. Studio web membuka tab ini. |
 
 ## Kasus Penggunaan
 
@@ -30,37 +31,33 @@ Agnes Video Generator adalah tools kreasi AI berbasis web yang gratis sepenuhnya
 
 ## FAQ
 
-**Apakah generator video AI ini gratis?**
+**Apakah generator online ini gratis?**
 
-Ya. Agnes Video Generator sepenuhnya gratis. Anda hanya perlu Agnes API Key gratis Anda sendiri (dimasukkan di browser, disimpan lokal)—tanpa pembayaran, tanpa kartu kredit.
+Situs tidak menagih dan tidak meminta kartu. Anda perlu API key Agnes gratis. Key hanya tersimpan di localStorage browser ini.
 
-**Perlu mengunduh atau memasang perangkat lunak?**
+**Apakah harus memasang sesuatu?**
 
-Tidak. Ini alat berbasis web sepenuhnya; buka di browser untuk membuat video dan gambar AI secara online, di desktop atau seluler.
+Tidak. Ketiga tab berjalan di browser. Penggabungan video kreatif memakai ffmpeg.wasm, jadi ffmpeg tidak perlu dipasang.
 
-**Apakah mendukung teks ke video?**
+**Model apa untuk video sederhana, dan berapa lama menunggunya?**
 
-Ya. Ketik prompt dan agnes-video-v2.0 menghasilkan video AI 5 atau 10 detik dalam beberapa rasio aspek.
+Modelnya agnes-video-2.5-flash (Video 2.5 Flash), satu klip 4–12 detik. Halaman memeriksa status tiap 30 detik, paling lama 15 menit. Saat antrean gratis lengang biasanya beberapa menit; saat penuh, lebih lama.
 
-**Apakah mendukung teks ke gambar?**
+**Bisakah memakai gambar referensi dan bingkai awal/akhir?**
 
-Ya. Ketik prompt dan agnes-image-2.1-flash menghasilkan gambar AI dan ilustrasi seni.
+Bisa. Maksimal 5 gambar referensi, plus URL audio. Mode bingkai wajib punya bingkai awal; bingkai akhir opsional. Rasio mode ini dikunci persegi oleh layanan hulu.
 
-**Perlu kartu kredit?**
+**Apa beda video kreatif dan video sederhana?**
 
-Tanpa kartu kredit dan tanpa pembayaran. Alat ini gratis; Anda cukup masukkan Agnes API Key gratis Anda sendiri.
+Video sederhana menghasilkan satu klip. Video kreatif memecah ide menjadi 2–5 adegan, membuat masing-masing, lalu menggabungkannya di browser. Tautan studio web di navigasi membuka video kreatif.
 
-**Apakah prompt dan aset saya diunggah?**
+**Apa arti 503 atau “video queue is full”?**
 
-Agnes API Key Anda hanya disimpan di localStorage browser Anda dan tidak pernah diunggah ke server kami; pembuatan berjalan langsung dari browser Anda ke model Agnes.
+Antrean gratis penuh. Tugas belum dibuat dan kuota tidak terpakai. Halaman mencoba lagi sendiri. Jika tetap penuh, coba di waktu yang lebih sepi. FAQ antrean menjelaskan sisanya.
 
-**Apakah ada batasan pada versi gratis?**
+**Mengapa video 9:16 terlihat miring?**
 
-Pembuatan video mendukung durasi 5s dan 10s serta beberapa rasio aspek; kuota tersedia Anda bergantung pada Agnes API Key gratis yang Anda berikan.
-
-**Bolehkah saya menggunakan video dan gambar secara komersial?**
-
-Penggunaan komersial bergantung pada ketentuan lisensi Agnes API Key; harap konfirmasi hak penggunaan Key Anda sebelum penggunaan komersial.
+Video 2.5 Flash kadang mengirim 9:16 yang terputar 90°. Komposisinya tetap vertikal. Putar berkas setelah diunduh. Ini masalah yang sudah diketahui di layanan hulu.
 
 ## Official Resources
 

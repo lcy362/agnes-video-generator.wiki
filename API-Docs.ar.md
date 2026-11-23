@@ -14,9 +14,9 @@
 
 | Method | Endpoint | الوصف |
 | --- | --- | --- |
-| POST | /v1/videos | إنشاء مهمة توليد فيديو. Body: model (agnes-video-v2.0)، prompt، width/height، num_frames، frame_rate. يُرجع معرّف المهمة. |
+| POST | /v1/videos | إنشاء مهمة توليد فيديو. Body: model (agnes-video-2.5-flash)، prompt، width/height، num_frames، frame_rate. يُرجع معرّف المهمة. |
 | GET | /agnesapi | استطلاع المهمة عبر video_id؛ يُرجع status وprogress وتحذيرا video_url عند الانتهاء. |
-| POST | /v1/images/generations | إنشاء مهمة صورة بنموذج agnes-image-2.1-flash مع prompt وsize. |
+| POST | /v1/images/generations | إنشاء مهمة صورة بنموذج agnes-image-2.5-flash مع prompt وsize. |
 | GET | /v1/models | قائمة نماذج النص والصور والفيديو المتاحة مع معرّفاتها. |
 
 ## ميزات API
@@ -39,7 +39,7 @@ BASE = "https://apihub.agnes-ai.com"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "A white fox walking in a misty bamboo grove at dawn",
     "width": 1152, "height": 768,   # 16:9
     "num_frames": 121,              # ~5s @24fps

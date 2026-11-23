@@ -15,7 +15,7 @@ Penjanaan video pendek AI percuma dalam talian, maksudnya begini: tak perlu muat
 Huraikan tema video dalam satu ayat, contoh: kisah penyembuhan anak kucing sesat yang mencari rumah baharu di bandar. Semakin spesifik, semakin koheren adegannya.
 2. **AI memecah adegan & menjana**
 
-AI memecah idea kepada 2-5 adegan dan menjana setiap klip dengan teks-ke-video (agnes-video-v2.0), kira-kira 3-5 minit setiap klip, dalam 16:9, 9:16 atau 1:1.
+AI memecah idea kepada 2-5 adegan dan menjana setiap klip dengan teks-ke-video (agnes-video-2.5-flash), kira-kira 3-5 minit setiap klip, dalam 16:9, 9:16 atau 1:1.
 3. **Cantum & muat turun**
 
 Apabila semua adegan siap, video diselaraskan resolusi dan dicantum secara tempatan menjadi video pendek akhir — muat turun sekali klik.

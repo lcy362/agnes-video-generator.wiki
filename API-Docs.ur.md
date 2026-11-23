@@ -16,7 +16,7 @@ Agnes اوپن API (بنیادی URL https://apihub.agnes-ai.com ہے) مفت و
 | --- | --- | --- |
 | POST | /v1/videos | ویڈیو کا فعل بناتی ہے (model, prompt, width/height, num_frames, frame_rate)۔ |
 | GET | /agnesapi | video_id سے فعل کا مقام: status, progress, video_url۔ |
-| POST | /v1/images/generations | تصویر کا فعل بناتی ہے (agnes-image-2.1-flash)۔ |
+| POST | /v1/images/generations | تصویر کا فعل بناتی ہے (agnes-image-2.5-flash)۔ |
 | GET | /v1/models | دست میسر دست میسر (متن، تصویر، ویڈیو) ids کے ساتھ۔ |
 
 ## API فیچرز
@@ -39,7 +39,7 @@ BASE = "https://apihub.agnes-ai.com"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "A white fox walking in a misty bamboo grove at dawn",
     "width": 1152, "height": 768,   # 16:9
     "num_frames": 121,              # ~5s @24fps

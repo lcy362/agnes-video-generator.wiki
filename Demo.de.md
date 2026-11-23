@@ -5,7 +5,7 @@
 
 Geben Sie einen Prompt ein und generieren Sie sofort KI-Videos und -Bilder
 
-Agnes Video Generator ist ein völlig kostenloses KI-Erstellungstool auf der Webseite. Öffnen Sie den Browser, geben Sie eine Textaufforderung ein und rufen Sie das Agnes AI-Modell online auf, um den Text in ein KI-Video (Vincent-Video) oder ein KI-Bild (Vincent-Bild) umzuwandeln. Völlig kostenlos, sofort zum Öffnen und Verwenden, keine Software oder Kreditkarte erforderlich; Füllen Sie einfach Ihren eigenen kostenlosen Agnes API-Schlüssel im Front-End aus, bevor Sie beginnen (nur im lokalen Browser vorhanden, wird nicht zum Server hochgeladen). Von der Inspiration bis zum Film reichen ein paar Schritte aus.
+Diese Seite ist der Arbeitsbereich von Agnes Video Generator. Bild, einfaches Video und Kreativvideo sind drei Tabs desselben Werkzeugs. Standard ist das einfache Video. Der Web-Studio-Einstieg öffnet direkt das Kreativvideo. Das Videomodell ist das zeitlich kostenlose Video 2.5 Flash (agnes-video-2.5-flash). Fügen Sie oben einen kostenlosen Agnes-API-Schlüssel ein. Er bleibt nur in diesem Browser.
 
 > 📖 **Official page:** [Kostenloser Online-KI-Video- & Bildgenerator](https://video.lichuanyang.top/de/demo)
 > 🔗 **原文链接：** https://video.lichuanyang.top/de/demo
@@ -14,10 +14,11 @@ Agnes Video Generator ist ein völlig kostenloses KI-Erstellungstool auf der Web
 
 | Funktion | Details |
 | --- | --- |
-| Völlig kostenlos, keine Kreditkarte | Das Werkzeug ist kostenlos nutzbar; Sie benötigen nur Ihren eigenen kostenlosen Agnes API Key. Keine Zahlung, keine Kreditkarte nötig. |
-| Online & ohne Installation | Läuft vollständig im Browser. Seite öffnen und erstellen—keine Software zum Herunterladen, funktioniert auf Desktop und Mobil. |
-| Text zu Video | Geben Sie einen Prompt ein und agnes-video-v2.0 verwandelt ihn in ein 5/10 Sekunden langes KI-Video in mehreren Seitenverhältnissen. |
-| Text zu Bild | Geben Sie einen Prompt ein und agnes-image-2.1-flash erzeugt hochwertige KI-Bilder und Kunstillustrationen. |
+| Kostenlos, ohne Karte | Die Website berechnet nichts. Ein kostenloser Agnes-API-Schlüssel genügt. |
+| Läuft im Browser | Bilder, Einzelclips und das Zusammenfügen passieren auf der Seite. Das Kreativvideo wird im Browser heruntergeladen. |
+| Bild | agnes-image-2.5-flash, quadratisch, quer oder hoch. |
+| Einfaches Video | Video 2.5 Flash: Text, bis zu 5 Referenzbilder, erstes/letztes Bild. 4–12 Sekunden. Formate 21:9, 16:9, 4:3, 1:1, 3:4, 9:16. |
+| Kreativvideo | Eine Idee wird in 2–5 Szenen zu 5, 8, 10 oder 12 Sekunden geteilt und im Browser zusammengefügt. Das Web Studio öffnet diesen Tab. |
 
 ## Anwendungsfälle
 
@@ -30,37 +31,33 @@ Agnes Video Generator ist ein völlig kostenloses KI-Erstellungstool auf der Web
 
 ## FAQ
 
-**Ist dieser KI-Videogenerator kostenlos?**
+**Ist der Generator kostenlos?**
 
-Ja. Agnes Video Generator ist vollständig kostenlos. Sie benötigen nur Ihren eigenen kostenlosen Agnes API Key (im Browser eingegeben, lokal gespeichert)—keine Zahlung, keine Kreditkarte.
+Die Website berechnet nichts und verlangt keine Karte. Sie brauchen einen kostenlosen Agnes-API-Schlüssel. Er liegt nur im localStorage dieses Browsers.
 
-**Muss ich Software herunterladen oder installieren?**
+**Muss ich etwas installieren?**
 
-Nein. Es ist ein vollständig webbasiertes Werkzeug; öffnen Sie es im Browser, um KI-Videos und -Bilder online zu erzeugen, auf Desktop oder mobil.
+Nein. Alle drei Tabs laufen im Browser. Die Kreativvideo-Montage nutzt ffmpeg.wasm, ffmpeg müssen Sie nicht selbst installieren.
 
-**Unterstützt es Text zu Video?**
+**Welches Modell nutzt das einfache Video, und wie lange dauert es?**
 
-Ja. Geben Sie einen Prompt ein und agnes-video-v2.0 erzeugt ein 5- oder 10-sekündiges KI-Video in mehreren Seitenverhältnissen.
+Das Modell ist agnes-video-2.5-flash (Video 2.5 Flash), ein Clip dauert 4–12 Sekunden. Der Status wird alle 30 Sekunden geprüft, höchstens 15 Minuten. Bei ruhiger Gratis-Warteschlange sind es oft wenige Minuten, bei voller Schlange länger.
 
-**Unterstützt es Text zu Bild?**
+**Gibt es Referenzbilder und erstes/letztes Bild?**
 
-Ja. Geben Sie einen Prompt ein und agnes-image-2.1-flash erzeugt KI-Bilder und Kunstillustrationen.
+Ja. Bis zu 5 Referenzbilder, dazu Referenz-Audio-URLs. Beim Frame-Modus ist das erste Bild Pflicht, das letzte optional. Das Seitenverhältnis dieses Modus setzt der Dienst fest auf quadratisch.
 
-**Benötige ich eine Kreditkarte?**
+**Was unterscheidet Kreativvideo vom einfachen Video?**
 
-Keine Kreditkarte und keine Zahlung. Das Werkzeug ist kostenlos; Sie geben einfach Ihren eigenen kostenlosen Agnes API Key ein.
+Einfaches Video erzeugt einen Clip. Kreativvideo teilt eine Idee in 2–5 Szenen, erzeugt sie und fügt sie im Browser zusammen. Der Web-Studio-Link in der Navigation öffnet Kreativvideo direkt.
 
-**Werden meine Prompts und Assets hochgeladen?**
+**Was bedeutet 503 oder „video queue is full“?**
 
-Ihr Agnes API Key wird nur im localStorage Ihres Browsers gespeichert und niemals auf unsere Server hochgeladen; die Erzeugung läuft direkt von Ihrem Browser zu den Agnes-Modellen.
+Die Gratis-Warteschlange ist voll. Es wurde keine Aufgabe angelegt und kein Kontingent verbraucht. Die Seite versucht es automatisch erneut. Wenn sie voll bleibt, versuchen Sie es später. Die Queue-FAQ erklärt den Rest.
 
-**Gibt es Grenzen in der kostenlosen Version?**
+**Warum liegt ein 9:16-Video auf der Seite?**
 
-Die Videogenerierung unterstützt 5s- und 10s-Dauer sowie mehrere Seitenverhältnisse; Ihr verfügbares Kontingent hängt vom bereitgestellten kostenlosen Agnes API Key ab.
-
-**Kann ich die Videos und Bilder kommerziell nutzen?**
-
-Die kommerzielle Nutzung hängt von den Lizenzbedingungen des Agnes API Key ab; bitte bestätigen Sie die Nutzungsrechte Ihres Key vor der kommerziellen Nutzung.
+Video 2.5 Flash liefert 9:16 manchmal um 90° gedreht. Der Bildaufbau ist trotzdem hochkant. Drehen Sie die Datei nach dem Download. Das ist ein bekanntes Problem des Dienstes.
 
 ## Official Resources
 

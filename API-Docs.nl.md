@@ -16,7 +16,7 @@ De Agnes open API (Base URL is https://apihub.agnes-ai.com) biedt programmeertoe
 | --- | --- | --- |
 | POST | /v1/videos | Maakt een videotaak. Aanrader body: model, prompt, width/height, num_frames, frame_rate. |
 | GET | /agnesapi | Poll de status met video_id; geeft status, progress en video_url. |
-| POST | /v1/images/generations | Maakt een beeldtaak met agnes-image-2.1-flash. |
+| POST | /v1/images/generations | Maakt een beeldtaak met agnes-image-2.5-flash. |
 | GET | /v1/models | Lijst voorhanden modellen (tekst, beeld, video) met model_id. |
 
 ## API-functies
@@ -39,7 +39,7 @@ BASE = "https://apihub.agnes-ai.com"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "A white fox walking in a misty bamboo grove at dawn",
     "width": 1152, "height": 768,   # 16:9
     "num_frames": 121,              # ~5s @24fps

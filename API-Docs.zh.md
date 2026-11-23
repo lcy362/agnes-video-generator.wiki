@@ -14,9 +14,9 @@ Agnes 开放 API（Base URL 是 https://apihub.agnes-ai.com），给免费视频
 
 | Method | Endpoint | 描述 |
 | --- | --- | --- |
-| POST | /v1/videos | 创建视频生成任务。Body：model（agnes-video-v2.0）、prompt、width/height、num_frames、frame_rate。返回任务 ID。 |
+| POST | /v1/videos | 创建视频生成任务。Body：model（agnes-video-2.5-flash）、prompt、width/height、num_frames、frame_rate。返回任务 ID。 |
 | GET | /agnesapi | 按 video_id 轮询视频任务状态，返回 status（pending/completed/failed）、progress 与完成后的 video_url。 |
-| POST | /v1/images/generations | 创建图片生成任务，model 用 agnes-image-2.1-flash，附带 prompt 与 size。 |
+| POST | /v1/images/generations | 创建图片生成任务，model 用 agnes-image-2.5-flash，附带 prompt 与 size。 |
 | GET | /v1/models | 列出当前可用的文本、图片、视频模型及其 model_id。 |
 
 ## API 特性
@@ -39,7 +39,7 @@ BASE = "https://apihub.agnes-ai.com"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "一只白狐漫步在薄雾中的竹林",
     "width": 1152, "height": 768,   # 16:9
     "num_frames": 121,               # 约 5 秒 @24fps

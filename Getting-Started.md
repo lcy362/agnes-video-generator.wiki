@@ -1,53 +1,51 @@
-# Getting Started: How to Generate an AI Video
+# Getting Started: How to Generate a Free AI Video
 
-From registering an account and grabbing a free API key to generating your first AI video — it takes just a few minutes and no credit card.
+From registering for a free Agnes AI API key to generating your first free AI video — a few minutes, no credit card, no GPU.
 
 > 📖 **Official page:** [Getting Started: How to Generate an AI Video](https://video.lichuanyang.top/en/guides/getting-started)
 > 🔗 **原文链接：** https://video.lichuanyang.top/en/guides/getting-started
 
-Agnes Video Generator runs on Agnes AI's free open platform. Every entry point — the online Demo, the Web Studio or the API — sits on top of the same models: `agnes-video-v2.0` for videos and `agnes-image-2.1-flash` for images, with output up to 720p and a single shot up to 20 seconds long. All you need is one free key to get started.
+Agnes Video Generator runs on Agnes AI's free models: `agnes-3.0-flash` for text, `agnes-image-2.5-flash` for images and `agnes-video-2.5-flash` for video — **4–12 s clips at 720P**, with six aspect ratios. Narration uses free Edge TTS. The retired `agnes-video-v2.0` / `agnes-image-2.1-flash` channels are no longer used. All you need is one free API key.
 
 ## A typical generation flow
 
 **1. Get your free key**
 
-Sign up at [platform.agnes-ai.com](https://platform.agnes-ai.com) (no credit card needed) and generate your API key from the console. Want more detail? Follow the [API Key Guide](https://video.lichuanyang.top/en/guides/api-key).
+Sign up at [platform.agnes-ai.com](https://platform.agnes-ai.com) (no credit card needed) and generate your API key from the console. See [[API-Key]] for detail.
 
 **2. Pick an entry point**
 
-Use the [online Demo](https://video.lichuanyang.top/en/demo) to get publishing right away, the [Web Studio](https://video.lichuanyang.top/en/studio) when you need richer features like multiple scenes, or read the [API docs](https://video.lichuanyang.top/en/api-docs) to integrate into your own application.
+Use the [online Demo](https://video.lichuanyang.top/en/demo) for a quick browser-only clip, the [Web Studio](https://video.lichuanyang.top/en/studio) for multi-scene creation, the self-hosted app for the full six task types, or the [API docs](https://video.lichuanyang.top/en/api-docs) to integrate into your own application. See [[Self-Hosting]] for the four install methods.
 
-**3. Write your prompt**
+**3. Choose a task type and write your prompt**
 
-Describe the scene, the subject, the motion and the camera with plain text. The more specific your prompt is, the closer the result gets to the picture you have in mind.
+In the self-hosted app: **Single-shot clip** (one 4–12 s video from text, an image or first/last frames), **Multi-shot story** (1–30 shots with narration and subtitles), **Manuscript video**, **Digital anchor**, **Poetry video** or **Simple image**. The one-click single-shot preset is `agnes-video-2.5-flash` / 5 s / 16:9 / 720P. Describe the scene, subject, motion and camera in plain language — the more specific, the closer the result.
 
 **4. Generate, wait and download**
 
-Submit the job and the video is ready in a few minutes. Preview it, and once you are happy, download the 720p output.
+Submit the job; a single clip is usually ready in a few minutes. Preview and download the 720P output. If the free shared queue is busy (HTTP 503 `video_queue_full`), nothing is consumed: v8.2.0 offers fast retry and long task mode on the progress page instead of manual off-peak retries.
 
 ## Which entry point should you start from?
 
-All entries share the same free model and the same key, so it all comes down to how you like to work:
-
 | Entry point | Best for |
 | --- | --- |
-| **Use the Demo online right away** | The fastest option: type a prompt and generate videos and images straight in the browser. Great for a first impression. |
-| **Configurable Web Studio** | A richer video suite with scenes, subtitles and more parameters. Perfect when you want to produce something more polished. |
-| **Integrate into your own application** | Call the HTTP API with your key and plug text-to-video generation straight into your product. |
-| **Self-host everything** | Run the whole stack in your own environment and keep full control over your data and processing. |
+| **Online Demo** | Fastest: type a prompt and generate videos and images in the browser, no install. |
+| **Web Studio** | A richer browser suite with multi-scene short videos. |
+| **Self-hosted app (this repository)** | All six task types, TTS narration, subtitles, manual mode, checkpoint resume, long task mode. |
+| **AI-agent skill** | Install the `agnes-video` skill once, then describe the outcome you want. |
+| **HTTP API** | Call the Agnes models directly from your own application. |
 
-## Free, with a reasonable rate limit
+## Free, with a shared queue rather than a quota
 
-A single free key is all you need. The free API is limited to 16 calls per minute, and each output can be up to 720p with shots no longer than 20 seconds. That is plenty for everyday experimenting — if you ever hit the cap, just wait a few seconds between requests.
+There is no per-user quota and no paid tier. The app paces requests with a local token bucket (about 16 requests/min per key, scaling with the number of keys), and the upstream free models share an inference queue that can be saturated for 10+ minutes. Rejected submissions are free; fast retry and long task mode (v8.2.0) handle the wait. Free video output is 4–12 s at 720P; the paid `agnes-video-2.5` model supports 1080P / 1K / 2K and is labelled in the dropdown.
 
 ## What to learn next
 
-That is a complete flow from start to finish. Depending on your goal, you can go deeper into any part of it:
-
 - [Get a free API key](https://video.lichuanyang.top/en/guides/api-key)
-- [5 tips for better prompts](https://video.lichuanyang.top/en/guides/prompt-tips)
-- [API documentation](https://video.lichuanyang.top/en/api-docs)
-- [FAQ](https://video.lichuanyang.top/en/faq)
+- [[Guide-Prompt-Tips]] — better prompts for each mode
+- [[API-Docs]] — free text-to-video & image API
+- [[FAQ]] — free AI video questions
+- [[Self-Hosting]] — manual / Docker / npm / AI Agent
 - [Try the Demo now](https://video.lichuanyang.top/en/demo)
 
 ## Official Resources

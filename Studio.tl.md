@@ -15,7 +15,7 @@ Ang AI ay bumubuo ng mga maiikling video online nang libre, at ito ang paraan ng
 Ilarawan ang iyong video theme sa isang pangungusap, hal. "Isang healing story ng pusang gala na nakahanap ng mainit na tahanan sa siyudad." Kung mas tiyak, mas magkakaugnay ang mga scenes.
 2. **Hinahati ng AI ang scenes at bumubuo**
 
-Hinahati ng AI ang iyong ideya sa 2-5 scenes at bumubuo ng bawat clip gamit ang text-to-video (agnes-video-v2.0), mga 3-5 minuto kada clip, sa 16:9, 9:16 o 1:1.
+Hinahati ng AI ang iyong ideya sa 2-5 scenes at bumubuo ng bawat clip gamit ang text-to-video (agnes-video-2.5-flash), mga 3-5 minuto kada clip, sa 16:9, 9:16 o 1:1.
 3. **Pagsamahin at i-download**
 
 Kapag handa na ang lahat ng scenes, i-scale ang video sa unipormeng resolution at isasama nang lokal sa final short video — isang click para i-download.

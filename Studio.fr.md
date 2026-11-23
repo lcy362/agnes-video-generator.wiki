@@ -15,7 +15,7 @@ L'IA génère gratuitement de courtes vidéos en ligne, ce qui est le jeu: il n'
 Décrivez le thème de votre vidéo en une phrase, ex. : l'histoire d'un chaton errant qui trouve un foyer chaleureux en ville. Plus c'est précis, plus les scènes sont cohérentes.
 2. **L'IA découpe et génère**
 
-L'IA découpe votre idée en 2-5 scènes et génère chaque clip avec texte-vers-vidéo (agnes-video-v2.0), environ 3-5 minutes par clip, en 16:9, 9:16 ou 1:1.
+L'IA découpe votre idée en 2-5 scènes et génère chaque clip avec texte-vers-vidéo (agnes-video-2.5-flash), environ 3-5 minutes par clip, en 16:9, 9:16 ou 1:1.
 3. **Assemblez et téléchargez**
 
 Une fois toutes les scènes prêtes, la vidéo est mise à une résolution unifiée et assemblée localement en vidéo courte finale — téléchargement en un clic.

@@ -14,9 +14,9 @@ Agnes オープン API (ベース URL は https://apihub.agnes-ai.com) は、无
 
 | Method | Endpoint | 説明 |
 | --- | --- | --- |
-| POST | /v1/videos | 動画生成タスクを作成。Body: model（agnes-video-v2.0）、prompt、width/height、num_frames、frame_rate。タスクIDを返します。 |
+| POST | /v1/videos | 動画生成タスクを作成。Body: model（agnes-video-2.5-flash）、prompt、width/height、num_frames、frame_rate。タスクIDを返します。 |
 | GET | /agnesapi | video_id でタスクをポーリング。status（pending/completed/failed）、progress、完了時はvideo_url。 |
-| POST | /v1/images/generations | agnes-image-2.1-flash で画像生成タスクを作成。prompt と size を指定。 |
+| POST | /v1/images/generations | agnes-image-2.5-flash で画像生成タスクを作成。prompt と size を指定。 |
 | GET | /v1/models | 利用可能なテキスト・画像・動画モデルと model_id を一覧表示。 |
 
 ## API機能
@@ -39,7 +39,7 @@ BASE = "https://apihub.agnes-ai.com"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "A white fox walking in a misty bamboo grove at dawn",
     "width": 1152, "height": 768,   # 16:9
     "num_frames": 121,              # ~5s @24fps

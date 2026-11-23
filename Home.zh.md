@@ -30,7 +30,7 @@
 
 ## ✍️ 提示词指南与示例
 
-- [[Guide-Prompt-Tips.zh]] — 文生视频、创意长视频、稿件长视频、诗词视频、数字人口播——一页说清五种 Prompt 的写法 → <https://video.lichuanyang.top/zh/guides/prompt-tips>
+- [[Guide-Prompt-Tips.zh]] — 文生视频、创意长视频、稿件长视频、诗词视频、数字人口播——一页说清六种任务类型的 Prompt 写法 → <https://video.lichuanyang.top/zh/guides/prompt-tips>
 - [[Prompt-Examples-Simple.zh]] — 文生视频/图生视频的现成示例——复制粘贴即可生成短视频 → <https://video.lichuanyang.top/zh/guides/prompt-examples-simple>
 - [[Prompt-Examples-Creative.zh]] — 从一句话创意到完整短视频——场景化创意描述示例 → <https://video.lichuanyang.top/zh/guides/prompt-examples-creative>
 - [[Prompt-Examples-Manuscript.zh]] — 把文章变成视频——可直接试用的稿件示例 → <https://video.lichuanyang.top/zh/guides/prompt-examples-manuscript>

@@ -28,7 +28,7 @@ Logiciels produisant des vidéos à partir de texte, images ou références. Cap
 
 **Fonctionnalités clés :**
 
-- **Texte-vers-vidéo : ** Un prompt textuel suffit, le modèle génère des images. Capacité principale d'agnes-video-v2.0.
+- **Texte-vers-vidéo : ** Un prompt textuel suffit, le modèle génère des images. Capacité principale d'agnes-video-2.5-flash.
 - **Image-vers-vidéo : ** Téléchargez une image, le modèle l''anime. Agnes supporte **une seule image de référence**.
 - **Conditionnement par référence : ** Les images de référence fixent l'apparence, le style ou la scène. Les plateformes industrielles le font le mieux.
 

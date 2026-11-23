@@ -28,7 +28,7 @@ Software, die Videos aus Text, Bildern oder Referenzen erzeugt. Kernfunktionen: 
 
 **Kernfunktionen:**
 
-- **Text-zu-Video: ** Nur ein Text-Prompt — das Modell erzeugt Bilder aus dem Nichts. Hauptfunktion von agnes-video-v2.0.
+- **Text-zu-Video: ** Nur ein Text-Prompt — das Modell erzeugt Bilder aus dem Nichts. Hauptfunktion von agnes-video-2.5-flash.
 - **Bild-zu-Video: ** Lade ein Bild hoch, das Modell bringt es zum Leben. Agnes unterstützt **ein Referenzbild**.
 - **Referenzbild-Konditionierung: ** Referenzbilder fixieren Aussehen, Stil oder Szene. Industrielle Plattformen machen das am gründlichsten.
 

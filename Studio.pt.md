@@ -15,7 +15,7 @@ A IA gera vídeos curtos on-line gratuitamente. É desta forma de jogar: não h�
 Descreva o tema do vídeo em uma frase, ex.: a história de um gatinho de rua que encontra um lar acolhedor na cidade. Quanto mais específico, mais coerentes as cenas.
 2. **IA divide cenas e gera**
 
-A IA divide sua ideia em 2-5 cenas e gera cada clipe com texto-para-vídeo (agnes-video-v2.0), cerca de 3-5 minutos por clipe, em 16:9, 9:16 ou 1:1.
+A IA divide sua ideia em 2-5 cenas e gera cada clipe com texto-para-vídeo (agnes-video-2.5-flash), cerca de 3-5 minutos por clipe, em 16:9, 9:16 ou 1:1.
 3. **Concatene e baixe**
 
 Quando todas as cenas estiverem prontas, o vídeo é escalado para uma resolução unificada e concatenado localmente no vídeo curto final — download em um clique.

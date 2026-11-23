@@ -15,7 +15,7 @@ Gratis online AI-video's genereren betekent dit: geen software downloaden, niet 
 Beschrijf het videothema in één zin, bijv.: een helende vertelling over een zwerfkatje dat in de stad een warm thuis vindt. Hoe specifieker, hoe samenhangender de scènes.
 2. **AI splitst scènes & genereert**
 
-AI splitst uw idee in 2-5 scènes en genereert elke clip met tekst-naar-video (agnes-video-v2.0), ongeveer 3-5 minuten per clip, in 16:9, 9:16 of 1:1.
+AI splitst uw idee in 2-5 scènes en genereert elke clip met tekst-naar-video (agnes-video-2.5-flash), ongeveer 3-5 minuten per clip, in 16:9, 9:16 of 1:1.
 3. **Samenvoegen & downloaden**
 
 Als alle scènes klaar zijn, wordt de video naar een uniforme resolutie geschaald en lokaal tot de uiteindelijke korte video samengevoegd — in één klik downloaden.

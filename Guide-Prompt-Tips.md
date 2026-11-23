@@ -1,23 +1,24 @@
-# How to Write Prompts for the Five Modes
+# How to Write Prompts for the Six Task Types
 
-Text-to-video, creative long video, manuscript video, poetry video and digital anchor — how to prompt each one.
+Single-shot clip, multi-shot story, manuscript video, poetry video, digital anchor and simple image — how to prompt each one; includes free AI short video examples.
 
-> 📖 **Official page:** [How to Write Prompts for the Five Modes](https://video.lichuanyang.top/en/guides/prompt-tips)
+> 📖 **Official page:** [How to Write Prompts](https://video.lichuanyang.top/en/guides/prompt-tips)
 > 🔗 **原文链接：** https://video.lichuanyang.top/en/guides/prompt-tips
 
-Before you write, decide which mode you want: text-to-video (a single description, optionally with a reference image to lock the subject), creative long video (a storyline plus a scene list), manuscript video (a whole article auto-split), poetry video (a poem split line by line) or the digital anchor (a reference portrait plus a voiceover script; narration and subtitles are generated automatically — see the "Narration & Subtitles" guide). Each mode asks for a different emphasis in the prompt. All modes share the same limits: roughly 16 requests per minute, up to 720p, and a maximum of 20 seconds per clip.
+Before you write, decide which task type you want: **Single-shot clip** (formerly Simple Video — one description, optionally with an image or first/last frames), **Multi-shot story** (formerly Creative Video — a storyline plus a scene list), **Manuscript video** (a whole article auto-split), **Poetry video** (a poem split line by line), **Digital anchor** (a reference portrait plus a voiceover script) or **Simple image** (one text-to-image / image-to-image call). Each type asks for a different emphasis. Free video generation uses `agnes-video-2.5-flash`: **4–12 s clips at 720P**, six aspect ratios, up to 5 reference images on Flash (8 on the paid 2.5 model).
 
-## Five modes, five approaches
+## Six task types, six approaches
 
-Let the mode decide the focus; then add the general tips below.
+Let the task type decide the focus; then add the general tips below.
 
-| Mode | What to write | Try an example |
+| Task type | What to write | Try an example |
 | --- | --- | --- |
-| **Text-to-video (single description)** | Describe the shot in one paragraph: subject, action, scene, light. Write as if narrating a line of voiceover — every phrase you type should be drawable. To lock the subject, attach a reference image (image-to-video). | Example: simple text-to-video |
-| **Creative long video (multi-shot)** | Write a one-line story idea, then a scene-by-scene shot list: time, who, what, mood. The model renders each scene and stitches them into a long clip, great for stories and explainers. | Example: creative long video |
-| **Manuscript long video** | Paste a whole article or script: AI splits it by reading duration, generates visuals per segment, then unifies narration and subtitles before stitching. Ideal for explainers and course content. | Example: manuscript long video |
-| **Poetry video** | Paste a poem, AI splits it line by line: the original verse becomes narration and subtitles, visuals are generated per line, then stitched into an atmospheric short. Great for classical poetry and mood animation. | Example: poetry video |
-| **Digital anchor** | Reference portrait + a voiceover script. The image decides the look, the script decides the tone; narration and subtitles come automatically. Ideal for talking-head reviews, tutorials and intros. | Example: digital anchor |
+| **Single-shot clip (text-to-video)** | Describe the shot in one paragraph: subject, action, scene, light. To lock the subject, attach a reference image or first/last frames. | [[Prompt-Examples-Simple]] |
+| **Multi-shot story** | Write a one-line story idea, then a scene-by-scene shot list: time, who, what, mood. The app renders 1–30 shots and stitches them with narration and subtitles. | [[Prompt-Examples-Creative]] |
+| **Manuscript video** | Paste a whole article or script: AI splits it by reading duration, generates visuals per segment, then unifies narration and subtitles before stitching. | [[Prompt-Examples-Manuscript]] |
+| **Poetry video** | Paste a poem: the original verse becomes narration and subtitles, visuals are generated per line, then stitched into an atmospheric short. | [[Prompt-Examples-Poetry]] |
+| **Digital anchor** | Reference portrait + a voiceover script. The image decides the look; narration and subtitles are generated automatically. | [[Prompt-Examples-Anchor]] |
+| **Simple image** | One concise visual description, optionally with a reference image for image-to-image. | — |
 
 ## General prompting tips
 
@@ -31,29 +32,34 @@ Use periods and semicolons to break your prompt into shots and beats, one action
 
 **Describe light, camera and depth**
 
-Say the light source, contrast, depth of field and camera angle, e.g., warm backlight, shallow depth of field, dutch angle. If light and angles work, the frame looks instantly better.
+Say the light source, contrast, depth of field and camera angle, e.g. warm backlight, shallow depth of field, dutch angle.
 
 **Set the style in the first line**
 
 Open with one sentence that fixes the whole look, for example cyberpunk neon or ink-painting. Once the style is locked, later shots keep the vibe.
 
+**Use reference images for consistency**
+
+For multi-shot stories, upload a character plate or up to 5 reference images (8 on the paid 2.5 model); the app merges them with style plates and transition stills. In `reference` mode, refer to them as `<Picture 1>`, `<Picture 2>` and so on.
+
 ## Common pitfalls
 
-- **Too many shots in one prompt** — Explosion + car chase + romance packed into a single sentence makes the model grab one randomly. Write one shot at a time; use creative mode for the rest.
-- **Adjectives instead of pictures** — "Beautiful", "epic", "cool" are reviews, not directions. Translate them into light, framing, action and composition so the model can shoot them.
-- **Ignoring subject consistency** — If a character keeps changing look across shots, you likely forgot to describe the main subject. Give a reference image or repeat key identity details to anchor them.
+- **Too many shots in one prompt** — explosion + car chase + romance in one sentence makes the model grab one randomly. Write one shot at a time; use Multi-shot story for the rest.
+- **Adjectives instead of pictures** — "beautiful", "epic", "cool" are reviews, not directions. Translate them into light, framing, action and composition.
+- **Ignoring subject consistency** — if a character keeps changing look, give a reference image or repeat key identity details.
+- **Forgetting the free limits** — free clips are 4–12 s at 720P and the shared queue can be busy; the app's fast retry / long task mode (v8.2.0) handles waiting.
 
 ## Try one line in the Demo
 
-Write one prompt following the tips, paste it into the [online demo](https://video.lichuanyang.top/en/demo) and it will be ready to render. Free.
+Write a prompt following the tips, paste it into the [online demo](https://video.lichuanyang.top/en/demo) and it will be ready to render. Free.
 
 ## Prompt Examples
 
-- [Simple Video Prompt Examples](https://video.lichuanyang.top/en/guides/prompt-examples-simple)
-- [Creative Video Prompt Examples](https://video.lichuanyang.top/en/guides/prompt-examples-creative)
-- [Manuscript Video Examples](https://video.lichuanyang.top/en/guides/prompt-examples-manuscript)
-- [Poetry Video Examples](https://video.lichuanyang.top/en/guides/prompt-examples-poetry)
-- [Digital Anchor Prompt Examples](https://video.lichuanyang.top/en/guides/prompt-examples-anchor)
+- [[Prompt-Examples-Simple]] — single-shot clip / image-to-video
+- [[Prompt-Examples-Creative]] — multi-shot story
+- [[Prompt-Examples-Manuscript]] — manuscript video
+- [[Prompt-Examples-Poetry]] — poetry video
+- [[Prompt-Examples-Anchor]] — digital anchor
 
 ## Official Resources
 

@@ -28,7 +28,7 @@ Yapay zekâ video oluşturma araçları, metinden, görsellerden veya referans g
 
 **Temel özellikler:**
 
-- **Metinden videoya: ** Yalnızca bir metin prompt'u verin, model görselleri sıfırdan üretir. Agnes modeli agnes-video-v2.0'ın desteklediği ana yeteneklerden biridir.
+- **Metinden videoya: ** Yalnızca bir metin prompt'u verin, model görselleri sıfırdan üretir. Agnes modeli agnes-video-2.5-flash'ın desteklediği ana yeteneklerden biridir.
 - **Görüntüden videoya: ** Bir görsel yükleyin, model onu hayata geçirir veya bir videoya genişletir. Agnes modeli, **tek bir referans görseliyle** görüntüden videoyu destekler.
 - **Referans görsel koşullandırması: ** Özne görünümünü, stilini veya sahnesini kilitlemek için referans görseller kullanın. Endüstriyel platformlar bunu en kapsamlı şekilde yapar — Kling 1-4 çoklu görsel referansını destekler, Seedance karakter başına ayrı referans görselleri ekler ve Sora 2 çapraz klip yeniden kullanımı için "karakter profilleri" kullanır.
 

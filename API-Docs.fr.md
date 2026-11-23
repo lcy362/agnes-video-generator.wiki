@@ -16,7 +16,7 @@ Agnes Open API (l'URL de Base est https: / /apihub.agnes-ai.com) fournit une int
 | --- | --- | --- |
 | POST | /v1/videos | Crée une tâche vidéo (body : model, prompt, width/height, num_frames, frame_rate). Renvoie l'id de la tâche. |
 | GET | /agnesapi | Interroge une tâche via video_id ; renvoie status, progress et video_url. |
-| POST | /v1/images/generations | Crée une tâche image avec le modèle agnes-image-2.1-flash, un prompt et un size. |
+| POST | /v1/images/generations | Crée une tâche image avec le modèle agnes-image-2.5-flash, un prompt et un size. |
 | GET | /v1/models | Liste les modèles texte/image/vidéo disponibles avec leurs model_id. |
 
 ## Fonctionnalités API
@@ -39,7 +39,7 @@ BASE = "https://apihub.agnes-ai.com"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "A white fox walking in a misty bamboo grove at dawn",
     "width": 1152, "height": 768,   # 16:9
     "num_frames": 121,              # ~5s @24fps

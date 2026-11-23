@@ -15,7 +15,7 @@ AI tạo video ngắn trực tuyến miễn phí, đây là cách chơi: không 
 Mô tả chủ đề video trong một câu, ví dụ 'Câu chuyện chữa lành về một chú mèo hoang tìm được mái ấm giữa thành phố.' Càng cụ thể, các cảnh càng mạch lạc.
 2. **AI chia phân cảnh & tạo video**
 
-AI chia ý tưởng của bạn thành 2-5 cảnh và tạo từng clip bằng text-to-video (agnes-video-v2.0), mỗi clip mất khoảng 3-5 phút, với tỷ lệ 16:9, 9:16 hoặc 1:1.
+AI chia ý tưởng của bạn thành 2-5 cảnh và tạo từng clip bằng text-to-video (agnes-video-2.5-flash), mỗi clip mất khoảng 3-5 phút, với tỷ lệ 16:9, 9:16 hoặc 1:1.
 3. **Ghép nối & tải xuống**
 
 Khi mọi cảnh sẵn sàng, video được chỉnh về độ phân giải thống nhất và ghép nối cục bộ thành video ngắn cuối cùng — một cú nhấp chuột là tải xuống.

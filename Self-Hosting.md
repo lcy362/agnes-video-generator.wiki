@@ -74,14 +74,19 @@ The project ships an AGENTS.md deployment guide with a four-layer verification c
 
 - The browser opens (or you visit) http://localhost:8765 — seeing the Agnes Video Generator UI means success.
 - Paste your free API key at the top of the page and start generating.
-- Timing reference: simple video ≈ 1–3 min, creative long video (5 scenes) ≈ 10–20 min.
+- Timing reference: **Single-shot clip** (formerly Simple Video) ≈ 1–3 min for one 4–12 s clip; **Multi-shot story** (formerly Creative Video, 5 shots) ≈ 10–20 min. A busy free queue can add waiting time — v8.2.0 offers fast retry and long task mode for that case.
 
 ## Usage Tips
 
 - **Resume:** after an interruption, restart the service and click 'Resume' on the unfinished task in the task list.
 - **Output directory:** all artifacts live in `.working_dir/{timestamp}_{task_id}/`; `final_video.mp4` is the final video (with narration and subtitles).
 - **Port busy:** if port 8765 is taken, run `lsof -ti:8765 | xargs kill` on macOS/Linux; on Windows use `netstat -ano | findstr :8765` to find the PID, then `taskkill`.
-- **Rate limit:** there is a rate limit of 16 API calls per minute — it keeps the service free; it is not your computer being slow.
+- **Rate limit & busy queue:** the app's local token bucket allows about 16 requests/min per key (it scales with the number of keys); this is client-side pacing, not your machine being slow. The upstream free queue may separately reject submissions with `503 video_queue_full` — nothing is consumed, and fast retry / long task mode (v8.2.0) handle the wait.
+- **Current version:** the app is at v8.2.0 (2026-11-19); `ghcr.io/lcy362/free-short-video:8.2.0` pins that release, `latest` tracks the newest one.
+
+## Method D: AI Agent Assisted
+
+Open your project in a coding agent and install the standalone [`agnes-video` skill](https://github.com/lcy362/agnes-video-generator-skills) once. It installs the service, generates videos, delivers files, diagnoses failures, and — with your agreement — fixes real defects and opens a PR. See the [AI Agent Operations guide](https://github.com/lcy362/agnes-video-generator/blob/master/docs/public/agent-operations.md) and [[Agent-Skills]].
 
 ## Don't Want to Install?
 

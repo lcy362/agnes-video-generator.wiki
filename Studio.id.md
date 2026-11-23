@@ -15,7 +15,7 @@ Video pendek AI gratis online, maksudnya begini: tidak perlu download software, 
 Deskripsikan tema video dalam satu kalimat, misal: kisah penyembuhan anak kucing liar yang menemukan rumah hangat di kota. Semakin spesifik, semakin koheren adegannya.
 2. **AI memecah adegan & membuat**
 
-AI memecah ide menjadi 2-5 adegan dan membuat setiap klip dengan teks-ke-video (agnes-video-v2.0), sekitar 3-5 menit per klip, dalam 16:9, 9:16, atau 1:1.
+AI memecah ide menjadi 2-5 adegan dan membuat setiap klip dengan teks-ke-video (agnes-video-2.5-flash), sekitar 3-5 menit per klip, dalam 16:9, 9:16, atau 1:1.
 3. **Gabungkan & unduh**
 
 Saat semua adegan siap, video disamakan resolusinya dan digabungkan secara lokal menjadi video pendek final — unduh sekali klik.

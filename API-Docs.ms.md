@@ -14,9 +14,9 @@ API terbuka Agnes (Base URL ialah https://apihub.agnes-ai.com) menyediakan antar
 
 | Method | Endpoint | Penerangan |
 | --- | --- | --- |
-| POST | /v1/videos | Mencipta tugas buku video. Body: model (agnes-video-v2.0), prompt, width/height, num_frames, frame_rate. Menggunakan id tugas. |
+| POST | /v1/videos | Mencipta tugas buku video. Body: model (agnes-video-2.5-flash), prompt, width/height, num_frames, frame_rate. Menggunakan id tugas. |
 | GET | /agnesapi | Polling tugas oleh video_id; mengembalikan status (pending/completed/failed), progress dan video_url. |
-| POST | /v1/images/generations | Mencipta tugas imej oleh model agnes-image-2.1-flash, prompt dan size. |
+| POST | /v1/images/generations | Mencipta tugas imej oleh model agnes-image-2.5-flash, prompt dan size. |
 | GET | /v1/models | Senarai model teks, imej dan video serta model_id-nya. |
 
 ## Ciri API
@@ -39,7 +39,7 @@ BASE = "https://apihub.agnes-ai.com"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "A white fox walking in a misty bamboo grove at dawn",
     "width": 1152, "height": 768,   # 16:9
     "num_frames": 121,              # ~5s @24fps

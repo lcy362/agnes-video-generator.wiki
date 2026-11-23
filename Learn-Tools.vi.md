@@ -28,7 +28,7 @@ Công cụ tạo video AI là phần mềm tự động sản xuất clip video 
 
 **Tính năng cốt lõi:**
 
-- **Text-to-video: ** Chỉ cần một prompt văn bản, mô hình tạo hình ảnh từ đầu. Đây là một trong những khả năng chính được hỗ trợ bởi mô hình Agnes agnes-video-v2.0.
+- **Text-to-video: ** Chỉ cần một prompt văn bản, mô hình tạo hình ảnh từ đầu. Đây là một trong những khả năng chính được hỗ trợ bởi mô hình Agnes agnes-video-2.5-flash.
 - **Image-to-video: ** Tải lên một hình ảnh, mô hình thổi sức sống vào nó hoặc mở rộng thành video. Mô hình Agnes hỗ trợ image-to-video với **một ảnh tham chiếu duy nhất**.
 - **Điều kiện ảnh tham chiếu: ** Dùng ảnh tham chiếu để khóa ngoại hình, phong cách hoặc bối cảnh của chủ thể. Nền tảng công nghiệp làm việc này kỹ nhất — Kling hỗ trợ 1–4 ảnh tham chiếu nhiều tấm, Seedance thêm ảnh tham chiếu riêng cho từng nhân vật, còn Sora 2 dùng 'hồ sơ nhân vật' để tái sử dụng giữa các clip.
 

@@ -1,23 +1,24 @@
 > 🌐 **Languages:** [中文](https://github.com/lcy362/agnes-video-generator/wiki/Demo.zh) · [English](https://github.com/lcy362/agnes-video-generator/wiki/Demo) · [Русский](https://github.com/lcy362/agnes-video-generator/wiki/Demo.ru) · [日本語](https://github.com/lcy362/agnes-video-generator/wiki/Demo.ja) · [한국어](https://github.com/lcy362/agnes-video-generator/wiki/Demo.ko) · [Bahasa Melayu](https://github.com/lcy362/agnes-video-generator/wiki/Demo.ms) · [Bahasa Indonesia](https://github.com/lcy362/agnes-video-generator/wiki/Demo.id) · [Deutsch](https://github.com/lcy362/agnes-video-generator/wiki/Demo.de) · [Français](https://github.com/lcy362/agnes-video-generator/wiki/Demo.fr) · [Nederlands](https://github.com/lcy362/agnes-video-generator/wiki/Demo.nl) · [Español](https://github.com/lcy362/agnes-video-generator/wiki/Demo.es)
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Português](https://github.com/lcy362/agnes-video-generator/wiki/Demo.pt) · [Italiano](https://github.com/lcy362/agnes-video-generator/wiki/Demo.it) · [हिन्दी](https://github.com/lcy362/agnes-video-generator/wiki/Demo.hi) · [Türkçe](https://github.com/lcy362/agnes-video-generator/wiki/Demo.tr) · [Tiếng Việt](https://github.com/lcy362/agnes-video-generator/wiki/Demo.vi) · [বাংলা](https://github.com/lcy362/agnes-video-generator/wiki/Demo.bn) · [ไทย](https://github.com/lcy362/agnes-video-generator/wiki/Demo.th) · [Filipino](https://github.com/lcy362/agnes-video-generator/wiki/Demo.tl) · [العربية](https://github.com/lcy362/agnes-video-generator/wiki/Demo.ar) · [اردو](https://github.com/lcy362/agnes-video-generator/wiki/Demo.ur) · [فارسی](https://github.com/lcy362/agnes-video-generator/wiki/Demo.fa)
 
-# 免费在线 AI 视频生成器与图片生成器
+# 免费在线 AI 视频生成器与图片生成器（图像 · 简单视频 · 创意视频）
 
 输入提示词，即刻生成 AI 视频和图片
 
-Agnes Video Generator 是个完全免费的网页端 AI 创作工具。打开浏览器，输入一段文字提示词，就能在线调用 Agnes AI 模型，把文字变成 AI 视频（文生视频）或 AI 图片（文生图）。完全免费、打开即用，不用装软件、不用信用卡；开始前只要在前端填上你自己的免费 Agnes API Key（只存在本地浏览器，不会上传服务器）。从灵感到成片，几步就够。
+这个页面是 Agnes Video Generator 的在线工作台。图像生成、单镜短片、多镜成片是同一套工具的三个档位：单镜短片是默认入口；打开「网页版」会直接进入多镜成片。图像模型是 agnes-image-2.5-flash。视频模型是限时免费的 Video 2.5 Flash（agnes-video-2.5-flash）。开始前把免费 Agnes API Key 填进页面顶部，Key 只写在这台浏览器里。
 
-> 📖 **Official page:** [免费在线 AI 视频生成器与图片生成器](https://video.lichuanyang.top/zh/demo)
+> 📖 **Official page:** [免费在线 AI 视频生成器与图片生成器（图像 · 简单视频 · 创意视频）](https://video.lichuanyang.top/zh/demo)
 > 🔗 **原文链接：** https://video.lichuanyang.top/zh/demo
 
 ## 在线体验
 
 | 能力 | 详情 |
 | --- | --- |
-| 完全免费，无需信用卡 | 工具本身完全免费，你只需自备一个免费的 Agnes API Key，无需付费、无需绑定信用卡。 |
-| 在线即用，无需安装 | 纯网页端运行，打开浏览器即可创作，无需下载或安装任何软件，手机与电脑都能用。 |
-| 文字 / 图片生成视频（文生视频 · 图生视频） | 输入提示词生成 AI 视频，或上传参考图进行图生视频；支持 Video 2.0 与限时免费的 Video 2.5 Flash 两种模型自由切换（5–12 秒、多种画面比例）。 |
-| 文字生成图片（文生图） | 输入提示词，调用 agnes-image-2.1-flash，快速生成高质量 AI 图片与艺术插画。 |
+| 完全免费，无需信用卡 | 网站不收费。自备一个免费的 Agnes API Key 即可生成，不用订阅，也不用绑卡。 |
+| 浏览器里完成，不用安装 | 图像、单段视频和多场景拼接都在网页里进行。多镜成片的成片在浏览器本地拼接后下载。 |
+| 图像生成 | 调用 agnes-image-2.5-flash，支持方形、横屏、竖屏三档尺寸。 |
+| 单镜短片 | Video 2.5 Flash：文生视频、最多 5 张参考图、首尾帧；时长 4–12 秒；比例有 21:9、16:9、4:3、1:1、3:4、9:16。 |
+| 多镜成片 | 一句创意拆成 2–5 个场景，每段 5、8、10 或 12 秒，再在浏览器里接成一条。从「网页版」进入会直接打开这一档。 |
 
 ## 应用场景
 
@@ -30,37 +31,33 @@ Agnes Video Generator 是个完全免费的网页端 AI 创作工具。打开浏
 
 ## 常见问题
 
-**这个 AI 视频生成器免费吗？**
+**这个在线生成器免费吗？**
 
-是的，Agnes Video Generator 完全免费。你只需要自备一个免费的 Agnes API Key（在前端填入，仅存本地浏览器），无需付费或绑定信用卡。
+网站本身不收费，也不需要信用卡。你需要一个免费的 Agnes API Key，它只保存在当前浏览器的 localStorage 里。
 
 **需要下载或安装软件吗？**
 
-不需要。它是纯网页端工具，用浏览器打开即可在线生成 AI 视频和图片，手机和电脑都能用。
+不需要。三个档位都在网页里完成。多镜成片拼接使用浏览器里的 ffmpeg.wasm，不用单独安装 ffmpeg。
 
-**支持文生视频 / 图生视频吗？**
+**单镜短片用哪个模型，要等多久？**
 
-支持。输入提示词即可文生视频，也可以上传参考图进行图生视频；可在 Video 2.0 与限时免费的 Video 2.5 Flash 两种模型间自由切换（4–12 秒、多种画面比例）。
+模型是 agnes-video-2.5-flash（Video 2.5 Flash），单段 4–12 秒。页面每 30 秒查询一次状态，最长等待 15 分钟。队列空闲时常见几分钟完成，免费队列忙时会更久。
 
-**支持文字生成图片（文生图）吗？**
+**支持图生视频和首尾帧吗？**
 
-支持。输入提示词调用 agnes-image-2.1-flash，即可生成 AI 图片与艺术插画。
+支持。参考图最多 5 张，也可以填写参考音频地址。首尾帧必须上传首帧，尾帧可选；这一档的成片比例由上游固定为方形。
 
-**使用需要信用卡吗？**
+**多镜成片和单镜短片有什么不同？**
 
-不需要信用卡，也无需任何付费。工具本身免费，你只需填入自己的免费 Agnes API Key。
+单镜短片生成一段成片。多镜成片先把一句创意拆成 2–5 个场景，逐段生成后再在浏览器里拼接。导航里的「网页版」会直接打开多镜成片。
 
-**我的提示词和生成的素材会被上传吗？**
+**出现 503 或 video queue is full 怎么办？**
 
-你的 Agnes API Key 仅保存在本地浏览器（localStorage），不会上传到我们的服务器；生成请求由你的浏览器直接调用 Agnes 模型完成。
+这表示免费队列已满，任务还没有创建，也不消耗额度。页面会自动重试。仍然满员时错峰再试。更完整的说明在「即梦与队列」问答页。
 
-**免费版有次数或时长限制吗？**
+**9:16 竖屏为什么看起来是横的？**
 
-视频生成支持多种时长（Video 2.0 可选 5/10 秒，Video 2.5 Flash 可选 4–12 秒）与多种画面比例；具体可用额度取决于你所用免费 Agnes API Key 的额度。
-
-**生成的视频和图片可以商用吗？**
-
-能否商用取决于 Agnes API Key 对应的使用条款，建议在使用前确认你的 Key 的授权范围。
+Video 2.5 Flash 的 9:16 成片有时会躺倒 90°，构图本身仍是竖屏。下载后旋转即可。这是上游的已知问题。
 
 ## Official Resources
 

@@ -15,7 +15,7 @@ Yapay zeka çevrimiçi olarak ücretsiz olarak kısa videolar oluşturur ve bu o
 Video temanızı tek cümleyle anlatın, ör. "Şehirde sıcak bir yuva bulan sokak kedisinin iyileştirici hikâyesi." Ne kadar spesifik olursanız sahneler o kadar tutarlı olur.
 2. **Yapay zekâ sahneleri ayırır ve oluşturur**
 
-Yapay zekâ fikrinizi 2-5 sahneye böler ve her klibi metinden videoya (agnes-video-v2.0) ile üretir, klip başına yaklaşık 3-5 dakika, 16:9, 9:16 veya 1:1.
+Yapay zekâ fikrinizi 2-5 sahneye böler ve her klibi metinden videoya (agnes-video-2.5-flash) ile üretir, klip başına yaklaşık 3-5 dakika, 16:9, 9:16 veya 1:1.
 3. **Birleştirin ve indirin**
 
 Tüm sahneler hazır olduğunda video tek bir çözünürlükte ölçeklenir ve yerel olarak final kısa videoda birleştirilir — tek tıkla indirin.

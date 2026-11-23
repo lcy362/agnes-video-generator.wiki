@@ -5,7 +5,7 @@
 
 Maglagay ng prompt at agad na bumuo ng AI videos at images
 
-Ang Agnes Video Generator ay isang ganap na libreng web-side AI creation tool. Buksan ang browser, maglagay ng text prompt, at maaari mong tawagan ang Agnes AI model online upang gawing AI video (Vincent video) o AI picture (Vincent picture) ang text. Ganap na libre, bukas at gamitin, hindi na kailangang mag-install ng software o credit card; Bago magsimula, punan lamang ang iyong sariling libreng Agnes API Key sa front-end (umiiral lamang sa lokal na browser at hindi na-upload sa server). Mula sa inspirasyon hanggang sa natapos na pelikula, sapat na ang ilang hakbang.
+Ang pahinang ito ang workspace ng Agnes Video Generator. Image, simpleng video, at multi-shot story ay tatlong tab ng iisang tool. Default ang simpleng video. Ang web studio ay direktang nagbubukas ng multi-shot story. Ang video model ay ang limitadong libreng Video 2.5 Flash (agnes-video-2.5-flash). Idikit ang libreng Agnes API key sa itaas. Naka-store lang ito sa browser na ito.
 
 > 📖 **Official page:** [Libreng Online na AI Video at Image Generator](https://video.lichuanyang.top/tl/demo)
 > 🔗 **原文链接：** https://video.lichuanyang.top/tl/demo
@@ -14,10 +14,11 @@ Ang Agnes Video Generator ay isang ganap na libreng web-side AI creation tool. B
 
 | Kakayahan | Mga detalye |
 | --- | --- |
-| Ganap na libre, walang credit card | Libreng gamitin ang tool; magdala ka lang ng sariling libreng Agnes API Key. Walang bayad, walang credit card. |
-| Online at walang install | Ganap na tumatakbo sa browser. Buksan ang page at lumikha — walang software na idi-download, gumagana sa desktop at mobile. |
-| Text to video | Mag-type ng prompt at gagawing 5/10-segundong AI video sa maraming aspect ratios ang agnes-video-v2.0. |
-| Text to image | Mag-type ng prompt at bubuo ang agnes-image-2.1-flash ng de-kalidad na AI images at art illustrations. |
+| Libre, walang card | Hindi naniningil ang site. Sapat ang libreng Agnes API key. |
+| Sa browser | Ang imahe, isang clip, at pagdugtong ng mga eksena ay nangyayari sa pahina. Ang multi-shot story ay dina-download mula sa browser. |
+| Imahe | agnes-image-2.5-flash, parisukat, landscape, o portrait. |
+| Simpleng video | Video 2.5 Flash: teksto, hanggang 5 reference image, unang at huling frame. 4–12 segundo. Mga ratio: 21:9, 16:9, 4:3, 1:1, 3:4, 9:16. |
+| Multi-shot story | Ang isang ideya ay nahahati sa 2–5 eksena na 5, 8, 10, o 12 segundo, tapos pinagdudugtong sa browser. Binubuksan ito ng web studio. |
 
 ## Mga Kaso ng Paggamit
 
@@ -30,37 +31,33 @@ Ang Agnes Video Generator ay isang ganap na libreng web-side AI creation tool. B
 
 ## Mga FAQ
 
-**Libre ba ang AI video generator na ito?**
+**Libre ba ang online generator na ito?**
 
-Oo. Ganap na libre ang Agnes Video Generator. Kailangan mo lang ng sariling libreng Agnes API Key (ini-enter sa browser, naka-store nang lokal) — walang bayad, walang credit card.
+Hindi naniningil ang site at hindi humihingi ng card. Kailangan ng libreng Agnes API key. Naka-store lang ito sa localStorage ng browser na ito.
 
-**Kailangan ko bang mag-download o mag-install ng software?**
+**Kailangan ko bang mag-install?**
 
-Hindi. Fully web-based itong tool; buksan ito sa browser upang bumuo ng AI video at images online, sa desktop o mobile.
+Hindi. Ang tatlong tab ay tumatakbo sa browser. Ang pagdugtong ng multi-shot story ay gumagamit ng ffmpeg.wasm, kaya hindi mo i-install ang ffmpeg.
 
-**Sinusuportahan ba nito ang text to video?**
+**Anong model ang simpleng video, at gaano katagal?**
 
-Oo. Mag-type ng prompt at bubuo ang agnes-video-v2.0 ng 5 o 10-segundong AI video sa maraming aspect ratios.
+Ang model ay agnes-video-2.5-flash (Video 2.5 Flash), isang clip na 4–12 segundo. Tinitingnan ang status bawat 30 segundo, hanggang 15 minuto. Kapag tahimik ang libreng pila, kadalasang ilang minuto; kapag puno, mas matagal.
 
-**Sinusuportahan ba nito ang text to image?**
+**Pwede bang gumamit ng reference image at unang/huling frame?**
 
-Oo. Mag-type ng prompt at bubuo ang agnes-image-2.1-flash ng AI images at art illustrations.
+Oo. Hanggang 5 reference image, at audio URL. Sa frame mode kailangan ang unang frame; opsyonal ang huli. Ang ratio ng mode na ito ay itinatakda ng serbisyo bilang parisukat.
 
-**Kailangan ko ba ng credit card?**
+**Ano ang pinagkaiba ng multi-shot story at simpleng video?**
 
-Walang credit card at walang bayad. Libre ang tool; ilagay mo lang ang iyong sariling libreng Agnes API Key.
+Ang simpleng video ay gumagawa ng isang clip. Ang multi-shot story ay hinahati ang isang ideya sa 2–5 eksena, ginagawa ang bawat isa, tapos pinagdudugtong sa browser. Ang web studio sa navigation ay direktang nagbubukas ng multi-shot story.
 
-**Ina-upload ba ang aking prompts at assets?**
+**Ano ang ibig sabihin ng 503 o “video queue is full”?**
 
-Ang iyong Agnes API Key ay naka-store lamang sa localStorage ng iyong browser at hindi kailanman ina-upload sa aming mga server; direktang tumatakbo ang generation mula sa iyong browser papunta sa mga Agnes models.
+Puno ang libreng pila. Walang nagawang task at walang nagastos na quota. Inuulit ito ng pahina nang mag-isa. Kung puno pa rin, subukan sa mas tahimik na oras. Ipinapaliwanag ng FAQ ng pila ang iba pa.
 
-**May mga limit ba sa libreng version?**
+**Bakit nakatagilid ang 9:16 na video?**
 
-Sinusuportahan ng video generation ang 5s at 10s durations at maraming aspect ratios; nakadepende sa libreng Agnes API Key na iyong ibibigay ang iyong available na quota.
-
-**Maaari ko bang gamitin nang komersyal ang videos at images?**
-
-Nakadepende sa license terms ng Agnes API Key ang komersyal na paggamit; mangyaring kumpirmahin ang usage rights ng iyong Key bago gamitin nang komersyal.
+Minsan naghahatid ang Video 2.5 Flash ng 9:16 na naka-ikot nang 90°. Patayo pa rin ang komposisyon. I-rotate ang file pagkatapos i-download. Kilalang isyu ito ng serbisyo.
 
 ## Official Resources
 

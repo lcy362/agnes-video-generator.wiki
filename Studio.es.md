@@ -15,7 +15,7 @@ La IA genera videos cortos en línea de forma gratuita. Esta es la forma de juga
 Describe el tema del video en una frase, p. ej.: la historia de un gatito callejero que encuentra un hogar cálido en la ciudad. Cuanto más específico, más coherentes las escenas.
 2. **La IA divide escenas y genera**
 
-La IA divide tu idea en 2-5 escenas y genera cada clip con texto-a-video (agnes-video-v2.0), unos 3-5 minutos por clip, en 16:9, 9:16 o 1:1.
+La IA divide tu idea en 2-5 escenas y genera cada clip con texto-a-video (agnes-video-2.5-flash), unos 3-5 minutos por clip, en 16:9, 9:16 o 1:1.
 3. **Concatena y descarga**
 
 Cuando todas las escenas estén listas, el video se escala a una resolución unificada y se concatena localmente en el video corto final — descarga en un clic.

@@ -28,7 +28,7 @@ Alat penjanaan video AI ialah perisian yang secara automatik menghasilkan klip v
 
 **Kemampuan teras:**
 
-- **Teks-ke-video: ** Beri hanya prompt teks, dan model menjana visual dari awal. Ini adalah salah satu keupayaan utama yang disokong oleh model Agnes agnes-video-v2.0.
+- **Teks-ke-video: ** Beri hanya prompt teks, dan model menjana visual dari awal. Ini adalah salah satu keupayaan utama yang disokong oleh model Agnes agnes-video-2.5-flash.
 - **Imej-ke-video: ** Muat naik imej, dan model menghidupkannya atau memanjangkannya menjadi video. Model Agnes menyokong imej-ke-video dengan **satu imej rujukan**.
 - **Pengkondisian imej rujukan: ** Gunakan imej rujukan untuk mengunci rupa subjek, gaya, atau babak. Platform industri melakukan ini paling menyeluruh — Kling menyokong 1–4 rujukan berbilang imej, Seedance menambah imej rujukan berasingan bagi setiap watak, dan Sora 2 menggunakan "profil watak" untuk guna semula merentas klip.
 

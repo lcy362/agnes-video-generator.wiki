@@ -15,7 +15,7 @@ KI generiert kostenlos kurze Videos online, und das ist die Art des Gameplays: S
 Beschreiben Sie das Videothema in einem Satz, z. B.: eine heilende Geschichte einer Streunerkatze, die in der Stadt ein warmes Zuhause findet. Je konkreter, desto stimmiger die Szenen.
 2. **KI teilt Szenen & erzeugt**
 
-Die KI teilt Ihre Idee in 2-5 Szenen und erzeugt jeden Clip mit Text-zu-Video (agnes-video-v2.0), etwa 3-5 Minuten pro Clip, in 16:9, 9:16 oder 1:1.
+Die KI teilt Ihre Idee in 2-5 Szenen und erzeugt jeden Clip mit Text-zu-Video (agnes-video-2.5-flash), etwa 3-5 Minuten pro Clip, in 16:9, 9:16 oder 1:1.
 3. **Verketten & herunterladen**
 
 Sind alle Szenen fertig, wird das Video auf eine einheitliche Auflösung skaliert und lokal zum fertigen Kurzvideo verkettet — mit einem Klick herunterladen.

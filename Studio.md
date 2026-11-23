@@ -15,7 +15,7 @@ Describe your video theme in one sentence, e.g. "A healing story of a stray kitt
 
 **2. AI splits scenes & generates**
 
-AI splits your idea into 2-5 scenes and generates each clip with text-to-video (`agnes-video-v2.0`), about 3-5 minutes per clip, in 16:9, 9:16 or 1:1.
+AI splits your idea into 2-5 scenes and generates each clip with text-to-video (`agnes-video-2.5-flash`, 4–12 s, 720P), about 3-5 minutes per clip, in 16:9, 9:16 or 1:1. (The old `agnes-video-v2.0` channel has been retired.)
 
 **3. Concatenate & download**
 

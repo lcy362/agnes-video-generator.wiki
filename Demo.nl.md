@@ -5,7 +5,7 @@
 
 Voer een prompt in en genereer direct AI-video's en -afbeeldingen
 
-Agnes Video Generator is een volledig gratis web-based AI-creatietool. Open de browser, typ een alinea prompt, en je kunt direct online het Agnes AI-model aanroepen om tekst om te zetten in AI-video's (text-to-video) of AI-afbeeldingen (text-to-image). Volledig gratis, direct bruikbaar, geen software installeren, geen creditcard; voor je begint hoef je alleen je eigen gratis Agnes API-sleutel in te vullen in de frontend (alleen lokaal opgeslagen in de browser, wordt niet naar servers geüpload). Van inspiratie tot eindresultaat, een paar stappen.
+Deze pagina is de werkplek van Agnes Video Generator. Beeld, eenvoudige video en creatieve video zijn drie tabbladen van hetzelfde gereedschap. Standaard is eenvoudige video. De webstudio opent meteen creatieve video. Het videomodel is het tijdelijk gratis Video 2.5 Flash (agnes-video-2.5-flash). Plak bovenaan een gratis Agnes-API-sleutel. Die blijft alleen in deze browser.
 
 > 📖 **Official page:** [Gratis online AI-video- & afbeeldingengenerator](https://video.lichuanyang.top/nl/demo)
 > 🔗 **原文链接：** https://video.lichuanyang.top/nl/demo
@@ -14,10 +14,11 @@ Agnes Video Generator is een volledig gratis web-based AI-creatietool. Open de b
 
 | Mogelijkheid | Details |
 | --- | --- |
-| Volledig gratis, geen creditcard | De tool is gratis te gebruiken; je hebt alleen je eigen gratis Agnes API Key nodig. Geen betaling, geen creditcard vereist. |
-| Online & zonder installatie | Werkt volledig in de browser. Open de pagina en creëer—geen software om te downloaden, werkt op desktop en mobiel. |
-| Tekst naar video | Typ een prompt en agnes-video-v2.0 zet hem om in een AI-video van 5/10 seconden in meerdere beeldverhoudingen. |
-| Tekst naar afbeelding | Typ een prompt en agnes-image-2.1-flash genereert hoogwaardige AI-afbeeldingen en kunstillustraties. |
+| Gratis, zonder kaart | De site rekent niets. Een gratis Agnes-API-sleutel is genoeg. |
+| In de browser | Beelden, één clip en het samenvoegen gebeuren op de pagina. De creatieve video download je uit de browser. |
+| Beeld | agnes-image-2.5-flash, vierkant, liggend of staand. |
+| Eenvoudige video | Video 2.5 Flash: tekst, tot 5 referentiebeelden, eerste en laatste frame. 4–12 seconden. Verhoudingen 21:9, 16:9, 4:3, 1:1, 3:4, 9:16. |
+| Creatieve video | Eén idee wordt 2–5 scènes van 5, 8, 10 of 12 seconden en in de browser aan elkaar gezet. De webstudio opent dit tabblad. |
 
 ## Gebruiksgevallen
 
@@ -30,37 +31,33 @@ Agnes Video Generator is een volledig gratis web-based AI-creatietool. Open de b
 
 ## FAQ
 
-**Is deze AI-videogenerator gratis?**
+**Is deze online generator gratis?**
 
-Ja. Agnes Video Generator is volledig gratis. Je hebt alleen je eigen gratis Agnes API Key nodig (ingevoerd in de browser, lokaal opgeslagen)—geen betaling, geen creditcard.
+De site rekent niets en vraagt geen kaart. Je hebt een gratis Agnes-API-sleutel nodig. Die staat alleen in de localStorage van deze browser.
 
-**Moet ik software downloaden of installeren?**
+**Moet ik iets installeren?**
 
-Nee. Het is een volledig webgebaseerd tool; open het in een browser om AI-video's en -afbeeldingen online te genereren, op desktop of mobiel.
+Nee. Alle drie de tabbladen draaien in de browser. Het samenvoegen van creatieve video gebruikt ffmpeg.wasm, zonder ffmpeg te installeren.
 
-**Ondersteunt het tekst naar video?**
+**Welk model gebruikt eenvoudige video, en hoe lang duurt het?**
 
-Ja. Typ een prompt en agnes-video-v2.0 genereert een AI-video van 5 of 10 seconden in meerdere beeldverhoudingen.
+Het model is agnes-video-2.5-flash (Video 2.5 Flash), een clip van 4–12 seconden. De pagina vraagt elke 30 seconden de status op, maximaal 15 minuten. Bij een rustige gratis wachtrij zijn het vaak een paar minuten, bij een volle rij langer.
 
-**Ondersteunt het tekst naar afbeelding?**
+**Kan ik referentiebeelden en een eerste/laatste frame gebruiken?**
 
-Ja. Typ een prompt en agnes-image-2.1-flash genereert AI-afbeeldingen en kunstillustraties.
+Ja. Tot 5 referentiebeelden en audio-URL’s. Bij frames is het eerste frame verplicht, het laatste optioneel. De dienst zet de verhouding van die modus vast op vierkant.
 
-**Heb ik een creditcard nodig?**
+**Wat is het verschil tussen creatieve en eenvoudige video?**
 
-Geen creditcard en geen betaling. De tool is gratis; je voegt simpelweg je eigen gratis Agnes API Key toe.
+Eenvoudige video maakt één clip. Creatieve video splitst een idee in 2–5 scènes, genereert ze en voegt ze samen in de browser. De webstudio-link in het menu opent creatieve video.
 
-**Worden mijn prompts en assets geüpload?**
+**Wat betekent 503 of “video queue is full”?**
 
-Je Agnes API Key wordt alleen opgeslagen in de localStorage van je browser en nooit geüpload naar onze servers; generatie verloopt direct vanuit je browser naar de Agnes-modellen.
+De gratis wachtrij is vol. Er is geen taak gemaakt en er is geen tegoed gebruikt. De pagina probeert het zelf opnieuw. Blijft de rij vol, probeer het later. De wachtrij-FAQ legt de rest uit.
 
-**Zijn er limieten op de gratis versie?**
+**Waarom ligt een 9:16-video op zijn kant?**
 
-Videogeneratie ondersteunt 5s- en 10s-duur en meerdere beeldverhoudingen; je beschikbare quotum hangt af van de gratis Agnes API Key die je opgeeft.
-
-**Kan ik de video's en afbeeldingen commercieel gebruiken?**
-
-Commercieel gebruik hangt af van de licentievoorwaarden van de Agnes API Key; bevestig de gebruiksrechten van je Key vóór commercieel gebruik.
+Video 2.5 Flash levert 9:16 soms 90° gedraaid. De compositie is nog steeds staand. Draai het bestand na het downloaden. Dit is een bekend probleem van de dienst.
 
 ## Official Resources
 

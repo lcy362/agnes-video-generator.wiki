@@ -14,9 +14,9 @@ Agnes Open API (l'URL di Base è https: / /apihub.agnes-ai.com), che fornisce un
 
 | Method | Endpoint | Descrizione |
 | --- | --- | --- |
-| POST | /v1/videos | Crea un task video (model=agnes-video-v2.0, prompt, width/height, num_frames, frame_rate). |
+| POST | /v1/videos | Crea un task video (model=agnes-video-2.5-flash, prompt, width/height, num_frames, frame_rate). |
 | GET | /agnesapi | Controlla lo stato con video_id: status, progress e video_url al termine. |
-| POST | /v1/images/generations | Crea un task immagine con agnes-image-2.1-flash, prompt e size. |
+| POST | /v1/images/generations | Crea un task immagine con agnes-image-2.5-flash, prompt e size. |
 | GET | /v1/models | Elenco dei modelli testo/immagine/video disponibili con i loro id. |
 
 ## Funzionalità API
@@ -39,7 +39,7 @@ BASE = "https://apihub.agnes-ai.com"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "A white fox walking in a misty bamboo grove at dawn",
     "width": 1152, "height": 768,   # 16:9
     "num_frames": 121,              # ~5s @24fps

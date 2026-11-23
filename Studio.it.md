@@ -15,7 +15,7 @@ L'intelligenza artificiale genera brevi video online gratuitamente. Questo è il
 Descrivi il tema del video in una frase, es.: la storia di un gattino randagio che trova una casa calda in città. Più è specifica, più le scene sono coerenti.
 2. **L'IA divide le scene e genera**
 
-L'IA divide la tua idea in 2-5 scene e genera ogni clip con testo-a-video (agnes-video-v2.0), circa 3-5 minuti per clip, in 16:9, 9:16 o 1:1.
+L'IA divide la tua idea in 2-5 scene e genera ogni clip con testo-a-video (agnes-video-2.5-flash), circa 3-5 minuti per clip, in 16:9, 9:16 o 1:1.
 3. **Concatena e scarica**
 
 Quando tutte le scene sono pronte, il video viene portato a una risoluzione unificata e concatenato localmente nel video breve finale — download con un clic.

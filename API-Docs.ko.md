@@ -14,9 +14,9 @@ Agnes 오픈 API(기본 URL은 https://apihub.agnes-ai.com)는 무료 비디오 
 
 | Method | Endpoint | 설명 |
 | --- | --- | --- |
-| POST | /v1/videos | 영상 생성 작업을 생성합니다. Body: model(agnes-video-v2.0), prompt, width/height, num_frames, frame_rate. 작업 id를 반환합니다. |
+| POST | /v1/videos | 영상 생성 작업을 생성합니다. Body: model(agnes-video-2.5-flash), prompt, width/height, num_frames, frame_rate. 작업 id를 반환합니다. |
 | GET | /agnesapi | video_id로 작업 상태를 폴링. status(pending/completed/failed), progress, 완료 시 video_url을 반환합니다. |
-| POST | /v1/images/generations | agnes-image-2.1-flash 모델로 이미지 생성 작업을 만듭니다. prompt와 size 지정. |
+| POST | /v1/images/generations | agnes-image-2.5-flash 모델로 이미지 생성 작업을 만듭니다. prompt와 size 지정. |
 | GET | /v1/models | 사용 가능한 텍스트·이미지·영상 모델과 model_id 목록을 반환합니다. |
 
 ## API 기능
@@ -39,7 +39,7 @@ BASE = "https://apihub.agnes-ai.com"
 
 headers = {"Authorization": f"Bearer {API_KEY}"}
 resp = requests.post(f"{BASE}/v1/videos", headers=headers, json={
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "A white fox walking in a misty bamboo grove at dawn",
     "width": 1152, "height": 768,   # 16:9
     "num_frames": 121,              # ~5s @24fps
