@@ -90,7 +90,7 @@ O projeto inclui um guia de implantação AGENTS.md com uma lista de verificaç�
 
 Abra o site oficial e experimente online gratuitamente — sem necessidade de instalação.
 
-[Experimentar online →](https://video.lichuanyang.top)
+[Versão Web](https://video.lichuanyang.top)
 
 ## Official Resources
 

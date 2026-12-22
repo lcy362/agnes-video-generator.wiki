@@ -85,12 +85,12 @@ Chi phí là VRAM và tiền điện: RTX 4090 giá khoảng $1.600, thuê GPU �
 
 Agnes Video Generator
 
-- Giới hạn thời lượng một clip lên tới 20 giây (chọn 5/10/15/18/20 giây, không nối tiếp);
+- Giới hạn thời lượng một clip lên tới 4–12 giây (chọn 4/5/6/8/10/12 giây, không nối tiếp);
 - Image-to-video chỉ nhận 1 ảnh tham chiếu;
 - Không có quản lý nhất quán giữa các cảnh (mỗi lần tạo độc lập);
 - Không tạo track âm thanh (lồng tiếng được thêm ở bước hậu kỳ).
 
-Tóm lại: mô hình Agnes là công cụ tạo tức thì miễn phí cho 'một đoạn, một ảnh tham chiếu, giới hạn lên tới ~20 giây'.
+Tóm lại: mô hình Agnes là công cụ tạo tức thì miễn phí cho 'một đoạn, một ảnh tham chiếu, giới hạn lên tới ~4–12 giây'.
 
 | Nhóm | Đại diện | Giá | GPU? | Phù hợp cho |
 | --- | --- | --- | --- | --- |

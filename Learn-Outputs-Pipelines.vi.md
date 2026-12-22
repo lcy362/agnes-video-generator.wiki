@@ -42,7 +42,7 @@ Mọi video AI đều trải qua quy trình chung 11 giai đoạn. Khác biệt 
 
 ## 4. Các loại đầu ra tốt nhất của Agnes Video Generator
 
-Tổng hợp: Agnes Video Generator giỏi nhất ở **cảnh quay quảng cáo, hoạt hình thơ, nguyên liệu thương mại điện tử, cảnh đơn phim ngắn và người dẫn số** — cảnh độc lập, một avatar, lên tới ~20 giây. Phong cách anime đậm và nhất quán đa nhân vật cần công cụ ngoài.
+Tổng hợp: Agnes Video Generator giỏi nhất ở **cảnh quay quảng cáo, hoạt hình thơ, nguyên liệu thương mại điện tử, cảnh đơn phim ngắn và người dẫn số** — cảnh độc lập, một avatar, lên tới ~4–12 giây. Phong cách anime đậm và nhất quán đa nhân vật cần công cụ ngoài.
 
 ## 5. Câu hỏi thường gặp
 

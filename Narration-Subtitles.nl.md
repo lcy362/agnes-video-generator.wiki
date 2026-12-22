@@ -18,7 +18,7 @@ De spreker-modus heeft maar één referentieafbeelding van een digitale persoon 
 
 ## Gewone tekst-naar-video: standaard geen voice-over
 
-Als je alleen een tekstprompt omzet naar video en niemand praat in beeld, bevat het resultaat geen automatische stem en geen ondertitels. Je krijgt alleen helder beeld en verzorgt voice-over en ondertitels zelf in je bewerkingsprogramma. Let ook op de generatielimieten: tot 15–20 seconden per clip, 720p-resolutie en een snelheidslimiet van 16 verzoeken per minuut.
+Als je alleen een tekstprompt omzet naar video en niemand praat in beeld, bevat het resultaat geen automatische stem en geen ondertitels. Je krijgt alleen helder beeld en verzorgt voice-over en ondertitels zelf in je bewerkingsprogramma. Let ook op de generatielimieten: tot 4–12 seconden per clip, 720p-resolutie en een snelheidslimiet van 16 verzoeken per minuut.
 
 ## Hoe voeg ik ondertitels toe?
 
@@ -28,7 +28,7 @@ Gewone tekst-naar-video-clips hebben geen ondertitels: brand deze na export in m
 
 Zowel de online demo als Studio bieden een instap in de spreker-modus, en /api-docs stelt de volledige API beschikbaar. Genereer nu een vertelde presentatorvideo uit één afbeelding.
 
-- [Demo proberen](https://video.lichuanyang.top/nl/demo)
+- [Webversie](https://video.lichuanyang.top/nl/demo)
 
 ## Official Resources
 

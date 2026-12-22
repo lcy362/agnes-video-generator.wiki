@@ -36,7 +36,7 @@ Todos los puntos de entrada comparten el mismo modelo gratuito y la misma clave,
 
 ## Gratis, con un límite razonable
 
-Una sola clave gratuita es suficiente. La API gratuita está limitada a 16 peticiones por minuto, y cada salida puede ser de hasta 720p y 20 segundos por plano. De sobra para experimentar a diario — si llegas al límite, espera unos segundos entre peticiones.
+Una sola clave gratuita es suficiente. La API gratuita está limitada a 16 peticiones por minuto, y cada salida puede ser de hasta 720p y 4–12 segundos por plano. De sobra para experimentar a diario — si llegas al límite, espera unos segundos entre peticiones.
 
 ## Qué aprender a continuación
 

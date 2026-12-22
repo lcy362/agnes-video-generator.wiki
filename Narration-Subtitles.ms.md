@@ -18,7 +18,7 @@ Mod penceramah hanya memerlukan satu imej rujukan digital human untuk menghasilk
 
 ## Teks-ke-video biasa: tiada narasi secara lalai
 
-Jika anda hanya menukar prompt teks kepada video dan tiada sesiapa bercakap dalam bingkai, hasilnya tidak akan mengandungi suara auto atau sarikata. Anda mendapat visual bersih sahaja, dan perlu mengendalikan narasi serta sarikata sendiri dalam alat suntingan. Perhatikan juga had penjanaan: sehingga 15–20 saat setiap klip, resolusi 720p, dan had kadar 16 permintaan seminit.
+Jika anda hanya menukar prompt teks kepada video dan tiada sesiapa bercakap dalam bingkai, hasilnya tidak akan mengandungi suara auto atau sarikata. Anda mendapat visual bersih sahaja, dan perlu mengendalikan narasi serta sarikata sendiri dalam alat suntingan. Perhatikan juga had penjanaan: sehingga 4–12 saat setiap klip, resolusi 720p, dan had kadar 16 permintaan seminit.
 
 ## Bagaimana untuk menambah sarikata?
 
@@ -28,7 +28,7 @@ Klip teks-ke-video biasa tiada sarikata: tambahkan sarikata selepas eksport meng
 
 Demo dan Studio dalam talian kedua-duanya menyediakan pintu masuk mod penceramah, dan /api-docs mendedahkan API penuh. Jana video bersuara daripada satu imej sekarang.
 
-- [Cuba Demo](https://video.lichuanyang.top/ms/demo)
+- [Versi Web](https://video.lichuanyang.top/ms/demo)
 
 ## Official Resources
 

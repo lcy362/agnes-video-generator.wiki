@@ -90,7 +90,7 @@ Das Projekt enthält eine AGENTS.md-Bereitstellungsanleitung mit einer vierstufi
 
 Öffnen Sie die offizielle Website und testen Sie online kostenlos — ganz ohne Installation.
 
-[Jetzt online testen →](https://video.lichuanyang.top)
+[Web-Version](https://video.lichuanyang.top)
 
 ## Official Resources
 

@@ -1,50 +1,50 @@
 > 🌐 **Languages:** [中文](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.zh) · [English](https://github.com/lcy362/agnes-video-generator/wiki/API-Key) · [Русский](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ru) · [日本語](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ja) · [한국어](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ko) · [Bahasa Melayu](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ms) · [Bahasa Indonesia](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.id) · [Deutsch](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.de) · [Français](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.fr) · [Nederlands](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.nl) · [Español](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.es)
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Português](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.pt) · [Italiano](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.it) · [हिन्दी](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.hi) · [Türkçe](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.tr) · [Tiếng Việt](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.vi) · [বাংলা](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.bn) · [ไทย](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.th) · [Filipino](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.tl) · [العربية](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ar) · [اردو](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ur) · [فارسی](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.fa)
 
-# Agnes AI APIキーを無料で取得する完全ガイド
+# Get a Free Agnes AI API Key — Complete Guide
 
-Agnes Video Generator のAI機能はすべて無料のAgnes APIで動いています。3分で登録、3つの方法で設定、ゼロコストでAI動画制作を始められます。
+Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the website takes one paste, and only self-hosting needs extra configuration.
 
-> 📖 **Official page:** [Agnes AI APIキーを無料で取得する完全ガイド](https://video.lichuanyang.top/ja/guides/api-key)
+> 📖 **Official page:** [Get a Free Agnes AI API Key — Complete Guide](https://video.lichuanyang.top/ja/guides/api-key)
 > 🔗 **原文链接：** https://video.lichuanyang.top/ja/guides/api-key
 
-## キー取得の手順
+## Step 1 (both routes): sign up and get a free key
 
-1. **登録ページを開く**
+1. **Open the sign-up page**
 
-platform.agnes-ai.com にアクセスし、メールアドレスで登録 — 完全無料、クレジットカード不要。
-2. **キー管理を開く**
+Go to platform.agnes-ai.com and register with your email — completely free, no credit card required.
+2. **Open key management**
 
-ログイン後、コンソールで「API Key」または「キー管理」を探します。
-3. **キーを作成してコピー**
+After logging in, find "API Key" or "Key Management" in the console.
+3. **Create and copy your key**
 
-作成をクリックし、APIキーをコピー — 長い英数字の文字列です。安全な場所に保管しましょう。
-4. **無料で使い始める**
+Click create, then copy your API key — a long string of letters and numbers. Keep it somewhere safe; it may not be shown in full again after you close the page.
+4. **Keep the key on your clipboard**
 
-キーをWeb UIに貼り付けるか環境変数に設定すれば、無料で無制限に動画を生成できます。（API リクエストは毎分最大 16 回）
+Now pick the route that matches you: A if you use this website, B if you deployed the project yourself.
 
-## 3つの設定方法
+## Three ways to configure (self-hosted only)
 
-どれかひとつでOK — 初心者は方法1がおすすめ。
+Pick any one. Note that these addresses belong to your local service (localhost:8765 by default), not to this website.
 
-### 方法1：Web UIに貼り付ける（初心者におすすめ）
+### Method 1: paste into the local Web UI
 
-サービス起動後、http://localhost:8765 を開き、ページ上部の入力欄にキーを貼り付けて保存 — 即座に有効になります。
+After the service starts, open http://localhost:8765, paste the key into the input at the top of the page and save — it takes effect immediately.
 
 
-### 方法2：環境変数 AGNES_API_KEY
+### Method 2: environment variable AGNES_API_KEY
 
-Dockerやサーバーデプロイに最適 — キーがUIに表示されません。
+Best for Docker and server deployments — the key never lands in the UI.
 
 ```bash
 export AGNES_API_KEY="your-api-key"
-# または起動コマンドの前に：
+# Or prefix the start command:
 AGNES_API_KEY=your-api-key ./start.sh
 ```
 
-### 方法3：API経由で設定
+### Method 3: set it through the local API
 
-Web UIで入力するのと同じ効果 — スクリプトでの設定に便利。
+Equivalent to filling in the local Web UI — good for scripted configuration.
 
 ```bash
 curl -X POST http://localhost:8765/api/config \
@@ -52,23 +52,23 @@ curl -X POST http://localhost:8765/api/config \
   -d '{"api_key": "your-api-key"}'
 ```
 
-## 設定成功の確認方法
+## How to tell the key works
 
-- 保存してすぐに生成を開始 — キーが間違っていると生成時に401エラーが返ります。
-- コピー時に余分なスペースを入れないでください。スペースが入ると認証が失敗します。
+- Website: after saving, a green "Saved" label appears next to the panel title — just start generating.
+- Self-hosted: generate once after starting the service; a 401 response means the key is wrong or the environment variable was not picked up.
+- Don't copy extra spaces around the key — a single stray space breaks authentication.
 
-## キーを使える場所
+## Where else the key works
 
-- 公式サイトのオンラインデモ（インストール不要 — キーを貼ればすぐ使える）
-- ローカルにデプロイした Agnes Video Generator（セルフホスティングガイド参照）
-- Web版Studio（ブラウザ内でシーンを組み立て）
-- Agnes APIの直接呼び出し（APIドキュメントと呼び出しガイド参照）
+- This website: the online studio and Studio page (no install, key stays in your browser)
+- Self-hosted / local deployment: the same key works for your local service — see the self-hosting guide
+- Direct Agnes API calls: see the API docs
 
-## 3分で完了 — 今すぐ始めよう
+## Done in 3 minutes — start creating now
 
-キーを手に入れたら、一番手軽なのは公式のオンラインデモ — ソフトウェアのインストールは不要です。
+Once you have the key, the fastest way to try it is the online studio on this site — nothing to install.
 
-[オンラインデモを開く →](https://video.lichuanyang.top/ja/demo)
+[ウェブ版](https://video.lichuanyang.top/ja/demo)
 
 ## Official Resources
 

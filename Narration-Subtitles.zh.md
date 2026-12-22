@@ -28,7 +28,7 @@
 
 在线 Demo 与 Studio 都提供了数字人口播入口，/api-docs 也开放了完整 API。你可以直接用一张形象图生成一段带配音的口播视频。
 
-- [前往 Demo 体验](https://video.lichuanyang.top/zh/demo)
+- [网页版](https://video.lichuanyang.top/zh/demo)
 
 ## Official Resources
 

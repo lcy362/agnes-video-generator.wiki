@@ -5,7 +5,7 @@
 
 Texto para vídeo, vídeo longo criativo, vídeo manuscrito, vídeo de poesia e apresentador digital, cada um com seu método
 
-Antes de escrever o prompt, primeiro pense claramente qual modo você deseja usar: Vincent Video (descrição única, também pode anexar imagens de referência para bloquear o assunto), longo vídeo criativo (lista de cenas de enredo), longo vídeo de manuscrito (todo o manuscrito é automaticamente separado), vídeo de poesia (dividir o poema original frase por frase para gerar a tela) ou transmissão oral digital (consulte imagem de referência + manuscrito oral, dublagem e legendas são geradas automaticamente, consulte "Narração e legendas" para obter detalhes). Cada um dos cinco modos de escrita tem seu próprio foco, que vamos discutir um por um abaixo. Todos os modos estão sujeitos ao mesmo conjunto de limites: cerca de 16 solicitações/minuto, até 720p e até 20 segundos para uma única lente.
+Antes de escrever o prompt, primeiro pense claramente qual modo você deseja usar: Vincent Video (descrição única, também pode anexar imagens de referência para bloquear o assunto), longo vídeo criativo (lista de cenas de enredo), longo vídeo de manuscrito (todo o manuscrito é automaticamente separado), vídeo de poesia (dividir o poema original frase por frase para gerar a tela) ou transmissão oral digital (consulte imagem de referência + manuscrito oral, dublagem e legendas são geradas automaticamente, consulte "Narração e legendas" para obter detalhes). Cada um dos cinco modos de escrita tem seu próprio foco, que vamos discutir um por um abaixo. Todos os modos estão sujeitos ao mesmo conjunto de limites: cerca de 16 solicitações/minuto, até 720p e até 4–12 segundos para uma única lente.
 
 > 📖 **Official page:** [Escrever prompts nos cinco modos](https://video.lichuanyang.top/pt/guides/prompt-tips)
 > 🔗 **原文链接：** https://video.lichuanyang.top/pt/guides/prompt-tips
@@ -50,7 +50,7 @@ Coloque na primeira linha o estilo do vídeo: 'cyberpunk de neônio', 'aquarela'
 
 Escreva uma linha seguindo as dicas e cole na demo.
 
-- [Abrir a demo →](https://video.lichuanyang.top/pt/demo)
+- [Versão Web](https://video.lichuanyang.top/pt/demo)
 
 ## Official Resources
 

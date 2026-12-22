@@ -1,50 +1,50 @@
 > 🌐 **Languages:** [中文](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.zh) · [English](https://github.com/lcy362/agnes-video-generator/wiki/API-Key) · [Русский](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ru) · [日本語](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ja) · [한국어](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ko) · [Bahasa Melayu](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ms) · [Bahasa Indonesia](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.id) · [Deutsch](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.de) · [Français](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.fr) · [Nederlands](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.nl) · [Español](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.es)
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Português](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.pt) · [Italiano](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.it) · [हिन्दी](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.hi) · [Türkçe](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.tr) · [Tiếng Việt](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.vi) · [বাংলা](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.bn) · [ไทย](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.th) · [Filipino](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.tl) · [العربية](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ar) · [اردو](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ur) · [فارسی](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.fa)
 
-# ফ্রি Agnes AI API কী পান — সম্পূর্ণ গাইড
+# Get a Free Agnes AI API Key — Complete Guide
 
-Agnes Video Generator-এর প্রতিটি AI ক্ষমতা ফ্রি Agnes API দিয়ে চলে। ৩ মিনিটে রেজিস্টার করুন, তিন উপায়ে কনফিগার করুন, শূন্য খরচে AI ভিডিও তৈরি শুরু করুন।
+Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the website takes one paste, and only self-hosting needs extra configuration.
 
-> 📖 **Official page:** [ফ্রি Agnes AI API কী পান — সম্পূর্ণ গাইড](https://video.lichuanyang.top/bn/guides/api-key)
+> 📖 **Official page:** [Get a Free Agnes AI API Key — Complete Guide](https://video.lichuanyang.top/bn/guides/api-key)
 > 🔗 **原文链接：** https://video.lichuanyang.top/bn/guides/api-key
 
-## কীভাবে কী পাবেন
+## Step 1 (both routes): sign up and get a free key
 
-1. **সাইন-আপ পেজ খুলুন**
+1. **Open the sign-up page**
 
-platform.agnes-ai.com-এ যান এবং ইমেইল দিয়ে রেজিস্টার করুন — সম্পূর্ণ ফ্রি, ক্রেডিট কার্ডের প্রয়োজন নেই।
-2. **কী ম্যানেজমেন্ট খুলুন**
+Go to platform.agnes-ai.com and register with your email — completely free, no credit card required.
+2. **Open key management**
 
-লগইন করার পর কনসোলে "API Key" বা "Key Management" খুঁজুন।
-3. **আপনার কী তৈরি ও কপি করুন**
+After logging in, find "API Key" or "Key Management" in the console.
+3. **Create and copy your key**
 
-তৈরি ক্লিক করুন, তারপর আপনার API কী কপি করুন — অক্ষর ও সংখ্যার একটি দীর্ঘ স্ট্রিং। নিরাপদ জায়গায় সংরক্ষণ করুন।
-4. **ফ্রিতে ব্যবহার শুরু করুন**
+Click create, then copy your API key — a long string of letters and numbers. Keep it somewhere safe; it may not be shown in full again after you close the page.
+4. **Keep the key on your clipboard**
 
-কীটি Web UI-তে পেস্ট করুন বা এনভায়রনমেন্ট ভেরিয়েবল হিসেবে সেট করুন, আর সীমা ছাড়াই ফ্রিতে ভিডিও জেনারেট শুরু করুন। (মিনিটে সর্বোচ্চ ১৬টি API রিকোয়েস্ট)
+Now pick the route that matches you: A if you use this website, B if you deployed the project yourself.
 
-## কনফিগার করার তিনটি উপায়
+## Three ways to configure (self-hosted only)
 
-যেকোনো একটি বেছে নিন — বিগিনারদের পদ্ধতি ১ দিয়ে শুরু করা উচিত।
+Pick any one. Note that these addresses belong to your local service (localhost:8765 by default), not to this website.
 
-### পদ্ধতি ১: Web UI-তে পেস্ট করুন (বিগিনারদের জন্য সুপারিশকৃত)
+### Method 1: paste into the local Web UI
 
-সার্ভিস শুরু হওয়ার পর http://localhost:8765 খুলুন, পেজের উপরের ইনপুট বক্সে কীটি পেস্ট করে সংরক্ষণ করুন — সঙ্গে সঙ্গে কার্যকর হয়।
+After the service starts, open http://localhost:8765, paste the key into the input at the top of the page and save — it takes effect immediately.
 
 
-### পদ্ধতি ২: এনভায়রনমেন্ট ভেরিয়েবল AGNES_API_KEY
+### Method 2: environment variable AGNES_API_KEY
 
-Docker ও সার্ভার ডিপ্লয়মেন্টের জন্য সেরা — কী কখনো UI-তে দেখা যায় না।
+Best for Docker and server deployments — the key never lands in the UI.
 
 ```bash
 export AGNES_API_KEY="your-api-key"
-# অথবা শুরুর কমান্ডের আগে:
+# Or prefix the start command:
 AGNES_API_KEY=your-api-key ./start.sh
 ```
 
-### পদ্ধতি ৩: API দিয়ে সেট করুন
+### Method 3: set it through the local API
 
-Web UI-তে ভরার সমতুল্য — স্ক্রিপ্টেড কনফিগারেশনের জন্য ভালো।
+Equivalent to filling in the local Web UI — good for scripted configuration.
 
 ```bash
 curl -X POST http://localhost:8765/api/config \
@@ -52,23 +52,23 @@ curl -X POST http://localhost:8765/api/config \
   -d '{"api_key": "your-api-key"}'
 ```
 
-## কী সঠিক কাজ করছে কীভাবে যাচাই করবেন
+## How to tell the key works
 
-- সংরক্ষণ করে জেনারেট শুরু করুন — কী ভুল হলে জেনারেশন 401 এরর রিটার্ন করে।
-- কী-র চারপাশে অতিরিক্ত স্পেস কপি করবেন না; একটি অপ্রয়োজনীয় স্পেস প্রমাণীকরণ ভেঙে দেয়।
+- Website: after saving, a green "Saved" label appears next to the panel title — just start generating.
+- Self-hosted: generate once after starting the service; a 401 response means the key is wrong or the environment variable was not picked up.
+- Don't copy extra spaces around the key — a single stray space breaks authentication.
 
-## কী কোথায় ব্যবহার করতে পারেন
+## Where else the key works
 
-- অফিসিয়াল ওয়েবসাইটের অনলাইন ডেমো (ইনস্টল নেই — কী পেস্ট করে শুরু করুন)
-- লোকালি ডিপ্লয় করা Agnes Video Generator (সেলফ-হোস্টিং গাইড দেখুন)
-- ওয়েব-ভিত্তিক Studio (আপনার ব্রাউজারে দৃশ্য সাজান)
-- সরাসরি Agnes API কল (API ডক্স ও কল গাইড দেখুন)
+- This website: the online studio and Studio page (no install, key stays in your browser)
+- Self-hosted / local deployment: the same key works for your local service — see the self-hosting guide
+- Direct Agnes API calls: see the API docs
 
-## ৩ মিনিটে হয়ে গেল — এখনই তৈরি শুরু করুন
+## Done in 3 minutes — start creating now
 
-কী পাওয়ার পর চেষ্টা করার দ্রুততম উপায় হলো অফিসিয়াল অনলাইন ডেমো — ইনস্টল করার কোনো সফটওয়্যার নেই।
+Once you have the key, the fastest way to try it is the online studio on this site — nothing to install.
 
-[অনলাইন ডেমো খুলুন →](https://video.lichuanyang.top/bn/demo)
+[ওয়েব সংস্করণ](https://video.lichuanyang.top/bn/demo)
 
 ## Official Resources
 

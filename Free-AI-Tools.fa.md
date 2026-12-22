@@ -52,7 +52,7 @@
 
 نسخه دسکتاپ را دانلود کنید و حالت دستی را با ابزارهای رایگان هوش مصنوعی تجربه کنید تا نتایج قابل کنترل‌تری بگیرید.
 
-- [باز کردن دموی آنلاین](https://video.lichuanyang.top/fa/demo)
+- [نسخه وب](https://video.lichuanyang.top/fa/demo)
 
 ## Official Resources
 

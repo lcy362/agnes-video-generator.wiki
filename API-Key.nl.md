@@ -1,50 +1,50 @@
 > 🌐 **Languages:** [中文](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.zh) · [English](https://github.com/lcy362/agnes-video-generator/wiki/API-Key) · [Русский](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ru) · [日本語](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ja) · [한국어](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ko) · [Bahasa Melayu](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ms) · [Bahasa Indonesia](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.id) · [Deutsch](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.de) · [Français](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.fr) · [Nederlands](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.nl) · [Español](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.es)
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Português](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.pt) · [Italiano](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.it) · [हिन्दी](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.hi) · [Türkçe](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.tr) · [Tiếng Việt](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.vi) · [বাংলা](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.bn) · [ไทย](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.th) · [Filipino](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.tl) · [العربية](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ar) · [اردو](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ur) · [فارسی](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.fa)
 
-# Gratis Agnes AI API-sleutel verkrijgen — Complete gids
+# Get a Free Agnes AI API Key — Complete Guide
 
-Alle AI-mogelijkheden van Agnes Video Generator draaien op de gratis Agnes API. Registreer in 3 minuten, configureer op drie manieren en start met het maken van AI-video's tegen nul kosten.
+Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the website takes one paste, and only self-hosting needs extra configuration.
 
-> 📖 **Official page:** [Gratis Agnes AI API-sleutel verkrijgen — Complete gids](https://video.lichuanyang.top/nl/guides/api-key)
+> 📖 **Official page:** [Get a Free Agnes AI API Key — Complete Guide](https://video.lichuanyang.top/nl/guides/api-key)
 > 🔗 **原文链接：** https://video.lichuanyang.top/nl/guides/api-key
 
-## Zo verkrijg je de sleutel
+## Step 1 (both routes): sign up and get a free key
 
-1. **Open de registratiepagina**
+1. **Open the sign-up page**
 
-Ga naar platform.agnes-ai.com en registreer met je e-mail — volledig gratis, geen creditcard nodig.
-2. **Open het sleutelbeheer**
+Go to platform.agnes-ai.com and register with your email — completely free, no credit card required.
+2. **Open key management**
 
-Na het inloggen vind je "API Key" of "Sleutelbeheer" in de console.
-3. **Maak en kopieer je sleutel**
+After logging in, find "API Key" or "Key Management" in the console.
+3. **Create and copy your key**
 
-Klik op aanmaken en kopieer je API-sleutel — een lange reeks letters en cijfers. Bewaar hem op een veilige plek.
-4. **Begin gratis te gebruiken**
+Click create, then copy your API key — a long string of letters and numbers. Keep it somewhere safe; it may not be shown in full again after you close the page.
+4. **Keep the key on your clipboard**
 
-Plak de sleutel in de webinterface of stel hem in als omgevingsvariabele, en genereer onbeperkt gratis video's. (max. 16 API-aanvraag per minuut)
+Now pick the route that matches you: A if you use this website, B if you deployed the project yourself.
 
-## Drie manieren om te configureren
+## Three ways to configure (self-hosted only)
 
-Kies er één — beginners starten met methode 1.
+Pick any one. Note that these addresses belong to your local service (localhost:8765 by default), not to this website.
 
-### Methode 1: plakken in de webinterface (aanbevolen voor beginners)
+### Method 1: paste into the local Web UI
 
-Open na het starten http://localhost:8765, plak de sleutel in het veld bovenaan en sla op — direct effect.
+After the service starts, open http://localhost:8765, paste the key into the input at the top of the page and save — it takes effect immediately.
 
 
-### Methode 2: omgevingsvariabele AGNES_API_KEY
+### Method 2: environment variable AGNES_API_KEY
 
-Geschikt voor Docker en serverinstallaties — de sleutel verschijnt nooit in de interface.
+Best for Docker and server deployments — the key never lands in the UI.
 
 ```bash
 export AGNES_API_KEY="your-api-key"
-# Of vóór het startcommando:
+# Or prefix the start command:
 AGNES_API_KEY=your-api-key ./start.sh
 ```
 
-### Methode 3: instellen via API
+### Method 3: set it through the local API
 
-Gelijk aan invullen in de webinterface — handig voor scriptmatige configuratie.
+Equivalent to filling in the local Web UI — good for scripted configuration.
 
 ```bash
 curl -X POST http://localhost:8765/api/config \
@@ -52,23 +52,23 @@ curl -X POST http://localhost:8765/api/config \
   -d '{"api_key": "your-api-key"}'
 ```
 
-## Zo controleer je of de sleutel werkt
+## How to tell the key works
 
-- Sla op en begin te genereren — bij een foute sleutel geeft de generatie een 401-fout.
-- Kopieer geen extra spaties rond de sleutel; een losse spatie breekt de authenticatie.
+- Website: after saving, a green "Saved" label appears next to the panel title — just start generating.
+- Self-hosted: generate once after starting the service; a 401 response means the key is wrong or the environment variable was not picked up.
+- Don't copy extra spaces around the key — a single stray space breaks authentication.
 
-## Waar je de sleutel kunt gebruiken
+## Where else the key works
 
-- Online demo op de officiële website (zonder installatie — sleutel plakken en gaan)
-- Lokaal geïnstalleerde Agnes Video Generator (zie de self-hostinggids)
-- Webstudio (scènes in je browser samenstellen)
-- Directe Agnes API-aanroepen (zie de API-documentatie en aanroepgids)
+- This website: the online studio and Studio page (no install, key stays in your browser)
+- Self-hosted / local deployment: the same key works for your local service — see the self-hosting guide
+- Direct Agnes API calls: see the API docs
 
-## In 3 minuten klaar — begin nu
+## Done in 3 minutes — start creating now
 
-Met de sleutel op zak is de officiële online demo de snelste manier om te testen — geen software installeren.
+Once you have the key, the fastest way to try it is the online studio on this site — nothing to install.
 
-[Open de online demo →](https://video.lichuanyang.top/nl/demo)
+[Webversie](https://video.lichuanyang.top/nl/demo)
 
 ## Official Resources
 

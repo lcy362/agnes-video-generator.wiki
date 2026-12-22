@@ -56,7 +56,7 @@ OpenRouter birçok sağlayıcının modelini tek bir OpenAI uyumlu uç nokta ark
 
 Ücretsiz metin modeli ayarlandığında AI senaryo, sahne promptları ve görsel promptları kendi sağlayıcınızdan geçer, video üretimi ise ücretsiz kalır.
 
-- [Web Studio’yu aç](https://video.lichuanyang.top/tr/studio)
+- [Web Sürümü](https://video.lichuanyang.top/tr/studio)
 - [Kendi sunucunda barındırma rehberi](https://video.lichuanyang.top/tr/guides/self-hosting)
 
 ## Official Resources

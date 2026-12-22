@@ -18,7 +18,7 @@ Konuşmacı modu, tek bir dijital insan referans görseliyle bir kişinin konuş
 
 ## Sıradan metinden videoya: varsayılan olarak seslendirme yok
 
-Yalnızca bir metin istemini videoya dönüştürürseniz ve karede kimse konuşmuyorsa, sonuçta ne otomatik ses ne altyazı bulunur. Yalnızca temiz görüntü elde edersiniz; seslendirme ve altyazıyı düzenleme aracınızda kendiniz yaparsınız. Üretim sınırlarını da not edin: her klip en fazla 15–20 saniye, çözünürlük 720p ve hız sınırı dakikada 16 istek.
+Yalnızca bir metin istemini videoya dönüştürürseniz ve karede kimse konuşmuyorsa, sonuçta ne otomatik ses ne altyazı bulunur. Yalnızca temiz görüntü elde edersiniz; seslendirme ve altyazıyı düzenleme aracınızda kendiniz yaparsınız. Üretim sınırlarını da not edin: her klip en fazla 4–12 saniye, çözünürlük 720p ve hız sınırı dakikada 16 istek.
 
 ## Altyazı nasıl eklenir?
 
@@ -28,7 +28,7 @@ Sıradan metinden video kliplerinde altyazı yoktur: CapCut, Premiere veya benze
 
 Çevrimiçi Demo ve Studio'nun ikisinde de konuşmacı modu girişi vardır; /api-docs tam API'yi sunar. Şimdi tek bir görselden seslendirilmiş sunucu videosu üretin.
 
-- [Demoyu Deneyin](https://video.lichuanyang.top/tr/demo)
+- [Web Sürümü](https://video.lichuanyang.top/tr/demo)
 
 ## Official Resources
 

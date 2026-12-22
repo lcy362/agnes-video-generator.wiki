@@ -52,7 +52,7 @@ ByteDance-এর AI কোডিং টুল — আমি এটা দিয�
 
 ডেস্কটপ ডাউনলোড করুন এবং ফ্রি AI টুলের সাথে ম্যানুয়াল মোড চেষ্টা করে আরও নিয়ন্ত্রিত ফলাফল পান।
 
-- [অনলাইন ডেমো খুলুন](https://video.lichuanyang.top/bn/demo)
+- [ওয়েব সংস্করণ](https://video.lichuanyang.top/bn/demo)
 
 ## Official Resources
 

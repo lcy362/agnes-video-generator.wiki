@@ -42,7 +42,7 @@ Toute vidéo IA passe par 11 étapes.
 
 ## 4. Meilleurs types pour Agnes
 
-En résumé : Agnes Video Generator excelle en **plans promo, animation poétique, matériel e-commerce, plans uniques de court-métrage et présentateur numérique** — plans uniques, indépendants, un avatar, jusqu'à ~20 s. Le style anime marqué et la cohérence multi-personnages exigent des outils externes.
+En résumé : Agnes Video Generator excelle en **plans promo, animation poétique, matériel e-commerce, plans uniques de court-métrage et présentateur numérique** — plans uniques, indépendants, un avatar, jusqu'à 4–12 s. Le style anime marqué et la cohérence multi-personnages exigent des outils externes.
 
 ## 5. FAQ
 

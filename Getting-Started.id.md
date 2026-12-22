@@ -36,7 +36,7 @@ Semua titik masuk memakai model gratis dan kunci yang sama, jadi tinggal pilih s
 
 ## Gratis, dengan batas yang wajar
 
-Satu kunci gratis sudah cukup. API gratis dibatasi 16 permintaan per menit, dan setiap output hingga 720p dengan durasi shot maksimal 20 detik. Cukup untuk mencoba-coba setiap hari — jika kena batas, tinggal tunggu beberapa detik.
+Satu kunci gratis sudah cukup. API gratis dibatasi 16 permintaan per menit, dan setiap output hingga 720p dengan durasi shot maksimal 4–12 detik. Cukup untuk mencoba-coba setiap hari — jika kena batas, tinggal tunggu beberapa detik.
 
 ## Apa yang bisa dipelajari selanjutnya
 

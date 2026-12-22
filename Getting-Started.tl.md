@@ -36,7 +36,7 @@ Lahat ng entry point ay gumagamit ng parehong libreng modelo at parehong key, ka
 
 ## Libre, na may makatwirang limitasyon
 
-Sapat na ang isang libreng key. Ang libreng API ay limitado sa 16 na tawag bawat minuto, at bawat output ay hanggang 720p na may 20 segundo bawat shot. Sapat para sa araw-araw na pagsubok — kapag umabot ka sa limit, maghintay lang ng ilang segundo.
+Sapat na ang isang libreng key. Ang libreng API ay limitado sa 16 na tawag bawat minuto, at bawat output ay hanggang 720p na may 4–12 segundo bawat shot. Sapat para sa araw-araw na pagsubok — kapag umabot ka sa limit, maghintay lang ng ilang segundo.
 
 ## Ano ang susunod na matutunan
 

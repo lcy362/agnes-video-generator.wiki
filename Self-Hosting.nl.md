@@ -90,7 +90,7 @@ Het project bevat een AGENTS.md-installatiegids met een vierlaagse verificatiech
 
 Open de officiële website en probeer het gratis online — geen installatie nodig.
 
-[Probeer het online →](https://video.lichuanyang.top)
+[Webversie](https://video.lichuanyang.top)
 
 ## Official Resources
 

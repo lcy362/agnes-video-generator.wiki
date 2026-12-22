@@ -52,7 +52,7 @@
 
 데스크톱 버전을 다운로드해 수동 모드를 경험하고, 무료 AI 도구와 함께 더 통제 가능한 결과물을 만들어 보세요.
 
-- [온라인 Demo로 이동](https://video.lichuanyang.top/ko/demo)
+- [웹 버전](https://video.lichuanyang.top/ko/demo)
 
 ## Official Resources
 

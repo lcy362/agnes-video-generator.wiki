@@ -105,8 +105,8 @@ Flint —— 동일 저자의 로컬 우선 오픈소스 AI Skills 매니저 —
 
 온라인 Demo는 자동 모드를 사용합니다. 수동 모드는 데스크톱 기능으로, 다운로드 후 작업 생성 시 "수동"을 선택하면 체크포인트 일시 정지를 경험할 수 있습니다.
 
-- [온라인 Demo로 이동](https://video.lichuanyang.top/ko/demo)
-- [데스크톱 버전 다운로드](https://github.com/lcy362/agnes-video-generator)
+- [웹 버전](https://video.lichuanyang.top/ko/demo)
+- [다운로드 버전](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

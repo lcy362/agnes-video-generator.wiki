@@ -90,7 +90,7 @@ Proje, Agent'ın üzerinden geçip raporladığı dört katmanlı doğrulama kon
 
 Resmî web sitesini açın ve çevrimiçi ücretsiz deneyin — kurulum gerekmez.
 
-[Çevrimiçi dene →](https://video.lichuanyang.top)
+[Web Sürümü](https://video.lichuanyang.top)
 
 ## Official Resources
 

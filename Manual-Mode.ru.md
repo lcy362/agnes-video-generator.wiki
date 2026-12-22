@@ -105,8 +105,8 @@ Flint — локально-ориентированный менеджер Skill
 
 Онлайн-демо использует авторежим; ручной режим — функция десктопной версии: скачайте её и выберите «Ручной» при создании задачи, чтобы ощутить паузы на контрольных точках.
 
-- [Открыть онлайн-демо](https://video.lichuanyang.top/ru/demo)
-- [Скачать десктопную версию](https://github.com/lcy362/agnes-video-generator)
+- [Веб-версия](https://video.lichuanyang.top/ru/demo)
+- [Загружаемая версия](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

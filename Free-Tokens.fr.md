@@ -56,7 +56,7 @@ OpenRouter regroupe les modèles de nombreux fournisseurs derrière un seul endp
 
 Une fois le modèle de texte gratuit configuré, scénario IA, prompts de scène et prompts d’image passent par votre propre fournisseur, et la génération vidéo reste gratuite.
 
-- [Ouvrir le Studio web](https://video.lichuanyang.top/fr/studio)
+- [Version Web](https://video.lichuanyang.top/fr/studio)
 - [Guide d’auto-hébergement](https://video.lichuanyang.top/fr/guides/self-hosting)
 
 ## Official Resources

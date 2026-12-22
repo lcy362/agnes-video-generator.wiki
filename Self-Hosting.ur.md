@@ -90,7 +90,7 @@ cd agnes-video-generator
 
 آفیشل ویب سائٹ کھولیں اور مفت میں آن لائن آزمائیں — انسٹالیشن کی ضرورت نہیں۔
 
-[آن لائن آزمائیں ←](https://video.lichuanyang.top)
+[ویب ورژن](https://video.lichuanyang.top)
 
 ## Official Resources
 

@@ -42,7 +42,7 @@ Lahat ng AI video ay dumadaan sa 11-stage universal pipeline. Ang pagkakaiba ay 
 
 ## 4. Pinakamahuhusay na Output Types ng Agnes Video Generator
 
-Sa kabuuan: mahusay ang Agnes Video Generator sa **promo shots, poetry animation, e-commerce materials, single shots ng short drama, at digital presenter** — single at independent na shots, isang avatar, hanggang ~20 segundo. Ang malakas na anime style at consistency ng maraming karakter ay nangangailangan ng panlabas na tool.
+Sa kabuuan: mahusay ang Agnes Video Generator sa **promo shots, poetry animation, e-commerce materials, single shots ng short drama, at digital presenter** — single at independent na shots, isang avatar, hanggang 4–12 segundo. Ang malakas na anime style at consistency ng maraming karakter ay nangangailangan ng panlabas na tool.
 
 ## 5. FAQ
 
@@ -68,7 +68,7 @@ Talagang oo. Nag-aalok ng zero barrier ang mga libreng tools tulad ng Agnes Vide
 
 **Ano ang kayang gawin ng Agnes Video Generator?**
 
-Pinakamahusay sa promo shots, poetry animation, e-commerce, single drama shots — wala pang 20 segundo, walang consistency na kailangan.
+Pinakamahusay sa promo shots, poetry animation, e-commerce, single drama shots — wala pang 4–12 segundo, walang consistency na kailangan.
 
 ## Saan susunod?
 

@@ -56,7 +56,7 @@ OpenRouter menggabungkan model dari banyak vendor di balik satu endpoint kompati
 
 Setelah model teks gratis dikonfigurasi, penulisan naskah AI, prompt adegan, dan prompt gambar semuanya lewat penyedia Anda sendiri, dan pembuatan video tetap gratis.
 
-- [Buka Studio web](https://video.lichuanyang.top/id/studio)
+- [Versi Web](https://video.lichuanyang.top/id/studio)
 - [Panduan self-hosting](https://video.lichuanyang.top/id/guides/self-hosting)
 
 ## Official Resources

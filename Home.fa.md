@@ -15,7 +15,7 @@
 ## 🚀 شروع سریع
 
 - [[Getting-Started.fa]] — از ثبت‌نام و گرفتن کلید API رایگان تا ساخت اولین ویدیوی هوش مصنوعی — تنها چند دقیقه کافی است و کارت اعتباری لازم نیست. → <https://video.lichuanyang.top/fa/guides/getting-started>
-- [[API-Key.fa]] — همه قابلیت‌های هوش مصنوعی Agnes Video Generator توسط API رایگان Agnes تأمین می‌شود. در 3 دقیقه ثبت‌نام کنید، کلید را… → <https://video.lichuanyang.top/fa/guides/api-key>
+- [[API-Key.fa]] — Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the… → <https://video.lichuanyang.top/fa/guides/api-key>
 - [[Demo.fa]] — یک Prompt وارد کنید و فوراً ویدئو و تصویر هوش مصنوعی تولید کنید → <https://video.lichuanyang.top/fa/demo>
 - [[Studio.fa]] — هوش مصنوعی ویدیوهای کوتاه را به صورت آنلاین به صورت رایگان تولید می کند که در مورد این روش صحبت می کند: نیازی به دانلود… → <https://video.lichuanyang.top/fa/studio>
 

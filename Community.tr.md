@@ -5,14 +5,14 @@
 
 Agnes topluluğuna katılarak çalışmalarınızı paylaşın, sorular sorun ve sırada ne inşa edeceğimizi şekillendirmeye yardımcı olun.
 
-Resmî topluluğu hazırlıyoruz. Bu arada GitHub Discussions'da tartışmalara katılmaktan, çalışmalarınızı paylaşmaktan ve geri bildirim vermekten çekinmeyin.
+Agnes topluluğu GitHub Discussions üzerinde açık ve etkin: çalışmalarını paylaş, soru sor, özellik öner ve diğer üreticilere yardım et. İstediğin zaman katıl — bekleme listesi veya lansman tarihi yok.
 
 > 📖 **Official page:** [Topluluğa katılın ve birlikte yapay zekâ videoları oluşturun](https://video.lichuanyang.top/tr/community)
 > 🔗 **原文链接：** https://video.lichuanyang.top/tr/community
 
 ## Get Involved
 
-- **GitHub Discussions** — Resmî topluluğu hazırlıyoruz. Bu arada GitHub Discussions'da tartışmalara katılmaktan, çalışmalarınızı paylaşmaktan ve geri bildirim vermekten çekinmeyin.
+- **GitHub Discussions** — Agnes topluluğu GitHub Discussions üzerinde açık ve etkin: çalışmalarını paylaş, soru sor, özellik öner ve diğer üreticilere yardım et. İstediğin zaman katıl — bekleme listesi veya lansman tarihi yok.
 
 [GitHub Discussions'a Git](https://github.com/lcy362/agnes-video-generator/discussions)
 

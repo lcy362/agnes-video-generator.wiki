@@ -5,7 +5,7 @@
 
 Texto a vídeo, vídeo largo creativo, vídeo manuscrito, vídeo de poesía y presentador digital, cada uno con su estilo
 
-Antes de escribir una palabra de aviso, piense claramente qué modo desea utilizar: Vincent Video (descripción de un solo párrafo, también puede adjuntar imágenes de referencia para bloquear el cuerpo principal), creativo video largo (historia + lista de escenas), manuscrito video largo (todo el manuscrito se divide automáticamente en párrafos), video de poesía (divide el poema original frase por frase para generar imágenes) o transmisión oral digital (consulte la imagen de referencia + manuscrito oral, doblaje y subtítulos se generan automáticamente, consulte "Narración y subtítulos" para obtener más detalles). Cada uno de los cinco modos de escritura tiene su propio énfasis, que se analizan uno por uno a continuación. Todos los modos están sujetos al mismo conjunto de límites: aproximadamente 16 solicitudes/minuto, hasta 720p, hasta 20 segundos para un solo disparo.
+Antes de escribir una palabra de aviso, piense claramente qué modo desea utilizar: Vincent Video (descripción de un solo párrafo, también puede adjuntar imágenes de referencia para bloquear el cuerpo principal), creativo video largo (historia + lista de escenas), manuscrito video largo (todo el manuscrito se divide automáticamente en párrafos), video de poesía (divide el poema original frase por frase para generar imágenes) o transmisión oral digital (consulte la imagen de referencia + manuscrito oral, doblaje y subtítulos se generan automáticamente, consulte "Narración y subtítulos" para obtener más detalles). Cada uno de los cinco modos de escritura tiene su propio énfasis, que se analizan uno por uno a continuación. Todos los modos están sujetos al mismo conjunto de límites: aproximadamente 16 solicitudes/minuto, hasta 720p, hasta 4–12 segundos para un solo disparo.
 
 > 📖 **Official page:** [Escribir prompts según los cinco modos](https://video.lichuanyang.top/es/guides/prompt-tips)
 > 🔗 **原文链接：** https://video.lichuanyang.top/es/guides/prompt-tips
@@ -50,7 +50,7 @@ Determina el estilo de todo el vídeo en la primera línea: 'cyberpunk neón', '
 
 Escribe una línea siguiendo estos tips y pégala en la demo. Gratuito.
 
-- [Abrir la demo →](https://video.lichuanyang.top/es/demo)
+- [Versión Web](https://video.lichuanyang.top/es/demo)
 
 ## Official Resources
 

@@ -52,7 +52,7 @@ Nach einer Pause im manuellen Modus wählen Sie den Kanal „Externer Agent", se
 
 Laden Sie die Desktop-Version herunter, um den manuellen Modus mit kostenlosen KI-Tools für besser kontrollierbare Ergebnisse zu erleben.
 
-- [Online-Demo öffnen](https://video.lichuanyang.top/de/demo)
+- [Web-Version](https://video.lichuanyang.top/de/demo)
 
 ## Official Resources
 

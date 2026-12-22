@@ -85,12 +85,12 @@ Ang gastos ay ang VRAM at kuryente: ang RTX 4090 ay nagkakahalaga ng mga $1,600,
 
 Agnes Video Generator
 
-- Hanggang 20 segundo ang tagal ng single clip (opsyon: 5/10/15/18/20s, walang continuation);
+- Hanggang 4–12 segundo ang tagal ng single clip (opsyon: 4/5/6/8/10/12s, walang continuation);
 - Tumatanggap lamang ng 1 reference image ang image-to-video;
 - Walang cross-shot consistency management (independiyente ang bawat generation);
 - Walang audio track generation (idinadagdag ang narration sa post-processing).
 
-Sa madaling salita: ang Agnes model ay isang libreng instant-generation engine para sa "single segment, single reference image, hanggang ~20 second limit."
+Sa madaling salita: ang Agnes model ay isang libreng instant-generation engine para sa "single segment, single reference image, hanggang ~4–12 second limit."
 
 | Camp | Representative | Presyo | GPU? | Pinakamahusay para sa |
 | --- | --- | --- | --- | --- |
@@ -139,7 +139,7 @@ Oo. Gumamit ng libreng API-driven tools (Agnes Video Generator) — walang kaila
 
 **Ano ang Agnes Video Generator?**
 
-Isang libreng AI video website na tumatawag sa Agnes model API. Walang GPU, browser-based. Hanggang ~20 segundo kada clip, single reference image, walang consistency management.
+Isang libreng AI video website na tumatawag sa Agnes model API. Walang GPU, browser-based. Hanggang 4–12 segundo kada clip, single reference image, walang consistency management.
 
 **Alin ang dapat piliin ng isang beginner?**
 

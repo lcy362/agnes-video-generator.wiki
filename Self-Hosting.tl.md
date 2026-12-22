@@ -90,7 +90,7 @@ May kasamang AGENTS.md deployment guide at four-layer verification checklist ang
 
 Buksan ang opisyal na website at mag-try online nang libre — walang kailangang i-install.
 
-[Mag-try Online →](https://video.lichuanyang.top)
+[Bersyong Web](https://video.lichuanyang.top)
 
 ## Official Resources
 

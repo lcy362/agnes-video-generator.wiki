@@ -15,7 +15,7 @@
 ## 🚀 بدء سريع
 
 - [[Getting-Started.ar]] — من التسجيل والحصول على مفتاح API المجاني إلى إنشاء أول فيديو بالذكاء الاصطناعي — يستغرق الأمر بضع دقائق فقط وبلا بطاقة… → <https://video.lichuanyang.top/ar/guides/getting-started>
-- [[API-Key.ar]] — كل قدرة AI في Agnes Video Generator مدعومة بواجهة Agnes المجانية. سجّل في 3 دقائق، واضبطه بثلاث طرق، وابدأ إنشاء… → <https://video.lichuanyang.top/ar/guides/api-key>
+- [[API-Key.ar]] — Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the… → <https://video.lichuanyang.top/ar/guides/api-key>
 - [[Demo.ar]] — أدخل Prompt وولّد فيديوهات وصور AI فورًا → <https://video.lichuanyang.top/ar/demo>
 - [[Studio.ar]] — يقوم الذكاء الاصطناعي بإنشاء مقاطع فيديو قصيرة عبر الإنترنت مجانًا ، وهو ما يتحدث عنه: ليست هناك حاجة لتنزيل البرنامج… → <https://video.lichuanyang.top/ar/studio>
 

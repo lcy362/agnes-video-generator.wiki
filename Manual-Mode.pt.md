@@ -105,8 +105,8 @@ Flint — um gerenciador de Skills de IA de código aberto, local-first, do mesm
 
 A demo online usa o modo automático; o modo manual é um recurso de desktop — baixe e escolha «Manual» ao criar uma tarefa para viver as pausas de verificação.
 
-- [Abrir demo online](https://video.lichuanyang.top/pt/demo)
-- [Baixar versão desktop](https://github.com/lcy362/agnes-video-generator)
+- [Versão Web](https://video.lichuanyang.top/pt/demo)
+- [Versão para download](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

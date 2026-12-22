@@ -90,7 +90,7 @@ Dự án kèm hướng dẫn triển khai AGENTS.md với danh sách kiểm tra 
 
 Mở website chính thức và dùng thử trực tuyến miễn phí — không cần cài đặt gì.
 
-[Dùng thử trực tuyến →](https://video.lichuanyang.top)
+[Phiên bản Web](https://video.lichuanyang.top)
 
 ## Official Resources
 

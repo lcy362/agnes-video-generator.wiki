@@ -105,8 +105,8 @@ Flint — ตัวจัดการ Skills AI แบบโลคัลเฟ�
 
 เดโมออนไลน์ใช้โหมดอัตโนมัติ โหมดแมนนวลเป็นฟีเจอร์เดสก์ท็อป — ดาวน์โหลดแล้วเลือก «แมนนวล» เมื่อสร้างงานเพื่อสัมผัสการหยุดที่จุดตรวจสอบ
 
-- [เปิดเดโมออนไลน์](https://video.lichuanyang.top/th/demo)
-- [ดาวน์โหลดเวอร์ชันเดสก์ท็อป](https://github.com/lcy362/agnes-video-generator)
+- [เว็บเวอร์ชัน](https://video.lichuanyang.top/th/demo)
+- [เวอร์ชันดาวน์โหลด](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

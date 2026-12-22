@@ -18,7 +18,7 @@ Mode pembicara hanya membutuhkan satu gambar referensi digital human untuk mengh
 
 ## Teks-ke-video biasa: tanpa narasi secara default
 
-Jika Anda hanya mengubah prompt teks menjadi video dan tidak ada orang yang berbicara di dalam bingkai, hasilnya tidak memuat suara otomatis maupun subtitle. Anda hanya mendapatkan visual bersih, dan narasi serta subtitle ditangani sendiri di alat penyunting. Perhatikan juga batas generasi: hingga 15–20 detik per klip, resolusi 720p, dan batas kecepatan 16 permintaan per menit.
+Jika Anda hanya mengubah prompt teks menjadi video dan tidak ada orang yang berbicara di dalam bingkai, hasilnya tidak memuat suara otomatis maupun subtitle. Anda hanya mendapatkan visual bersih, dan narasi serta subtitle ditangani sendiri di alat penyunting. Perhatikan juga batas generasi: hingga 4–12 detik per klip, resolusi 720p, dan batas kecepatan 16 permintaan per menit.
 
 ## Bagaimana cara menambahkan subtitle?
 
@@ -28,7 +28,7 @@ Klip teks-ke-video biasa tidak memiliki subtitle: bakar subtitle setelah ekspor 
 
 Demo dan Studio daring sama-sama menyediakan pintu masuk mode pembicara, dan /api-docs membuka API lengkap. Buat video presenter bersuara dari satu gambar sekarang.
 
-- [Coba Demo](https://video.lichuanyang.top/id/demo)
+- [Versi Web](https://video.lichuanyang.top/id/demo)
 
 ## Official Resources
 

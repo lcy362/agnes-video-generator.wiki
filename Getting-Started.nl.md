@@ -36,7 +36,7 @@ Alle instappunten delen hetzelfde gratis model en dezelfde sleutel — het hangt
 
 ## Gratis, met een redelijke limiet
 
-Eén gratis sleutel is voldoende. De gratis API is beperkt tot 16 verzoeken per minuut, elke output tot 720p en 20 seconden per opname. Ruim genoeg voor dagelijks experimenteren — raak je het limiet, wacht dan gewoon een paar seconden.
+Eén gratis sleutel is voldoende. De gratis API is beperkt tot 16 verzoeken per minuut, elke output tot 720p en 4–12 seconden per opname. Ruim genoeg voor dagelijks experimenteren — raak je het limiet, wacht dan gewoon een paar seconden.
 
 ## Wat je hierna kunt leren
 

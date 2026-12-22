@@ -56,7 +56,7 @@ OpenRouter অনেক ভেন্ডরের মডেল একটি OpenA
 
 ফ্রি টেক্সট মডেল সেট হয়ে গেলে AI স্ক্রিনরাইটিং, সিন প্রম্পট ও ইমেজ প্রম্পট আপনার প্রোভাইডার দিয়েই যাবে, আর ভিডিও তৈরি ফ্রি-ই থাকবে।
 
-- [ওয়েব Studio খুলুন](https://video.lichuanyang.top/bn/studio)
+- [ওয়েব সংস্করণ](https://video.lichuanyang.top/bn/studio)
 - [সেলফ-হোস্টিং গাইড](https://video.lichuanyang.top/bn/guides/self-hosting)
 
 ## Official Resources

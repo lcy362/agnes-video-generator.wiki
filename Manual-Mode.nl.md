@@ -105,8 +105,8 @@ Flint — een lokaal-first, open-source AI-vaardighedenbeheerder van dezelfde au
 
 De online demo gebruikt de automatische modus; de handmatige modus is een desktopfunctie — download en kies «Handmatig» bij het maken van een taak om controlepunten-pauzes te ervaren.
 
-- [Open online demo](https://video.lichuanyang.top/nl/demo)
-- [Desktopversie downloaden](https://github.com/lcy362/agnes-video-generator)
+- [Webversie](https://video.lichuanyang.top/nl/demo)
+- [Downloadversie](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

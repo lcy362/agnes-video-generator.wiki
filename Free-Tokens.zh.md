@@ -56,7 +56,7 @@ OpenRouter 把多家厂商的模型聚合成一个 OpenAI 兼容端点，其中�
 
 配置好免费文本模型后，AI 编剧、场景提示词与图像提示词都会走你自己的供应商，视频生成依旧免费。
 
-- [打开网页版 Studio](https://video.lichuanyang.top/zh/studio)
+- [网页版](https://video.lichuanyang.top/zh/studio)
 - [自托管配置说明](https://video.lichuanyang.top/zh/guides/self-hosting)
 
 ## Official Resources

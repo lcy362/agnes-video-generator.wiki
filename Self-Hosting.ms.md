@@ -90,7 +90,7 @@ Projek disertakan panduan penggunaan AGENTS.md dengan senarai semak pengesahan e
 
 Buka laman web rasmi dan cuba dalam talian secara percuma — tanpa perlu memasang apa-apa.
 
-[Cuba dalam talian →](https://video.lichuanyang.top)
+[Versi Web](https://video.lichuanyang.top)
 
 ## Official Resources
 

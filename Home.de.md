@@ -15,7 +15,7 @@ Jede Seite dieses Wikis entspricht einer offiziellen Seite und enthält einen di
 ## 🚀 Schnellstart
 
 - [[Getting-Started.de]] — Von der Registrierung und dem kostenlosen API-Key bis zu deinem ersten KI-Video — das dauert nur wenige Minuten und… → <https://video.lichuanyang.top/de/guides/getting-started>
-- [[API-Key.de]] — Alle KI-Funktionen von Agnes Video Generator werden über die kostenlose Agnes API bereitgestellt. In 3 Minuten… → <https://video.lichuanyang.top/de/guides/api-key>
+- [[API-Key.de]] — Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the… → <https://video.lichuanyang.top/de/guides/api-key>
 - [[Demo.de]] — Geben Sie einen Prompt ein und generieren Sie sofort KI-Videos und -Bilder → <https://video.lichuanyang.top/de/demo>
 - [[Studio.de]] — KI generiert kostenlos kurze Videos online, und das ist die Art des Gameplays: Sie müssen keine Software herunterladen… → <https://video.lichuanyang.top/de/studio>
 

@@ -18,7 +18,7 @@ Chế độ người dẫn chỉ cần một ảnh tham chiếu người ảo l�
 
 ## Văn bản-tạo-video thông thường: không lồng tiếng mặc định
 
-Nếu bạn chỉ chuyển prompt văn bản thành video và không có ai nói trong khung hình, kết quả không có giọng tự tạo cũng không có phụ đề. Bạn chỉ nhận được hình ảnh sạch, và tự xử lý lời thuyết minh cùng phụ đề trong công cụ chỉnh sửa. Cũng lưu ý giới hạn tạo: tối đa 15–20 giây mỗi clip, độ phân giải 720p, và giới hạn tốc độ 16 yêu cầu mỗi phút.
+Nếu bạn chỉ chuyển prompt văn bản thành video và không có ai nói trong khung hình, kết quả không có giọng tự tạo cũng không có phụ đề. Bạn chỉ nhận được hình ảnh sạch, và tự xử lý lời thuyết minh cùng phụ đề trong công cụ chỉnh sửa. Cũng lưu ý giới hạn tạo: tối đa 4–12 giây mỗi clip, độ phân giải 720p, và giới hạn tốc độ 16 yêu cầu mỗi phút.
 
 ## Thêm phụ đề như thế nào?
 
@@ -28,7 +28,7 @@ Clip văn bản-tạo-video thông thường không có phụ đề: hãy thêm 
 
 Demo và Studio trực tuyến đều có lối vào chế độ người dẫn, và /api-docs mở toàn bộ API. Tạo video presenter có lời thuyết minh từ một ảnh ngay bây giờ.
 
-- [Dùng thử Demo](https://video.lichuanyang.top/vi/demo)
+- [Phiên bản Web](https://video.lichuanyang.top/vi/demo)
 
 ## Official Resources
 

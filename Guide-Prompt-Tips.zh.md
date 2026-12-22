@@ -50,7 +50,7 @@
 
 按上面的思路写一句 Prompt，粘贴进在线 Demo 立即生成。
 
-- [立即体验 →](https://video.lichuanyang.top/zh/demo)
+- [网页版](https://video.lichuanyang.top/zh/demo)
 
 ## Official Resources
 

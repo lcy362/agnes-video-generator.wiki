@@ -90,7 +90,7 @@ cd agnes-video-generator
 
 打开官网即可在线免费体验，无需任何安装。
 
-[在线体验 →](https://video.lichuanyang.top)
+[网页版](https://video.lichuanyang.top)
 
 ## Official Resources
 

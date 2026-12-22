@@ -105,8 +105,8 @@ Flint — pengelola Skills AI sumber terbuka yang berorientasi lokal oleh penuli
 
 Demo online memakai Mode Auto; Mode Manual adalah fitur desktop — unduh dan pilih «Manual» saat membuat tugas untuk merasakan jeda titik pemeriksaan.
 
-- [Buka demo online](https://video.lichuanyang.top/id/demo)
-- [Unduh versi desktop](https://github.com/lcy362/agnes-video-generator)
+- [Versi Web](https://video.lichuanyang.top/id/demo)
+- [Versi Unduhan](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

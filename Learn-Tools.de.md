@@ -85,12 +85,12 @@ Kosten: VRAM und Strom. RTX 4090 ~$1.600, Cloud-GPU ab ~$0,34/Std. „Software k
 
 Agnes Video Generator
 
-- bis 20 Sek pro Clip (5/10/15/18/20 s wählbar, keine Fortsetzung);
+- bis 4–12 Sek pro Clip (4/5/6/8/10/12 s wählbar, keine Fortsetzung);
 - Bild-zu-Video: nur 1 Referenzbild;
 - Keine clipübergreifende Konsistenz;
 - Keine Audio-Generierung.
 
-Agnes ist eine kostenlose Sofort-Engine für „ein Segment, ein Referenzbild, bis ~20 Sek".
+Agnes ist eine kostenlose Sofort-Engine für „ein Segment, ein Referenzbild, bis ~4–12 Sek".
 
 | Lager | Vertreter | Preis | GPU? | Zielgruppe |
 | --- | --- | --- | --- | --- |
@@ -139,7 +139,7 @@ Ja. Kostenlose API-Tools (Agnes Video Generator) — keine lokale GPU.
 
 **Was ist Agnes Video Generator?**
 
-Kostenlose KI-Video-Website mit Agnes-API. Keine GPU, bis zu ~20 Sek, 1 Referenzbild.
+Kostenlose KI-Video-Website mit Agnes-API. Keine GPU, bis zu ~4–12 Sek, 1 Referenzbild.
 
 **Was sollte ein Anfänger wählen?**
 

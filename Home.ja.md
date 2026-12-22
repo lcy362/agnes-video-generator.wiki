@@ -15,7 +15,7 @@
 ## 🚀 クイックスタート
 
 - [[Getting-Started.ja]] — アカウント登録と無料APIキーの取得から、最初のAI動画の生成まで、たった数分で完了します。クレジットカード不要。 → <https://video.lichuanyang.top/ja/guides/getting-started>
-- [[API-Key.ja]] — Agnes Video Generator のAI機能はすべて無料のAgnes APIで動いています。3分で登録、3つの方法で設定、ゼロコストでAI動画制作を始められます。 → <https://video.lichuanyang.top/ja/guides/api-key>
+- [[API-Key.ja]] — Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the… → <https://video.lichuanyang.top/ja/guides/api-key>
 - [[Demo.ja]] — プロンプトを入力してAI動画・画像を生成 → <https://video.lichuanyang.top/ja/demo>
 - [[Studio.ja]] — AIは無料でオンラインで短いビデオを生成します。ソフトウェアをダウンロードしたり、編集したりする必要がなく、ブラウザにテキストのアイデア（ストーリー、製品紹介、口頭放送スクリプトなど）を直接入力すると、AIは自動的にシーンの分割を完了し、段… → <https://video.lichuanyang.top/ja/studio>
 

@@ -5,14 +5,14 @@
 
 加入 Agnes 社区，分享你的作品、提出问题，并帮助我们决定下一步要构建什么。
 
-我们正在筹备官方社区。在此之前，欢迎到 GitHub Discussions 参与讨论、分享 AI 视频与图片作品、提出建议、反馈问题或帮助他人——无论你是刚接触 AI 视频还是已有丰富经验，都欢迎参与。
+Agnes 社区就在 GitHub Discussions：分享你的 AI 视频与图片作品、提出问题、反馈建议、帮助其他创作者。社区已开放、无需等待——无论你是刚接触 AI 视频还是已有丰富经验，都欢迎直接参与。
 
 > 📖 **Official page:** [加入社区，一起玩转 AI 视频](https://video.lichuanyang.top/zh/community)
 > 🔗 **原文链接：** https://video.lichuanyang.top/zh/community
 
 ## Get Involved
 
-- **GitHub Discussions** — 我们正在筹备官方社区。在此之前，欢迎到 GitHub Discussions 参与讨论、分享 AI 视频与图片作品、提出建议、反馈问题或帮助他人——无论你是刚接触 AI 视频还是已有丰富经验，都欢迎参与。
+- **GitHub Discussions** — Agnes 社区就在 GitHub Discussions：分享你的 AI 视频与图片作品、提出问题、反馈建议、帮助其他创作者。社区已开放、无需等待——无论你是刚接触 AI 视频还是已有丰富经验，都欢迎直接参与。
 
 [前往 GitHub Discussions](https://github.com/lcy362/agnes-video-generator/discussions)
 

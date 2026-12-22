@@ -18,7 +18,7 @@ La modalità presentatore richiede solo un'immagine di riferimento di una person
 
 ## Normale testo-a-video: nessuna narrazione di default
 
-Se trasformi semplicemente un prompt di testo in un video e nessuno parla nell'inquadratura, il risultato non ha né voce automatica né sottotitoli. Ottieni solo immagini pulite e gestisci tu narrazione e sottotitoli nel tuo strumento di editing. Tieni conto anche dei limiti di generazione: fino a 15–20 secondi per clip, risoluzione 720p e limite di frequenza di 16 richieste al minuto.
+Se trasformi semplicemente un prompt di testo in un video e nessuno parla nell'inquadratura, il risultato non ha né voce automatica né sottotitoli. Ottieni solo immagini pulite e gestisci tu narrazione e sottotitoli nel tuo strumento di editing. Tieni conto anche dei limiti di generazione: fino a 4–12 secondi per clip, risoluzione 720p e limite di frequenza di 16 richieste al minuto.
 
 ## Come aggiungo i sottotitoli?
 
@@ -28,7 +28,7 @@ I clip normale testo-a-video non hanno sottotitoli: aggiungili dopo l'esportazio
 
 Sia la demo online che Studio offrono un accesso alla modalità presentatore, e /api-docs espone tutta l'API. Genera ora un video narrato a partire da una singola immagine.
 
-- [Prova la demo](https://video.lichuanyang.top/it/demo)
+- [Versione Web](https://video.lichuanyang.top/it/demo)
 
 ## Official Resources
 

@@ -56,7 +56,7 @@ OpenRouter bundelt modellen van veel aanbieders achter één OpenAI-compatibel e
 
 Zodra het gratis tekstmodel is ingesteld, lopen AI-scenario, scèneprompts en beeldprompts via je eigen provider, en blijft videogeneratie gratis.
 
-- [Web-Studio openen](https://video.lichuanyang.top/nl/studio)
+- [Webversie](https://video.lichuanyang.top/nl/studio)
 - [Zelf-hostinggids](https://video.lichuanyang.top/nl/guides/self-hosting)
 
 ## Official Resources

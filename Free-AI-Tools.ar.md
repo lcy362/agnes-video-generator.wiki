@@ -52,7 +52,7 @@
 
 نزّل نسخة سطح المكتب لتجربة الوضع اليدوي مع أدوات ذكاء اصطناعي مجانية للحصول على نتائج أكثر تحكمًا.
 
-- [افتح العرض التوضيحي](https://video.lichuanyang.top/ar/demo)
+- [نسخة الويب](https://video.lichuanyang.top/ar/demo)
 
 ## Official Resources
 

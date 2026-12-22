@@ -18,7 +18,7 @@ Zero upfront, zero marginal. Fill in API Key or use Demo page.
 
 - **Ready to use: ** Text-to-video and image-to-video supported. Ideal for promo shots, poetry, e-commerce.
 - **Zero hardware: ** Calls Agnes model API, cloud-based, browser-ready.
-- **Honest boundaries: ** Up to ~20s per clip, 1 reference image, no cross-shot consistency — great for materials, not long-form.
+- **Honest boundaries: ** Up to ~4–12 seconds per clip, 1 reference image, no cross-shot consistency — great for materials, not long-form.
 
 [Agnes is the fastest path to your first AI video. Open Demo now:](Generate your first video free →)
 

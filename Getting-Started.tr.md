@@ -36,7 +36,7 @@ Tüm giriş noktaları aynı ücretsiz modeli ve aynı anahtarı kullanır, bu y
 
 ## Ücretsiz, makul bir sınırlamayla
 
-Tek bir ücretsiz anahtar yeterli. Ücretsiz API dakikada 16 çağrı ile sınırlıdır ve her çıktı en fazla 720p ve 20 saniye olabilir. Günlük denemeler için yeterli — sınırla karşılaşırsanız birkaç saniye bekleyip tekrar deneyin.
+Tek bir ücretsiz anahtar yeterli. Ücretsiz API dakikada 16 çağrı ile sınırlıdır ve her çıktı en fazla 720p ve 4–12 saniye olabilir. Günlük denemeler için yeterli — sınırla karşılaşırsanız birkaç saniye bekleyip tekrar deneyin.
 
 ## Sırada ne öğrenmeli
 

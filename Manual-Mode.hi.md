@@ -105,8 +105,8 @@ Agnes Video Generator अब मैनुअल मोड प्रदान क
 
 ऑनलाइन डेमो ऑटो मोड का उपयोग करता है; मैनुअल मोड डेस्कटॉप सुविधा है — डाउनलोड करें और कार्य बनाते समय «मैनुअल» चुनकर चेकपॉइंट पॉज़ अनुभव करें।
 
-- [ऑनलाइन डेमो खोलें](https://video.lichuanyang.top/hi/demo)
-- [डेस्कटॉप डाउनलोड करें](https://github.com/lcy362/agnes-video-generator)
+- [वेब संस्करण](https://video.lichuanyang.top/hi/demo)
+- [डाउनलोड संस्करण](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

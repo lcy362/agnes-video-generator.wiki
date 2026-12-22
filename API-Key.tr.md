@@ -1,50 +1,50 @@
 > 🌐 **Languages:** [中文](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.zh) · [English](https://github.com/lcy362/agnes-video-generator/wiki/API-Key) · [Русский](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ru) · [日本語](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ja) · [한국어](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ko) · [Bahasa Melayu](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ms) · [Bahasa Indonesia](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.id) · [Deutsch](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.de) · [Français](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.fr) · [Nederlands](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.nl) · [Español](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.es)
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Português](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.pt) · [Italiano](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.it) · [हिन्दी](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.hi) · [Türkçe](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.tr) · [Tiếng Việt](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.vi) · [বাংলা](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.bn) · [ไทย](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.th) · [Filipino](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.tl) · [العربية](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ar) · [اردو](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ur) · [فارسی](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.fa)
 
-# Ücretsiz Agnes AI API Key Alın — Eksiksiz Rehber
+# Get a Free Agnes AI API Key — Complete Guide
 
-Agnes Video Generator'ın tüm AI yetenekleri ücretsiz Agnes API ile çalışır. 3 dakikada kayıt olun, üç şekilde yapılandırın, sıfır maliyetle AI video oluşturmaya başlayın.
+Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the website takes one paste, and only self-hosting needs extra configuration.
 
-> 📖 **Official page:** [Ücretsiz Agnes AI API Key Alın — Eksiksiz Rehber](https://video.lichuanyang.top/tr/guides/api-key)
+> 📖 **Official page:** [Get a Free Agnes AI API Key — Complete Guide](https://video.lichuanyang.top/tr/guides/api-key)
 > 🔗 **原文链接：** https://video.lichuanyang.top/tr/guides/api-key
 
-## Key Nasıl Alınır
+## Step 1 (both routes): sign up and get a free key
 
-1. **Kayıt sayfasını açın**
+1. **Open the sign-up page**
 
-platform.agnes-ai.com adresine gidin ve e-postanızla kayıt olun — tamamen ücretsiz, kredi kartı gerekmez.
-2. **Anahtar yönetimini açın**
+Go to platform.agnes-ai.com and register with your email — completely free, no credit card required.
+2. **Open key management**
 
-Giriş yaptıktan sonra konsolda "API Key" veya "Anahtar Yönetimi" bölümünü bulun.
-3. **Key'inizi oluşturun ve kopyalayın**
+After logging in, find "API Key" or "Key Management" in the console.
+3. **Create and copy your key**
 
-Oluştur'a tıklayın, ardından API key'inizi kopyalayın — uzun bir harf ve rakam dizisi. Güvenli bir yerde saklayın.
-4. **Ücretsiz kullanmaya başlayın**
+Click create, then copy your API key — a long string of letters and numbers. Keep it somewhere safe; it may not be shown in full again after you close the page.
+4. **Keep the key on your clipboard**
 
-Key'i Web arayüzüne yapıştırın veya ortam değişkeni olarak ayarlayın ve sınırsız, ücretsiz video oluşturmaya başlayın. (dakikada en fazla 16 API isteği)
+Now pick the route that matches you: A if you use this website, B if you deployed the project yourself.
 
-## Üç Yapılandırma Yolu
+## Three ways to configure (self-hosted only)
 
-Herhangi birini seçin — yeni başlayanlar 1. yöntemle başlamalı.
+Pick any one. Note that these addresses belong to your local service (localhost:8765 by default), not to this website.
 
-### Yöntem 1: Web arayüzüne yapıştırın (yeni başlayanlar için önerilir)
+### Method 1: paste into the local Web UI
 
-Servis başladıktan sonra http://localhost:8765 adresini açın, key'i sayfanın üstündeki giriş kutusuna yapıştırıp kaydedin — anında etkili olur.
+After the service starts, open http://localhost:8765, paste the key into the input at the top of the page and save — it takes effect immediately.
 
 
-### Yöntem 2: AGNES_API_KEY ortam değişkeni
+### Method 2: environment variable AGNES_API_KEY
 
-Docker ve sunucu dağıtımları için en iyisi — key asla arayüze düşmez.
+Best for Docker and server deployments — the key never lands in the UI.
 
 ```bash
 export AGNES_API_KEY="your-api-key"
-# Veya başlatma komutunun önüne ekleyin:
+# Or prefix the start command:
 AGNES_API_KEY=your-api-key ./start.sh
 ```
 
-### Yöntem 3: API ile ayarlama
+### Method 3: set it through the local API
 
-Web arayüzünde doldurmaya eşdeğerdir — betik tabanlı yapılandırma için uygundur.
+Equivalent to filling in the local Web UI — good for scripted configuration.
 
 ```bash
 curl -X POST http://localhost:8765/api/config \
@@ -52,23 +52,23 @@ curl -X POST http://localhost:8765/api/config \
   -d '{"api_key": "your-api-key"}'
 ```
 
-## Key'in Çalıştığını Nasıl Doğrulayabilirsiniz
+## How to tell the key works
 
-- Kaydedin ve oluşturmaya başlayın — key yanlışsa oluşturma 401 hatası döndürür.
-- Key'in etrafına fazladan boşluk kopyalamayın; fazladan bir boşluk kimlik doğrulamayı bozar.
+- Website: after saving, a green "Saved" label appears next to the panel title — just start generating.
+- Self-hosted: generate once after starting the service; a 401 response means the key is wrong or the environment variable was not picked up.
+- Don't copy extra spaces around the key — a single stray space breaks authentication.
 
-## Key'i Nerelerde Kullanabilirsiniz
+## Where else the key works
 
-- Resmî web sitesi çevrimiçi demo (kurulum yok — key'i yapıştırın ve başlayın)
-- Yerel olarak dağıtılan Agnes Video Generator (kendi kendine barındırma rehberine bakın)
-- Web tabanlı Studio (sahneleri tarayıcınızda birleştirin)
-- Doğrudan Agnes API çağrıları (API dokümanlarına ve çağrı rehberine bakın)
+- This website: the online studio and Studio page (no install, key stays in your browser)
+- Self-hosted / local deployment: the same key works for your local service — see the self-hosting guide
+- Direct Agnes API calls: see the API docs
 
-## 3 dakikada tamam — hemen yaratmaya başlayın
+## Done in 3 minutes — start creating now
 
-Key'i aldıktan sonra en hızlı deneme yolu resmî çevrimiçi demodur — kurulacak yazılım yoktur.
+Once you have the key, the fastest way to try it is the online studio on this site — nothing to install.
 
-[Çevrimiçi Demo'yu aç →](https://video.lichuanyang.top/tr/demo)
+[Web Sürümü](https://video.lichuanyang.top/tr/demo)
 
 ## Official Resources
 

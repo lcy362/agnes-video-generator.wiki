@@ -52,7 +52,7 @@ ByteDance کا اے آئی کوڈنگ ٹول — میں اِس سے ہر قسم 
 
 ڈیسک ٹاپ ڈاؤن لوڈ کریں اور مفت AI ٹولز کے ساتھ دستی موڈ آزما کر زیادہ کنٹرول شدہ نتائج حاصل کریں۔
 
-- [آن لائن ڈیمو کھولیں](https://video.lichuanyang.top/ur/demo)
+- [ویب ورژن](https://video.lichuanyang.top/ur/demo)
 
 ## Official Resources
 

@@ -5,7 +5,7 @@
 
 Metinden videoya, yaratıcı uzun video, el yazması video, şiir videosu ve dijital sunucu — her modun yazımı ayrı
 
-İstemi yazmadan önce hangi modu kullanmak istediğinizi açıkça düşünün: Vincent videosu (tek bölümlü açıklama, ana gövdeyi kilitlemek için referans resimleri de eklenebilir), yaratıcı uzun video (hikaye çizgisi + sahne listesi), uzun el yazması videosu (tüm el yazması otomatik olarak bölünür) Paragraf), şiir videosu (orijinal şiiri cümle cümle bölüp ekran oluşturun) veya dijital yayın (referans görüntü resimleri + sözlü yayın yazmaları, dublaj ve altyazılar otomatik olarak oluşturulur, ayrıntılar için bkz. "Anlatım ve Altyazılar"). Beş modun her birinin kendine özgü vurguları vardır ve bunları aşağıda tek tek ele alalım. Tüm modlar aynı sınırlama setine tabidir: yaklaşık 16 istek/dakika, maksimum 720p, tek bir çekim için maksimum 20 saniye.
+İstemi yazmadan önce hangi modu kullanmak istediğinizi açıkça düşünün: Vincent videosu (tek bölümlü açıklama, ana gövdeyi kilitlemek için referans resimleri de eklenebilir), yaratıcı uzun video (hikaye çizgisi + sahne listesi), uzun el yazması videosu (tüm el yazması otomatik olarak bölünür) Paragraf), şiir videosu (orijinal şiiri cümle cümle bölüp ekran oluşturun) veya dijital yayın (referans görüntü resimleri + sözlü yayın yazmaları, dublaj ve altyazılar otomatik olarak oluşturulur, ayrıntılar için bkz. "Anlatım ve Altyazılar"). Beş modun her birinin kendine özgü vurguları vardır ve bunları aşağıda tek tek ele alalım. Tüm modlar aynı sınırlama setine tabidir: yaklaşık 16 istek/dakika, maksimum 720p, tek bir çekim için maksimum 4–12 saniye.
 
 > 📖 **Official page:** [Beş Mod İçin Prompt Yazma](https://video.lichuanyang.top/tr/guides/prompt-tips)
 > 🔗 **原文链接：** https://video.lichuanyang.top/tr/guides/prompt-tips
@@ -50,7 +50,7 @@ Başta tüm videonun stilini tek cümleyle verin: neon cyberpunk, sulu boya vb. 
 
 İpuçlarına göre bir satır yazın, Demo'ya yapıştırın, hemen üretsin. Ücretsiz.
 
-- [Demo'yu aç →](https://video.lichuanyang.top/tr/demo)
+- [Web Sürümü](https://video.lichuanyang.top/tr/demo)
 
 ## Official Resources
 

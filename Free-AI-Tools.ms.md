@@ -52,7 +52,7 @@ Selepas berhenti di Mod Manual, pilih saluran «Ejen Luaran», hantar gesaan ker
 
 Muat turun versi desktop untuk mencuba Mod Manual, digabungkan dengan alat AI percuma untuk hasil yang lebih terkawal.
 
-- [Buka demo dalam talian](https://video.lichuanyang.top/ms/demo)
+- [Versi Web](https://video.lichuanyang.top/ms/demo)
 
 ## Official Resources
 

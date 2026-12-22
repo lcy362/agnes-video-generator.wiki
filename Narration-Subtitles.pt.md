@@ -18,7 +18,7 @@ O modo apresentador precisa apenas de uma imagem de referência de uma pessoa di
 
 ## Texto-para-vídeo comum: sem narração por padrão
 
-Se você apenas transforma um prompt de texto em vídeo e ninguém fala no quadro, o resultado não terá voz automática nem legendas. Você recebe apenas imagem limpa e cuida da narração e das legendas no seu editor. Observe também os limites de geração: até 15–20 segundos por clipe, resolução 720p e limite de taxa de 16 solicitações por minuto.
+Se você apenas transforma um prompt de texto em vídeo e ninguém fala no quadro, o resultado não terá voz automática nem legendas. Você recebe apenas imagem limpa e cuida da narração e das legendas no seu editor. Observe também os limites de geração: até 4–12 segundos por clipe, resolução 720p e limite de taxa de 16 solicitações por minuto.
 
 ## Como adicionar legendas?
 
@@ -28,7 +28,7 @@ Clipes de texto-para-vídeo comum não têm legendas: adicione-as após a export
 
 Tanto a demo online quanto o Studio oferecem uma entrada para o modo apresentador, e o /api-docs expõe toda a API. Gere agora um vídeo narrado a partir de uma única imagem.
 
-- [Experimentar a demo](https://video.lichuanyang.top/pt/demo)
+- [Versão Web](https://video.lichuanyang.top/pt/demo)
 
 ## Official Resources
 

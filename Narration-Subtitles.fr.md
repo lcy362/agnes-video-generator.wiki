@@ -18,7 +18,7 @@ Le mode présentateur ne nécessite qu'une image de référence d'une personne n
 
 ## Vidéo classique à partir de texte : pas de voix off par défaut
 
-Si vous transformez simplement un prompt texte en vidéo et que personne ne parle à l'image, le résultat ne contient ni voix automatique ni sous-titres. Vous obtenez uniquement de l'image propre et gérez vous-même la voix off et les sous-titres dans votre outil de montage. Notez aussi les limites de génération : jusqu'à 15–20 secondes par clip, résolution 720p et limite de débit de 16 requêtes par minute.
+Si vous transformez simplement un prompt texte en vidéo et que personne ne parle à l'image, le résultat ne contient ni voix automatique ni sous-titres. Vous obtenez uniquement de l'image propre et gérez vous-même la voix off et les sous-titres dans votre outil de montage. Notez aussi les limites de génération : jusqu'à 4–12 secondes par clip, résolution 720p et limite de débit de 16 requêtes par minute.
 
 ## Comment ajouter des sous-titres ?
 
@@ -28,7 +28,7 @@ Les clips classiques à partir de texte n'ont pas de sous-titres : ajoutez-les a
 
 La démo en ligne et Studio proposent tous deux un accès au mode présentateur, et /api-docs expose toute l'API. Générez dès maintenant une vidéo commentée à partir d'une seule image.
 
-- [Essayer la démo](https://video.lichuanyang.top/fr/demo)
+- [Version Web](https://video.lichuanyang.top/fr/demo)
 
 ## Official Resources
 

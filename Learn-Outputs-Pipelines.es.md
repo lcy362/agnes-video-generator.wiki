@@ -42,7 +42,7 @@ All AI video goes through an 11-stage universal pipeline. Differences lie in whi
 
 ## 4. Agnes Video Generator's Best Output Types
 
-En resumen: Agnes Video Generator destaca en **tomas promocionales, animación poética, material de e-commerce, tomas de cortos y presentador digital** — tomas independientes, un solo avatar, hasta ~20 segundos. El estilo anime intenso y la consistencia de múltiples personajes requieren herramientas externas.
+En resumen: Agnes Video Generator destaca en **tomas promocionales, animación poética, material de e-commerce, tomas de cortos y presentador digital** — tomas independientes, un solo avatar, hasta 4–12 segundos. El estilo anime intenso y la consistencia de múltiples personajes requieren herramientas externas.
 
 ## 5. FAQ
 
@@ -68,7 +68,7 @@ Absolutely. Free tools like Agnes Video Generator offer zero barrier — three s
 
 **What can Agnes Video Generator make?**
 
-Best at promo shots, poetry animation, e-commerce, single drama shots — under 20 seconds, no consistency needed.
+Best at promo shots, poetry animation, e-commerce, single drama shots — under 4–12 seconds, no consistency needed.
 
 ## ¿Qué sigue?
 

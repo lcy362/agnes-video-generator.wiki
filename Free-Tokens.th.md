@@ -56,7 +56,7 @@ OpenRouter รวมโมเดลจากหลายผู้ให้บร
 
 เมื่อตั้งค่าโมเดลข้อความฟรีแล้ว การเขียนบท AI พรอมป์ฉาก และพรอมป์ภาพจะผ่านผู้ให้บริการของคุณเอง ส่วนการสร้างวิดีโอยังฟรีเหมือนเดิม
 
-- [เปิด Studio เว็บ](https://video.lichuanyang.top/th/studio)
+- [เว็บเวอร์ชัน](https://video.lichuanyang.top/th/studio)
 - [คู่มือโฮสต์เอง](https://video.lichuanyang.top/th/guides/self-hosting)
 
 ## Official Resources

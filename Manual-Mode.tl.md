@@ -105,8 +105,8 @@ Ang Flint — isang lokal-na-unang, open-source na tagapamahala ng Skills AI ng 
 
 Ang online Demo ay gumagamit ng Auto Mode; ang Manwal na Mode ay desktop feature — i-download at piliin ang «Manwal» kapag gumagawa ng task para maranasan ang checkpoint pauses.
 
-- [Buksan ang online demo](https://video.lichuanyang.top/tl/demo)
-- [I-download ang desktop version](https://github.com/lcy362/agnes-video-generator)
+- [Bersyong Web](https://video.lichuanyang.top/tl/demo)
+- [Bersyong Da-download](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

@@ -18,7 +18,7 @@ Null Vorab, null Grenzkosten. API Key eingeben.
 
 - **Sofort bereit: ** Text-zu-Video und Bild-zu-Video.
 - **Keine Hardware: ** Agnes API, Cloud, Browser.
-- **Ehrliche Grenzen: ** Bis zu ~20 Sek, 1 Referenzbild, keine Konsistenz.
+- **Ehrliche Grenzen: ** Bis zu ~4–12 Sek, 1 Referenzbild, keine Konsistenz.
 
 [Agnes — der schnellste Weg zum ersten KI-Video.](Erstes Video kostenlos →)
 

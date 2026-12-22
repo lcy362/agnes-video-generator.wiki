@@ -52,7 +52,7 @@ Tras una pausa en el modo manual, elige el canal «Agente externo», envía el p
 
 Descarga la versión de escritorio para probar el modo manual, junto con herramientas IA gratuitas para resultados más controlables.
 
-- [Abrir la demo en línea](https://video.lichuanyang.top/es/demo)
+- [Versión Web](https://video.lichuanyang.top/es/demo)
 
 ## Official Resources
 

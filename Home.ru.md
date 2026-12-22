@@ -15,7 +15,7 @@
 ## 🚀 Быстрый старт
 
 - [[Getting-Started.ru]] — От регистрации и бесплатного API-ключа до вашего первого ИИ-видео — это несколько минут и без кредитной карты. → <https://video.lichuanyang.top/ru/guides/getting-started>
-- [[API-Key.ru]] — Все ИИ-возможности Agnes Video Generator работают на бесплатном API Agnes. Зарегистрируйтесь за 3 минуты, настройте… → <https://video.lichuanyang.top/ru/guides/api-key>
+- [[API-Key.ru]] — Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the… → <https://video.lichuanyang.top/ru/guides/api-key>
 - [[Demo.ru]] — Введите промпт и создавайте AI-видео и изображения → <https://video.lichuanyang.top/ru/demo>
 - [[Studio.ru]] — ИИ бесплатно генерирует короткие видео онлайн, что говорит о таком игровом процессе: не нужно скачивать программное… → <https://video.lichuanyang.top/ru/studio>
 

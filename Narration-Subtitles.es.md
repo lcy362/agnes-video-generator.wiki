@@ -18,7 +18,7 @@ El modo presentador solo necesita una imagen de referencia de una persona digita
 
 ## Texto-a-vídeo normal: sin narración por defecto
 
-Si simplemente conviertes un prompt de texto en un vídeo y nadie habla en el encuadre, el resultado no tiene voz automática ni subtítulos. Solo obtienes imagen limpia y te encargas tú de la narración y los subtítulos en tu herramienta de edición. Ten también en cuenta los límites: hasta 15–20 segundos por clip, resolución 720p y límite de velocidad de 16 peticiones por minuto.
+Si simplemente conviertes un prompt de texto en un vídeo y nadie habla en el encuadre, el resultado no tiene voz automática ni subtítulos. Solo obtienes imagen limpia y te encargas tú de la narración y los subtítulos en tu herramienta de edición. Ten también en cuenta los límites: hasta 4–12 segundos por clip, resolución 720p y límite de velocidad de 16 peticiones por minuto.
 
 ## ¿Cómo añado subtítulos?
 
@@ -28,7 +28,7 @@ Los clips de texto-a-vídeo normal no tienen subtítulos: añádelos tras la exp
 
 Tanto la demo en línea como Studio ofrecen una entrada al modo presentador, y /api-docs expone toda la API. Genera ahora un vídeo narrado a partir de una sola imagen.
 
-- [Probar la demo](https://video.lichuanyang.top/es/demo)
+- [Versión Web](https://video.lichuanyang.top/es/demo)
 
 ## Official Resources
 

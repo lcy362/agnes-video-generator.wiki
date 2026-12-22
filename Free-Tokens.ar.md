@@ -56,7 +56,7 @@
 
 بعد إعداد نموذج النصوص المجاني، تمر كتابة السيناريو بالذكاء الاصطناعي وأوامر المشاهد وأوامر الصور عبر مزوّدك، ويبقى توليد الفيديو مجانيًا.
 
-- [افتح Studio على الويب](https://video.lichuanyang.top/ar/studio)
+- [نسخة الويب](https://video.lichuanyang.top/ar/studio)
 - [دليل الاستضافة الذاتية](https://video.lichuanyang.top/ar/guides/self-hosting)
 
 ## Official Resources

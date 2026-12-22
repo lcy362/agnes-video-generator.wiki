@@ -90,7 +90,7 @@ El proyecto incluye una guía de despliegue AGENTS.md con una lista de verificac
 
 Abre el sitio web oficial y pruébalo en línea gratis — sin necesidad de instalación.
 
-[Pruébalo en línea →](https://video.lichuanyang.top)
+[Versión Web](https://video.lichuanyang.top)
 
 ## Official Resources
 

@@ -105,8 +105,8 @@ Agnes Video Generator اب دستی موڈ پیش کرتا ہے: ڈیفالٹ آ
 
 آن لائن ڈیمو آٹو موڈ استعمال کرتا ہے؛ دستی موڈ ڈیسک ٹاپ فیچر ہے — ڈاؤن لوڈ کر کے کام بناتے وقت «دستی» منتخب کریں اور چیک پوائنٹ توقف کا تجربہ کریں۔
 
-- [آن لائن ڈیمو کھولیں](https://video.lichuanyang.top/ur/demo)
-- [ڈیسک ٹاپ ڈاؤن لوڈ کریں](https://github.com/lcy362/agnes-video-generator)
+- [ویب ورژن](https://video.lichuanyang.top/ur/demo)
+- [ڈاؤن لوڈ ورژن](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

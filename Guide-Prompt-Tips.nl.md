@@ -5,7 +5,7 @@
 
 Tekst, creatieve lange video, manuscriptvideo, poëzievideo en presentator — elk op zijn eigen manier
 
-Voordat je een prompt schrijft, bedenk eerst welke modus je wilt gebruiken: text-to-video (beschrijving van één clip, eventueel met een referentiebeeld om het onderwerp vast te zetten), creatieve lange video (verhaallijn + scènelijst), manuscriptvideo (volledig manuscript automatisch opgesplitst), poëzievideo (origineel gedicht zin voor zin opgesplitst om beelden te genereren) of digitale presentator (referentiefiguur + voice-overscript, spraak en ondertitels automatisch gegenereerd, zie 「Voice-over en ondertitels」). De vijf modi hebben elk een andere schrijffocus, hieronder leggen we ze één voor één uit. Alle modi gelden dezelfde beperkingen: ongeveer 16 requests/minuut, maximaal 720p, één scène maximaal 20 seconden.
+Voordat je een prompt schrijft, bedenk eerst welke modus je wilt gebruiken: text-to-video (beschrijving van één clip, eventueel met een referentiebeeld om het onderwerp vast te zetten), creatieve lange video (verhaallijn + scènelijst), manuscriptvideo (volledig manuscript automatisch opgesplitst), poëzievideo (origineel gedicht zin voor zin opgesplitst om beelden te genereren) of digitale presentator (referentiefiguur + voice-overscript, spraak en ondertitels automatisch gegenereerd, zie 「Voice-over en ondertitels」). De vijf modi hebben elk een andere schrijffocus, hieronder leggen we ze één voor één uit. Alle modi gelden dezelfde beperkingen: ongeveer 16 requests/minuut, maximaal 720p, één scène maximaal 4–12 seconden.
 
 > 📖 **Official page:** [Prompts schrijven voor de vijf modi](https://video.lichuanyang.top/nl/guides/prompt-tips)
 > 🔗 **原文链接：** https://video.lichuanyang.top/nl/guides/prompt-tips
@@ -50,7 +50,7 @@ Zet in de eerste zin de stijl van de hele video: neon cyberpunk, aquarel. Daarna
 
 Schrijf een regel volgens de tips en voeg die in de demo.
 
-- [Demo openen →](https://video.lichuanyang.top/nl/demo)
+- [Webversie](https://video.lichuanyang.top/nl/demo)
 
 ## Official Resources
 

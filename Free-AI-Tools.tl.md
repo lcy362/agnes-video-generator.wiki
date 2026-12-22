@@ -52,7 +52,7 @@ Pagkatapos huminto sa Manual Mode, piliin ang channel na «External Agent», ipa
 
 I-download ang desktop version at subukan ang Manual Mode, na may libreng AI tools para sa mas kontroladong resulta.
 
-- [Buksan ang online demo](https://video.lichuanyang.top/tl/demo)
+- [Bersyong Web](https://video.lichuanyang.top/tl/demo)
 
 ## Official Resources
 

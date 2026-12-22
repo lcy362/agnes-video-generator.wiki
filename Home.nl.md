@@ -15,7 +15,7 @@ Elke pagina van deze wiki komt overeen met een officiële pagina en bevat een di
 ## 🚀 Snel aan de slag
 
 - [[Getting-Started.nl]] — Van registreren en een gratis API-sleutel tot aan je eerste AI-video — het kost maar een paar minuten en geen… → <https://video.lichuanyang.top/nl/guides/getting-started>
-- [[API-Key.nl]] — Alle AI-mogelijkheden van Agnes Video Generator draaien op de gratis Agnes API. Registreer in 3 minuten, configureer op… → <https://video.lichuanyang.top/nl/guides/api-key>
+- [[API-Key.nl]] — Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the… → <https://video.lichuanyang.top/nl/guides/api-key>
 - [[Demo.nl]] — Voer een prompt in en genereer direct AI-video's en -afbeeldingen → <https://video.lichuanyang.top/nl/demo>
 - [[Studio.nl]] — Gratis online AI-video's genereren betekent dit: geen software downloaden, niet hoeven kunnen editen, direct een alinea… → <https://video.lichuanyang.top/nl/studio>
 

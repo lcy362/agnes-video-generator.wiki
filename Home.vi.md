@@ -15,7 +15,7 @@ Mỗi trang trong wiki này tương ứng với một trang chính thức và ba
 ## 🚀 Bắt đầu nhanh
 
 - [[Getting-Started.vi]] — Từ việc đăng ký và lấy khóa API miễn phí đến video AI đầu tiên của bạn — chỉ cần vài phút và không cần thẻ tín dụng. → <https://video.lichuanyang.top/vi/guides/getting-started>
-- [[API-Key.vi]] — Mọi khả năng AI của Agnes Video Generator đều chạy bằng Agnes API miễn phí. Đăng ký trong 3 phút, cấu hình theo ba… → <https://video.lichuanyang.top/vi/guides/api-key>
+- [[API-Key.vi]] — Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the… → <https://video.lichuanyang.top/vi/guides/api-key>
 - [[Demo.vi]] — Nhập prompt và tạo video cùng hình ảnh AI ngay lập tức → <https://video.lichuanyang.top/vi/demo>
 - [[Studio.vi]] — AI tạo video ngắn trực tuyến miễn phí, đây là cách chơi: không cần tải xuống phần mềm hay chỉnh sửa, bạn có thể nhập… → <https://video.lichuanyang.top/vi/studio>
 

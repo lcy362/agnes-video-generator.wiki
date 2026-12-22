@@ -1,50 +1,50 @@
 > 🌐 **Languages:** [中文](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.zh) · [English](https://github.com/lcy362/agnes-video-generator/wiki/API-Key) · [Русский](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ru) · [日本語](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ja) · [한국어](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ko) · [Bahasa Melayu](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ms) · [Bahasa Indonesia](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.id) · [Deutsch](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.de) · [Français](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.fr) · [Nederlands](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.nl) · [Español](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.es)
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Português](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.pt) · [Italiano](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.it) · [हिन्दी](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.hi) · [Türkçe](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.tr) · [Tiếng Việt](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.vi) · [বাংলা](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.bn) · [ไทย](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.th) · [Filipino](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.tl) · [العربية](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ar) · [اردو](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ur) · [فارسی](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.fa)
 
-# Kumpletong Tutorial: Kumuha ng Libreng Agnes AI API Key
+# Get a Free Agnes AI API Key — Complete Guide
 
-Lahat ng AI capabilities ng Agnes Video Generator ay pinapagana ng libreng Agnes API. Mag-register sa 3 minuto para makuha ang Key, i-configure sa tatlong paraan, at magsimula ng AI video creation nang walang gastos.
+Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the website takes one paste, and only self-hosting needs extra configuration.
 
-> 📖 **Official page:** [Kumpletong Tutorial: Kumuha ng Libreng Agnes AI API Key](https://video.lichuanyang.top/tl/guides/api-key)
+> 📖 **Official page:** [Get a Free Agnes AI API Key — Complete Guide](https://video.lichuanyang.top/tl/guides/api-key)
 > 🔗 **原文链接：** https://video.lichuanyang.top/tl/guides/api-key
 
-## Mga Hakbang sa Pagkuha
+## Step 1 (both routes): sign up and get a free key
 
-1. **Buksan ang registration page**
+1. **Open the sign-up page**
 
-I-visit ang platform.agnes-ai.com at mag-register gamit ang email — ganap na libre, walang credit card na kailangan.
-2. **Pumunta sa key management**
+Go to platform.agnes-ai.com and register with your email — completely free, no credit card required.
+2. **Open key management**
 
-Pagkatapos mag-login, hanapin sa console ang "API Key" o "Key Management" na entry.
-3. **Gumawa at kopyahin ang Key**
+After logging in, find "API Key" or "Key Management" in the console.
+3. **Create and copy your key**
 
-I-click ang create, tapos kopyahin ang iyong API Key — isang mahabang serye ng mga letra at numero, ingatan itong mabuti.
-4. **Magsimula nang gamitin nang libre**
+Click create, then copy your API key — a long string of letters and numbers. Keep it somewhere safe; it may not be shown in full again after you close the page.
+4. **Keep the key on your clipboard**
 
-I-paste ang Key sa Web UI o i-configure sa environment variables, at makakapag-generate ka na ng videos nang walang limitasyon at libre. (maximum 16 API requests kada minuto)
+Now pick the route that matches you: A if you use this website, B if you deployed the project yourself.
 
-## Tatlong Paraan ng Pag-configure
+## Three ways to configure (self-hosted only)
 
-Pumili ng kahit alin; para sa mga baguhan, inirerekomenda ang Paraan 1.
+Pick any one. Note that these addresses belong to your local service (localhost:8765 by default), not to this website.
 
-### Paraan 1: I-paste sa Web UI (inirerekomenda para sa mga baguhan)
+### Method 1: paste into the local Web UI
 
-Pagkatapos mag-start ng service, buksan ang http://localhost:8765, i-paste ang Key sa input box sa tuktok ng page at i-save — epektibo agad.
+After the service starts, open http://localhost:8765, paste the key into the input at the top of the page and save — it takes effect immediately.
 
 
-### Paraan 2: Environment Variable AGNES_API_KEY
+### Method 2: environment variable AGNES_API_KEY
 
-Angkop para sa Docker at server deployments — hindi nai-save ang Key sa interface.
+Best for Docker and server deployments — the key never lands in the UI.
 
 ```bash
 export AGNES_API_KEY="your-api-key"
-# o isama sa harap ng start command:
-AGNES_API_KEY=iyong-key ./start.sh
+# Or prefix the start command:
+AGNES_API_KEY=your-api-key ./start.sh
 ```
 
-### Paraan 3: I-set sa pamamagitan ng API
+### Method 3: set it through the local API
 
-Katumbas ng pag-fill sa Web UI, angkop para sa scripted configuration.
+Equivalent to filling in the local Web UI — good for scripted configuration.
 
 ```bash
 curl -X POST http://localhost:8765/api/config \
@@ -52,23 +52,23 @@ curl -X POST http://localhost:8765/api/config \
   -d '{"api_key": "your-api-key"}'
 ```
 
-## Paano i-verify na successful ang configuration
+## How to tell the key works
 
-- Pagkatapos mag-save, mag-generate na lang ng video — kung mali ang Key, magbabalik ng 401 error ang generation.
-- Kapag nag-paste, ingat na huwag makasama ang extra space — magiging sanhi iyon ng authentication failure.
+- Website: after saving, a green "Saved" label appears next to the panel title — just start generating.
+- Self-hosted: generate once after starting the service; a 401 response means the key is wrong or the environment variable was not picked up.
+- Don't copy extra spaces around the key — a single stray space breaks authentication.
 
-## Saan pwede gamitin ang Key pagkatapos makuha
+## Where else the key works
 
-- Online Demo sa opisyal na website (walang install, ilagay lang ang Key at gamitin na)
-- Local deployment ng Agnes Video Generator (tingnan ang self-hosting tutorial)
-- Web-based Studio (i-assemble ang final video sa loob ng browser)
-- Direktang tawagan ang Agnes API (tingnan ang API docs at calling guide)
+- This website: the online studio and Studio page (no install, key stays in your browser)
+- Self-hosted / local deployment: the same key works for your local service — see the self-hosting guide
+- Direct Agnes API calls: see the API docs
 
-## Tapos na sa 3 minuto, simulan na ang paglikha
+## Done in 3 minutes — start creating now
 
-Pagkatapos makuha ang Key, ang pinakamabilis na paraan para maranasan ito ay ang online Demo sa opisyal na website — walang kailangang i-install na software.
+Once you have the key, the fastest way to try it is the online studio on this site — nothing to install.
 
-[Buksan ang Online Demo →](https://video.lichuanyang.top/tl/demo)
+[Bersyong Web](https://video.lichuanyang.top/tl/demo)
 
 ## Official Resources
 

@@ -52,7 +52,7 @@ ByteDance का AI कोडिंग टूल — मैं इससे ह�
 
 डेस्कटॉप डाउनलोड करें और मुफ्त AI उपकरणों के साथ मैनुअल मोड आज़माकर अधिक नियंत्रित परिणाम पाएं।
 
-- [ऑनलाइन डेमो खोलें](https://video.lichuanyang.top/hi/demo)
+- [वेब संस्करण](https://video.lichuanyang.top/hi/demo)
 
 ## Official Resources
 

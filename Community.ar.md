@@ -5,14 +5,14 @@
 
 انضم إلى مجتمع Agnes لمشاركة إبداعاتك وطرح الأسئلة والمساهمة في تشكيل ما نبنيه بعد ذلك.
 
-نستعد لإطلاق المجتمع الرسمي. في هذه الأثناء، لا تتردد في الانضمام إلى النقاش ومشاركة أعمالك وتقديم ملاحظاتك على GitHub Discussions.
+مجتمع Agnes مفتوح ونشط على GitHub Discussions: شارك أعمالك، اطرح الأسئلة، اقترح ميزات وساعد مبدعين آخرين. انضم في أي وقت — لا قائمة انتظار ولا موعد إطلاق.
 
 > 📖 **Official page:** [انضم إلى المجتمع وأنشئ فيديوهات AI معًا](https://video.lichuanyang.top/ar/community)
 > 🔗 **原文链接：** https://video.lichuanyang.top/ar/community
 
 ## Get Involved
 
-- **GitHub Discussions** — نستعد لإطلاق المجتمع الرسمي. في هذه الأثناء، لا تتردد في الانضمام إلى النقاش ومشاركة أعمالك وتقديم ملاحظاتك على GitHub Discussions.
+- **GitHub Discussions** — مجتمع Agnes مفتوح ونشط على GitHub Discussions: شارك أعمالك، اطرح الأسئلة، اقترح ميزات وساعد مبدعين آخرين. انضم في أي وقت — لا قائمة انتظار ولا موعد إطلاق.
 
 [الانتقال إلى GitHub Discussions](https://github.com/lcy362/agnes-video-generator/discussions)
 

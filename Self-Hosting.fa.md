@@ -90,7 +90,7 @@ cd agnes-video-generator
 
 وب‌سایت رسمی را باز کنید و به‌صورت آنلاین رایگان امتحان کنید — بدون هیچ نصب.
 
-[تجربه آنلاین ←](https://video.lichuanyang.top)
+[نسخه وب](https://video.lichuanyang.top)
 
 ## Official Resources
 

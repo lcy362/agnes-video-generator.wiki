@@ -36,7 +36,7 @@ Todos os pontos de entrada partilham o mesmo modelo gratuito e a mesma chave, po
 
 ## Gratuito, com um limite razoável
 
-Uma única chave gratuita é suficiente. A API gratuita está limitada a 16 chamadas por minuto, e cada saída pode ter até 720p e 20 segundos por plano. Mais que suficiente para experimentar diariamente — se chegares ao limite, espera alguns segundos entre chamadas.
+Uma única chave gratuita é suficiente. A API gratuita está limitada a 16 chamadas por minuto, e cada saída pode ter até 720p e 4–12 segundos por plano. Mais que suficiente para experimentar diariamente — se chegares ao limite, espera alguns segundos entre chamadas.
 
 ## O que aprender a seguir
 

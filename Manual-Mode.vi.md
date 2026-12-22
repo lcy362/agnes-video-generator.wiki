@@ -105,8 +105,8 @@ Flint — trình quản lý Skills AI mã nguồn mở, ưu tiên cục bộ c�
 
 Demo trực tuyến dùng chế độ tự động; chế độ thủ công là tính năng desktop — tải về và chọn «Thủ công» khi tạo tác vụ để trải nghiệm tạm dừng tại điểm kiểm tra.
 
-- [Mở demo trực tuyến](https://video.lichuanyang.top/vi/demo)
-- [Tải bản desktop](https://github.com/lcy362/agnes-video-generator)
+- [Phiên bản Web](https://video.lichuanyang.top/vi/demo)
+- [Phiên bản tải về](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

@@ -105,8 +105,8 @@ Flint —— 作者创作的本地优先开源 AI Skills 管理器 —— 通过
 
 在线 Demo 使用自动模式；手动模式是桌面版功能，下载后在创建任务时选择「手动」即可体验检查点暂停。
 
-- [前往在线 Demo](https://video.lichuanyang.top/zh/demo)
-- [下载桌面版](https://github.com/lcy362/agnes-video-generator)
+- [网页版](https://video.lichuanyang.top/zh/demo)
+- [下载版](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

@@ -15,7 +15,7 @@
 ## 🚀 เริ่มต้นอย่างรวดเร็ว
 
 - [[Getting-Started.th]] — จากการสมัครสมาชิกและรับ API key ฟรี ไปจนถึงวิดีโอ AI แรกของคุณ — ใช้เวลาเพียงไม่กี่นาที และไม่ต้องใช้บัตรเครดิต → <https://video.lichuanyang.top/th/guides/getting-started>
-- [[API-Key.th]] — ทุกความสามารถ AI ของ Agnes Video Generator ขับเคลื่อนโดย Agnes API ฟรี สมัครใน 3 นาที ตั้งค่าได้ 3 วิธี… → <https://video.lichuanyang.top/th/guides/api-key>
+- [[API-Key.th]] — Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the… → <https://video.lichuanyang.top/th/guides/api-key>
 - [[Demo.th]] — พิมพ์ Prompt แล้วสร้างวิดีโอและภาพ AI ได้ทันที → <https://video.lichuanyang.top/th/demo>
 - [[Studio.th]] — AI สร้างวิดีโอสั้น ๆ ออนไลน์ได้ฟรี นี่คือวิธีการเล่น: ไม่จำเป็นต้องดาวน์โหลดซอฟต์แวร์หรือแก้ไข… → <https://video.lichuanyang.top/th/studio>
 

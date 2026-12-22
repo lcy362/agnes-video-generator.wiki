@@ -56,7 +56,7 @@ OpenRouter объединяет модели множества поставщи
 
 После настройки бесплатной текстовой модели AI-сценарист, промпты сцен и промпты изображений работают через вашего поставщика, а генерация видео остаётся бесплатной.
 
-- [Открыть веб-Studio](https://video.lichuanyang.top/ru/studio)
+- [Веб-версия](https://video.lichuanyang.top/ru/studio)
 - [Руководство по самостоятельному хостингу](https://video.lichuanyang.top/ru/guides/self-hosting)
 
 ## Official Resources

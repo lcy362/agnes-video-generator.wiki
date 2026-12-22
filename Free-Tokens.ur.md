@@ -56,7 +56,7 @@ OpenRouter کئی وینڈرز کے ماڈلز کو ایک OpenAI ہم آہنگ 
 
 مفت ٹیکسٹ ماڈل ترتیب دینے کے بعد AI اسکرین رائٹنگ، سین پرامپٹس اور امیج پرامپٹس آپ کے ہی فراہم کنندہ سے جاتے ہیں، اور ویڈیو جنریشن مفت ہی رہتی ہے۔
 
-- [ویب Studio کھولیں](https://video.lichuanyang.top/ur/studio)
+- [ویب ورژن](https://video.lichuanyang.top/ur/studio)
 - [سیلف ہوسٹنگ گائیڈ](https://video.lichuanyang.top/ur/guides/self-hosting)
 
 ## Official Resources

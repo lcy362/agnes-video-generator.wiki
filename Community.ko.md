@@ -5,14 +5,14 @@
 
 Agnes 커뮤니티에 참여해 작품을 공유하고, 질문하고, 우리가 다음에 만들 콘텐츠를 함께 결정해 보세요.
 
-공식 커뮤니티를 준비 중입니다. 그때까지 GitHub Discussions에서 토론에 참여하고, AI 비디오·이미지 작품을 공유하거나 의견과 요청을 남겨주세요. AI 비디오에 자신 있는 분도 이제 막 시작한 분도 모두 환영합니다.
+Agnes 커뮤니티는 GitHub Discussions에서 열려 있고 활발히 운영됩니다. 작품 공유, 질문, 기능 제안, 다른 창작자 돕기 등 언제든 참여하세요. 대기 명단이나 공개 예정일은 없습니다.
 
 > 📖 **Official page:** [커뮤니티에 참여해 함께 AI 동영상을 만들어 보세요](https://video.lichuanyang.top/ko/community)
 > 🔗 **原文链接：** https://video.lichuanyang.top/ko/community
 
 ## Get Involved
 
-- **GitHub Discussions** — 공식 커뮤니티를 준비 중입니다. 그때까지 GitHub Discussions에서 토론에 참여하고, AI 비디오·이미지 작품을 공유하거나 의견과 요청을 남겨주세요. AI 비디오에 자신 있는 분도 이제 막 시작한 분도 모두 환영합니다.
+- **GitHub Discussions** — Agnes 커뮤니티는 GitHub Discussions에서 열려 있고 활발히 운영됩니다. 작품 공유, 질문, 기능 제안, 다른 창작자 돕기 등 언제든 참여하세요. 대기 명단이나 공개 예정일은 없습니다.
 
 [GitHub Discussions로 이동](https://github.com/lcy362/agnes-video-generator/discussions)
 

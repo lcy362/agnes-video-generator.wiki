@@ -5,7 +5,7 @@
 
 Teks-ke-video, video panjang kreatif, video naskah, video puisi, dan presenter digital — cara menulis tiap mode
 
-Sebelum menulis prompt, pikirkan dulu mode mana yang mau kamu pakai: text-to-video (deskripsi satu klip, bisa lampirkan gambar referensi untuk mengunci subjek), video panjang kreatif (garis cerita + daftar adegan), video naskah (naskah penuh otomatis dipecah), video puisi (pecah kalimat demi kalimat puisi asli hasilkan visual) atau penyiar digital (gambar referensi + naskah narasi, suara dan subtitle otomatis dibuat, lihat 「Narasi dan Subtitle」). Lima mode ini fokus penulisannya beda-beda, kami jelaskan satu per satu di bawah. Semua mode tunduk pada batas yang sama: sekitar 16 request/menit, maksimal 720p, satu adegan paling lama 20 detik.
+Sebelum menulis prompt, pikirkan dulu mode mana yang mau kamu pakai: text-to-video (deskripsi satu klip, bisa lampirkan gambar referensi untuk mengunci subjek), video panjang kreatif (garis cerita + daftar adegan), video naskah (naskah penuh otomatis dipecah), video puisi (pecah kalimat demi kalimat puisi asli hasilkan visual) atau penyiar digital (gambar referensi + naskah narasi, suara dan subtitle otomatis dibuat, lihat 「Narasi dan Subtitle」). Lima mode ini fokus penulisannya beda-beda, kami jelaskan satu per satu di bawah. Semua mode tunduk pada batas yang sama: sekitar 16 request/menit, maksimal 720p, satu adegan paling lama 4–12 detik.
 
 > 📖 **Official page:** [Cara Menulis Prompt untuk Lima Mode](https://video.lichuanyang.top/id/guides/prompt-tips)
 > 🔗 **原文链接：** https://video.lichuanyang.top/id/guides/prompt-tips
@@ -50,7 +50,7 @@ Buka dengan satu kalimat gaya: neon cyberpunk, gaya lukisan tinta. Gaya yang tet
 
 Tulis satu kalimat sesuai tips lalu tempel ke Demo, langsung jadi. Gratis.
 
-- [Buka demo →](https://video.lichuanyang.top/id/demo)
+- [Versi Web](https://video.lichuanyang.top/id/demo)
 
 ## Official Resources
 

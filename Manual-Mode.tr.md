@@ -105,8 +105,8 @@ Flint — aynı yazarın yerel-öncelikli, açık kaynaklı AI Skills yöneticis
 
 Çevrimiçi demo Otomatik Mod kullanır; Manuel Mod masaüstü özelliğidir — indirin ve görev oluştururken «Manuel» seçerek kontrol noktası duraklamalarını deneyimleyin.
 
-- [Çevrimiçi demoyu aç](https://video.lichuanyang.top/tr/demo)
-- [Masaüstü sürümünü indir](https://github.com/lcy362/agnes-video-generator)
+- [Web Sürümü](https://video.lichuanyang.top/tr/demo)
+- [İndirilebilir Sürüm](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

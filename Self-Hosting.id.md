@@ -90,7 +90,7 @@ Proyek dilengkapi panduan deployment AGENTS.md dengan daftar periksa verifikasi 
 
 Buka situs web resmi dan coba secara online gratis — tanpa perlu instalasi apa pun.
 
-[Coba online →](https://video.lichuanyang.top)
+[Versi Web](https://video.lichuanyang.top)
 
 ## Official Resources
 

@@ -5,7 +5,7 @@
 
 Testo in video, video lungo creativo, video manoscritto, video poetico e presentatore digitale, ognuno con la sua tecnica
 
-Prima di scrivere il prompt, pensa chiaramente quale modalità desideri utilizzare: video Vincent (descrizione in un singolo paragrafo, puoi anche allegare un'immagine di riferimento per bloccare il corpo principale), video lungo creativo (trama + elenco delle scene), video lungo manoscritto (intero manoscritto automaticamente diviso), video di poesia (dividere la poesia originale frase per frase per generare la schermata) o trasmissione digitale (immagine di riferimento + manoscritto orale, doppiaggio e sottotitoli vengono generati automaticamente, vedere "Narrazione e sottotitoli" per i dettagli). I cinque modelli di scrittura hanno ciascuno il proprio enfasi, che vengono discussi uno per uno di seguito. Tutte le modalità sono soggette allo stesso set di limiti: circa 16 richieste/minuto, fino a 720p, fino a 20 secondi per un singolo scatto.
+Prima di scrivere il prompt, pensa chiaramente quale modalità desideri utilizzare: video Vincent (descrizione in un singolo paragrafo, puoi anche allegare un'immagine di riferimento per bloccare il corpo principale), video lungo creativo (trama + elenco delle scene), video lungo manoscritto (intero manoscritto automaticamente diviso), video di poesia (dividere la poesia originale frase per frase per generare la schermata) o trasmissione digitale (immagine di riferimento + manoscritto orale, doppiaggio e sottotitoli vengono generati automaticamente, vedere "Narrazione e sottotitoli" per i dettagli). I cinque modelli di scrittura hanno ciascuno il proprio enfasi, che vengono discussi uno per uno di seguito. Tutte le modalità sono soggette allo stesso set di limiti: circa 16 richieste/minuto, fino a 720p, fino a 4–12 secondi per un singolo scatto.
 
 > 📖 **Official page:** [Scrivere prompt nei cinque modi](https://video.lichuanyang.top/it/guides/prompt-tips)
 > 🔗 **原文链接：** https://video.lichuanyang.top/it/guides/prompt-tips
@@ -50,7 +50,7 @@ Imposta nella prima riga lo stile di tutto il video: cyberpunk al neon, acquerel
 
 Scrivi una riga seguendo i consigli e incollala nella demo. Gratis.
 
-- [Apri la demo →](https://video.lichuanyang.top/it/demo)
+- [Versione Web](https://video.lichuanyang.top/it/demo)
 
 ## Official Resources
 

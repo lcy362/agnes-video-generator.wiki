@@ -85,12 +85,12 @@ Maliyet VRAM ve elektriktir: bir RTX 4090 yaklaşık $1.600, bulut GPU kiralama 
 
 Agnes Video Generator
 
-- Tek klip süresi en fazla 20 saniye (5/10/15/18/20 s seçenekleri, devam yok);
+- Tek klip süresi en fazla 4–12 saniye (4/5/6/8/10/12 s seçenekleri, devam yok);
 - Görüntüden videoya yalnızca 1 referans görseli kabul eder;
 - Çekimler arası tutarlılık yönetimi yok (her üretim bağımsızdır);
 - Ses parçası üretimi yok (anlatım son işlemede eklenir).
 
-Kısacası: Agnes modeli, "tek bölüm, tek referans görsel, en fazla ~20 saniye limiti" için ücretsiz bir anında üretim motorudur.
+Kısacası: Agnes modeli, "tek bölüm, tek referans görsel, en fazla 4–12 saniye limiti" için ücretsiz bir anında üretim motorudur.
 
 | Kamp | Temsilci | Fiyat | GPU? | En uygun |
 | --- | --- | --- | --- | --- |
@@ -139,7 +139,7 @@ Evet. Ücretsiz API destekli araçları kullanın (Agnes Video Generator) — ye
 
 **Agnes Video Generator nedir?**
 
-Agnes modeli API'sini çağıran ücretsiz bir yapay zekâ video web sitesi. GPU yok, tarayıcı tabanlı. Klip başına ~20 saniyeye kadar, tek referans görsel, tutarlılık yönetimi yok.
+Agnes modeli API'sini çağıran ücretsiz bir yapay zekâ video web sitesi. GPU yok, tarayıcı tabanlı. Klip başına 4–12 saniyeye kadar, tek referans görsel, tutarlılık yönetimi yok.
 
 **Yeni başlayan hangisini seçmeli?**
 

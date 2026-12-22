@@ -105,8 +105,8 @@
 
 يستخدم العرض التوضيحي عبر الإنترنت الوضع التلقائي؛ الوضع اليدوي ميزة سطح المكتب — نزّله واختر «يدوي» عند إنشاء مهمة لتجربة نقاط التحقق.
 
-- [افتح العرض التوضيحي](https://video.lichuanyang.top/ar/demo)
-- [نزّل إصدار سطح المكتب](https://github.com/lcy362/agnes-video-generator)
+- [نسخة الويب](https://video.lichuanyang.top/ar/demo)
+- [نسخة قابلة للتنزيل](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

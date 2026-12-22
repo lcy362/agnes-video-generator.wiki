@@ -52,7 +52,7 @@ Após uma pausa no modo manual, escolha o canal «Agente externo», envie o prom
 
 Baixe a versão desktop para experimentar o modo manual, junto com ferramentas de IA gratuitas para resultados mais controláveis.
 
-- [Abrir demo online](https://video.lichuanyang.top/pt/demo)
+- [Versão Web](https://video.lichuanyang.top/pt/demo)
 
 ## Official Resources
 

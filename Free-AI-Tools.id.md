@@ -52,7 +52,7 @@ Setelah jeda di Mode Manual, pilih kanal «Agen Eksternal», kirim prompt kolabo
 
 Unduh versi desktop untuk mencoba Mode Manual, dipadukan dengan alat AI gratis untuk hasil yang lebih terkendali.
 
-- [Buka demo online](https://video.lichuanyang.top/id/demo)
+- [Versi Web](https://video.lichuanyang.top/id/demo)
 
 ## Official Resources
 

@@ -52,7 +52,7 @@ Sau khi tạm dừng ở chế độ thủ công, chọn kênh «Tác nhân bên
 
 Tải bản desktop để trải nghiệm chế độ thủ công, kết hợp công cụ AI miễn phí cho kết quả dễ kiểm soát hơn.
 
-- [Mở demo trực tuyến](https://video.lichuanyang.top/vi/demo)
+- [Phiên bản Web](https://video.lichuanyang.top/vi/demo)
 
 ## Official Resources
 

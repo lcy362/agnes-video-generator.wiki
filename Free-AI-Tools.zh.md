@@ -52,7 +52,7 @@
 
 下载桌面版体验手动模式，配合免费 AI 工具获得更可控的成片效果。
 
-- [前往在线 Demo](https://video.lichuanyang.top/zh/demo)
+- [网页版](https://video.lichuanyang.top/zh/demo)
 
 ## Official Resources
 

@@ -56,7 +56,7 @@ OpenRouter riunisce i modelli di molti fornitori dietro un unico endpoint compat
 
 Una volta configurato il modello di testo gratuito, sceneggiatura IA, prompt di scena e prompt immagine passano dal tuo provider, e la generazione video resta gratuita.
 
-- [Apri lo Studio web](https://video.lichuanyang.top/it/studio)
+- [Versione Web](https://video.lichuanyang.top/it/studio)
 - [Guida al self-hosting](https://video.lichuanyang.top/it/guides/self-hosting)
 
 ## Official Resources

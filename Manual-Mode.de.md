@@ -105,8 +105,8 @@ Flint — ein lokaler, Open-Source AI-Skills-Manager desselben Autors — zentra
 
 Die Online-Demo nutzt den Auto-Modus; der manuelle Modus ist eine Desktop-Funktion — laden Sie sie herunter und wählen Sie bei der Aufgabenerstellung »Manuell«, um Checkpoint-Pausen zu erleben.
 
-- [Online-Demo öffnen](https://video.lichuanyang.top/de/demo)
-- [Desktop-Version herunterladen](https://github.com/lcy362/agnes-video-generator)
+- [Web-Version](https://video.lichuanyang.top/de/demo)
+- [Download-Version](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

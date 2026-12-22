@@ -5,7 +5,7 @@
 
 Teksto sa video, malikhaing mahabang video, video ng manuskrito, video ng tula, at digital presenter — ang paraan sa bawat isa
 
-Bago magsulat ng mga prompt na salita, pag-isipang mabuti kung aling mode ang gusto mong gamitin: Vincent video (solong paglalarawan, maaari mo ring ilakip ang isang reference na larawan upang i-lock ang paksa), malikhaing mahabang video (storyline + listahan ng eksena), mahabang video ng manuskrito (awtomatikong hatiin ang buong manuskrito), video ng tula (hatiin ang orihinal na tula sa pamamagitan ng pangungusap upang makabuo ng screen) o digital oral broadcast (sumangguni sa larawan ng larawan + oral broadcast manuskrito, awtomatikong bubuo ng dubbing at subtitle, tingnan ang "Salaysay at Subtitle" para sa mga detalye). Ang bawat isa sa limang mode ng pagsulat ay may sariling diin, na isa-isa nating tatalakayin sa ibaba. Ang lahat ng mga mode ay napapailalim sa parehong hanay ng mga limitasyon: humigit-kumulang 16 na kahilingan/minuto, hanggang sa 720p, at hanggang sa 20 segundo para sa isang shot.
+Bago magsulat ng mga prompt na salita, pag-isipang mabuti kung aling mode ang gusto mong gamitin: Vincent video (solong paglalarawan, maaari mo ring ilakip ang isang reference na larawan upang i-lock ang paksa), malikhaing mahabang video (storyline + listahan ng eksena), mahabang video ng manuskrito (awtomatikong hatiin ang buong manuskrito), video ng tula (hatiin ang orihinal na tula sa pamamagitan ng pangungusap upang makabuo ng screen) o digital oral broadcast (sumangguni sa larawan ng larawan + oral broadcast manuskrito, awtomatikong bubuo ng dubbing at subtitle, tingnan ang "Salaysay at Subtitle" para sa mga detalye). Ang bawat isa sa limang mode ng pagsulat ay may sariling diin, na isa-isa nating tatalakayin sa ibaba. Ang lahat ng mga mode ay napapailalim sa parehong hanay ng mga limitasyon: humigit-kumulang 16 na kahilingan/minuto, hanggang sa 720p, at hanggang sa 4–12 segundo para sa isang shot.
 
 > 📖 **Official page:** [Paano Isulat ang Prompt sa Limang Mode](https://video.lichuanyang.top/tl/guides/prompt-tips)
 > 🔗 **原文链接：** https://video.lichuanyang.top/tl/guides/prompt-tips
@@ -50,7 +50,7 @@ Buksan ang isang pangungusap na nagtatakda ng buong estilo: neon cyberpunk, pint
 
 Sumulat ng isang linya ayon sa mga tip, i-paste sa Demo, at bumuo agad. Libre.
 
-- [Buksan ang Demo →](https://video.lichuanyang.top/tl/demo)
+- [Bersyong Web](https://video.lichuanyang.top/tl/demo)
 
 ## Official Resources
 

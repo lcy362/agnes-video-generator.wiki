@@ -5,14 +5,14 @@
 
 Tritt der Agnes-Community bei, um deine Werke zu teilen, Fragen zu stellen und mitzuentscheiden, was wir als Nächstes bauen.
 
-Wir bereiten die offizielle Community vor. Bis dahin bist du herzlich eingeladen, dich auf GitHub Discussions zu beteiligen, deine Werke zu teilen und Feedback zu geben.
+Die Agnes Community ist auf GitHub Discussions offen und aktiv: teile deine Werke, stelle Fragen, schlage Funktionen vor und hilf anderen. Mach jederzeit mit — ohne Warteliste und ohne Starttermin.
 
 > 📖 **Official page:** [Tritt der Community bei und erstelle gemeinsam KI-Videos](https://video.lichuanyang.top/de/community)
 > 🔗 **原文链接：** https://video.lichuanyang.top/de/community
 
 ## Get Involved
 
-- **GitHub Discussions** — Wir bereiten die offizielle Community vor. Bis dahin bist du herzlich eingeladen, dich auf GitHub Discussions zu beteiligen, deine Werke zu teilen und Feedback zu geben.
+- **GitHub Discussions** — Die Agnes Community ist auf GitHub Discussions offen und aktiv: teile deine Werke, stelle Fragen, schlage Funktionen vor und hilf anderen. Mach jederzeit mit — ohne Warteliste und ohne Starttermin.
 
 [Zu GitHub Discussions](https://github.com/lcy362/agnes-video-generator/discussions)
 

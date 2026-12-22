@@ -85,12 +85,12 @@ Coût : VRAM et électricité. RTX 4090 ~1 600$, cloud ~0,34$/h. « Logiciel gra
 
 Agnes Video Generator
 
-- jusqu'à 20 s par clip (5/10/15/18/20 s au choix, pas de continuation) ;
+- jusqu'à 4–12 s par clip (4/5/6/8/10/12 s au choix, pas de continuation) ;
 - Image-vers-vidéo : 1 référence seule ;
 - Pas de cohérence inter-plans ;
 - Pas de génération audio.
 
-Agnes : moteur gratuit instantané pour « un segment, une référence, jusqu'à ~20s ».
+Agnes : moteur gratuit instantané pour « un segment, une référence, jusqu'à 4–12s ».
 
 | Camp | Représentant | Tarif | GPU ? | Pour qui |
 | --- | --- | --- | --- | --- |

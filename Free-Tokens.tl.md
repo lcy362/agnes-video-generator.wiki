@@ -56,7 +56,7 @@ Pinagsasama ng OpenRouter ang mga modelo ng maraming vendor sa isang OpenAI-comp
 
 Kapag na-configure na ang libreng text model, ang AI scriptwriting, scene prompts at image prompts ay dumadaan sa provider mo, at libre pa rin ang paggawa ng video.
 
-- [Buksan ang web Studio](https://video.lichuanyang.top/tl/studio)
+- [Bersyong Web](https://video.lichuanyang.top/tl/studio)
 - [Gabay sa self-hosting](https://video.lichuanyang.top/tl/guides/self-hosting)
 
 ## Official Resources

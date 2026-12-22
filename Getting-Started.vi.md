@@ -36,7 +36,7 @@ Mọi điểm vào dùng chung mô hình miễn phí và khóa giống nhau, nê
 
 ## Miễn phí, có giới hạn hợp lý
 
-Một khóa miễn phí là đủ. API miễn phí giới hạn 16 lần gọi mỗi phút và mỗi kết quả tối đa 720p, cụ thể 20 giây. Dư dững để trải nghiệm hàng ngày — nếu vượt giới hạn, chỉ cần đợi vài giây.
+Một khóa miễn phí là đủ. API miễn phí giới hạn 16 lần gọi mỗi phút và mỗi kết quả tối đa 720p, cụ thể 4–12 giây. Dư dững để trải nghiệm hàng ngày — nếu vượt giới hạn, chỉ cần đợi vài giây.
 
 ## Nên học gì tiếp theo
 

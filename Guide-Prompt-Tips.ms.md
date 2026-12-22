@@ -5,7 +5,7 @@
 
 Teks→video, video panjang kreatif, video manuskrip, video puisi, penyampai digital — cara menulis setiap mod
 
-Sebelum menulis prompt, fikirkan dahulu mod mana yang anda nak guna: teks-ke-video (penerangan satu klip, boleh lampirkan imej rujukan untuk kunci subjek), video panjang kreatif (garis cerita + senarai babak), video manuskrip (manuskrip penuh auto pecah), video puisi (pecah ayat demi ayat puisi asal jana visual) atau penyiar digital (imej rujukan + manuskrip bersuara, suara dan sari kata auto jana, lihat 「Suara Latar dan Sari Kata」). Lima mod ini fokus penulisan masing-masing berbeza, kami terangkan satu per satu di bawah. Semua mod tertakluk kepada had yang sama: lebih kurang 16 permintaan/minit, maksimum 720p, satu babak paling lama 20 saat.
+Sebelum menulis prompt, fikirkan dahulu mod mana yang anda nak guna: teks-ke-video (penerangan satu klip, boleh lampirkan imej rujukan untuk kunci subjek), video panjang kreatif (garis cerita + senarai babak), video manuskrip (manuskrip penuh auto pecah), video puisi (pecah ayat demi ayat puisi asal jana visual) atau penyiar digital (imej rujukan + manuskrip bersuara, suara dan sari kata auto jana, lihat 「Suara Latar dan Sari Kata」). Lima mod ini fokus penulisan masing-masing berbeza, kami terangkan satu per satu di bawah. Semua mod tertakluk kepada had yang sama: lebih kurang 16 permintaan/minit, maksimum 720p, satu babak paling lama 4–12 saat.
 
 > 📖 **Official page:** [Cara Menulis Prompt untuk Lima Mod](https://video.lichuanyang.top/ms/guides/prompt-tips)
 > 🔗 **原文链接：** https://video.lichuanyang.top/ms/guides/prompt-tips
@@ -50,7 +50,7 @@ Buka dengan satu ayat gaya keseluruhan, misalnya «neon cyberpunk» atau «lukis
 
 Tulis satu baris mengikut tip ini dan tampal di Demo untuk generasi segera.
 
-- [Buka demo →](https://video.lichuanyang.top/ms/demo)
+- [Versi Web](https://video.lichuanyang.top/ms/demo)
 
 ## Official Resources
 

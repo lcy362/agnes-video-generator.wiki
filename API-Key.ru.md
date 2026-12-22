@@ -1,50 +1,50 @@
 > 🌐 **Languages:** [中文](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.zh) · [English](https://github.com/lcy362/agnes-video-generator/wiki/API-Key) · [Русский](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ru) · [日本語](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ja) · [한국어](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ko) · [Bahasa Melayu](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ms) · [Bahasa Indonesia](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.id) · [Deutsch](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.de) · [Français](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.fr) · [Nederlands](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.nl) · [Español](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.es)
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Português](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.pt) · [Italiano](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.it) · [हिन्दी](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.hi) · [Türkçe](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.tr) · [Tiếng Việt](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.vi) · [বাংলা](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.bn) · [ไทย](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.th) · [Filipino](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.tl) · [العربية](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ar) · [اردو](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.ur) · [فارسی](https://github.com/lcy362/agnes-video-generator/wiki/API-Key.fa)
 
-# Бесплатный API-ключ Agnes AI — полное руководство
+# Get a Free Agnes AI API Key — Complete Guide
 
-Все ИИ-возможности Agnes Video Generator работают на бесплатном API Agnes. Зарегистрируйтесь за 3 минуты, настройте тремя способами и начните создавать ИИ-видео бесплатно.
+Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the website takes one paste, and only self-hosting needs extra configuration.
 
-> 📖 **Official page:** [Бесплатный API-ключ Agnes AI — полное руководство](https://video.lichuanyang.top/ru/guides/api-key)
+> 📖 **Official page:** [Get a Free Agnes AI API Key — Complete Guide](https://video.lichuanyang.top/ru/guides/api-key)
 > 🔗 **原文链接：** https://video.lichuanyang.top/ru/guides/api-key
 
-## Как получить ключ
+## Step 1 (both routes): sign up and get a free key
 
-1. **Откройте страницу регистрации**
+1. **Open the sign-up page**
 
-Перейдите на platform.agnes-ai.com и зарегистрируйтесь по почте — полностью бесплатно, без банковской карты.
-2. **Откройте управление ключами**
+Go to platform.agnes-ai.com and register with your email — completely free, no credit card required.
+2. **Open key management**
 
-После входа найдите «API Key» или «Управление ключами» в консоли.
-3. **Создайте и скопируйте ключ**
+After logging in, find "API Key" or "Key Management" in the console.
+3. **Create and copy your key**
 
-Нажмите «Создать» и скопируйте API-ключ — длинную строку из букв и цифр. Храните в безопасном месте.
-4. **Начните использовать бесплатно**
+Click create, then copy your API key — a long string of letters and numbers. Keep it somewhere safe; it may not be shown in full again after you close the page.
+4. **Keep the key on your clipboard**
 
-Вставьте ключ в веб-интерфейс или задайте как переменную окружения — и генерируйте видео бесплатно, без ограничений. (макс. 16 запросов в минуту)
+Now pick the route that matches you: A if you use this website, B if you deployed the project yourself.
 
-## Три способа настройки
+## Three ways to configure (self-hosted only)
 
-Выберите любой — новичкам рекомендуем способ 1.
+Pick any one. Note that these addresses belong to your local service (localhost:8765 by default), not to this website.
 
-### Способ 1: вставить в веб-интерфейс (рекомендуется новичкам)
+### Method 1: paste into the local Web UI
 
-После запуска откройте http://localhost:8765, вставьте ключ в поле вверху страницы и сохраните — он действует сразу.
+After the service starts, open http://localhost:8765, paste the key into the input at the top of the page and save — it takes effect immediately.
 
 
-### Способ 2: переменная окружения AGNES_API_KEY
+### Method 2: environment variable AGNES_API_KEY
 
-Подходит для Docker и серверного развёртывания — ключ не попадает в интерфейс.
+Best for Docker and server deployments — the key never lands in the UI.
 
 ```bash
 export AGNES_API_KEY="your-api-key"
-# Или перед командой запуска:
+# Or prefix the start command:
 AGNES_API_KEY=your-api-key ./start.sh
 ```
 
-### Способ 3: настройка через API
+### Method 3: set it through the local API
 
-Эквивалентно заполнению в веб-интерфейсе — удобно для скриптов.
+Equivalent to filling in the local Web UI — good for scripted configuration.
 
 ```bash
 curl -X POST http://localhost:8765/api/config \
@@ -52,23 +52,23 @@ curl -X POST http://localhost:8765/api/config \
   -d '{"api_key": "your-api-key"}'
 ```
 
-## Как проверить, что ключ работает
+## How to tell the key works
 
-- Сохраните и запустите генерацию — при неверном ключе генерация вернёт ошибку 401.
-- Не копируйте лишние пробелы вокруг ключа — лишний пробел ломает авторизацию.
+- Website: after saving, a green "Saved" label appears next to the panel title — just start generating.
+- Self-hosted: generate once after starting the service; a 401 response means the key is wrong or the environment variable was not picked up.
+- Don't copy extra spaces around the key — a single stray space breaks authentication.
 
-## Где использовать ключ
+## Where else the key works
 
-- Онлайн-демо на официальном сайте (без установки — вставьте ключ и вперёд)
-- Локально развёрнутый Agnes Video Generator (см. руководство по самостоятельному развёртыванию)
-- Веб-студия (собирайте сцены в браузере)
-- Прямые вызовы API Agnes (см. документацию и руководство по вызовам)
+- This website: the online studio and Studio page (no install, key stays in your browser)
+- Self-hosted / local deployment: the same key works for your local service — see the self-hosting guide
+- Direct Agnes API calls: see the API docs
 
-## Готово за 3 минуты — начинайте творить
+## Done in 3 minutes — start creating now
 
-Получив ключ, быстрее всего попробовать в официальном онлайн-демо — устанавливать ничего не нужно.
+Once you have the key, the fastest way to try it is the online studio on this site — nothing to install.
 
-[Открыть онлайн-демо →](https://video.lichuanyang.top/ru/demo)
+[Веб-версия](https://video.lichuanyang.top/ru/demo)
 
 ## Official Resources
 

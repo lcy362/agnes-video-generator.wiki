@@ -56,7 +56,7 @@ OpenRouter는 여러 업체의 모델을 하나의 OpenAI 호환 엔드포인트
 
 무료 텍스트 모델을 설정하면 AI 시나리오, 장면 프롬프트, 이미지 프롬프트가 모두 내 공급자를 거치고 영상 생성은 그대로 무료입니다.
 
-- [웹 Studio 열기](https://video.lichuanyang.top/ko/studio)
+- [웹 버전](https://video.lichuanyang.top/ko/studio)
 - [셀프 호스팅 안내](https://video.lichuanyang.top/ko/guides/self-hosting)
 
 ## Official Resources

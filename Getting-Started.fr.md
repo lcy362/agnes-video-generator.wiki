@@ -36,7 +36,7 @@ Tous les points d'entrée partagent le même modèle gratuit et la même clé �
 
 ## Gratuit, avec une limite raisonnable
 
-Une simple clé gratuite suffit. L'API gratuite est limitée à 16 requêtes par minute, chaque sortie pouvant atteindre 720p et des plans d'au plus 20 secondes. C'est amplement suffisant pour vos expérimentations quotidiennes — en cas de limite atteinte, patientez quelques secondes.
+Une simple clé gratuite suffit. L'API gratuite est limitée à 16 requêtes par minute, chaque sortie pouvant atteindre 720p et des plans d'au plus 4–12 secondes. C'est amplement suffisant pour vos expérimentations quotidiennes — en cas de limite atteinte, patientez quelques secondes.
 
 ## Quoi apprendre ensuite
 

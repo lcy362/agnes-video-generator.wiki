@@ -15,7 +15,7 @@ Bu wiki'deki her sayfa resmi bir sayfaya karşılık gelir ve web sitesindeki ka
 ## 🚀 Hızlı Başlangıç
 
 - [[Getting-Started.tr]] — Kayıt olmaktan ve ücretsiz API anahtarı almaktan ilk AI videonuza kadar — yalnızca birkaç dakika ve kredi kartı… → <https://video.lichuanyang.top/tr/guides/getting-started>
-- [[API-Key.tr]] — Agnes Video Generator'ın tüm AI yetenekleri ücretsiz Agnes API ile çalışır. 3 dakikada kayıt olun, üç şekilde… → <https://video.lichuanyang.top/tr/guides/api-key>
+- [[API-Key.tr]] — Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the… → <https://video.lichuanyang.top/tr/guides/api-key>
 - [[Demo.tr]] — Bir prompt girin ve anında yapay zekâ videoları ve görselleri oluşturun → <https://video.lichuanyang.top/tr/demo>
 - [[Studio.tr]] — Yapay zeka çevrimiçi olarak ücretsiz olarak kısa videolar oluşturur ve bu oynanış şeklidir: yazılım indirmenize veya… → <https://video.lichuanyang.top/tr/studio>
 

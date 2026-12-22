@@ -52,7 +52,7 @@ ByteDance の AI コーディングツール。コードの作成・リファク
 
 デスクトップ版をダウンロードして手動モードを体験し、無料 AI ツールと組み合わせてより制御しやすい成果を得ましょう。
 
-- [オンライン Demo へ](https://video.lichuanyang.top/ja/demo)
+- [ウェブ版](https://video.lichuanyang.top/ja/demo)
 
 ## Official Resources
 

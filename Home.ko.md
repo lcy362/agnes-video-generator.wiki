@@ -15,7 +15,7 @@
 ## 🚀 빠른 시작
 
 - [[Getting-Started.ko]] — 가입과 무료 API 키 발급부터 첫 AI 영상 생성까지 — 몇 분이면 되고 신용카드는 필요 없습니다. → <https://video.lichuanyang.top/ko/guides/getting-started>
-- [[API-Key.ko]] — Agnes Video Generator의 모든 AI 기능은 무료 Agnes API로 구동됩니다. 3분 등록, 세 가지 설정 방법, 제로 비용으로 AI 영상 제작을 시작하세요. → <https://video.lichuanyang.top/ko/guides/api-key>
+- [[API-Key.ko]] — Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the… → <https://video.lichuanyang.top/ko/guides/api-key>
 - [[Demo.ko]] — 프롬프트를 입력하고 AI 비디오와 이미지를 생성하세요 → <https://video.lichuanyang.top/ko/demo>
 - [[Studio.ko]] — AI는 무료로 온라인으로 짧은 비디오를 생성합니다. 소프트웨어를 다운로드할 필요도 없고, 편집할 필요도 없고, 브라우저에 직접 텍스트 아이디어(스토리, 제품 소개, 구강 방송 스크립트 모두 가능)를 입력하면 AI가… → <https://video.lichuanyang.top/ko/studio>
 

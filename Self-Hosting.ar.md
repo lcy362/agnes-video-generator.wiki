@@ -90,7 +90,7 @@ cd agnes-video-generator
 
 افتح الموقع الرسمي وجرّبه عبر الإنترنت مجانًا — دون الحاجة إلى تثبيت.
 
-[جرّبه عبر الإنترنت ←](https://video.lichuanyang.top)
+[نسخة الويب](https://video.lichuanyang.top)
 
 ## Official Resources
 

@@ -42,7 +42,7 @@ Semua video AI melalui aliran kerja universal 11 peringkat. Perbezaannya terleta
 
 ## 4. Jenis Output Terbaik Agnes Video Generator
 
-Ringkasan: Agnes Video Generator cemerlang dalam **babak promosi, animasi puisi, bahan e-dagang, babak tunggal drama pendek dan penyiar digital** — babak tunggal bebas, satu avatar, sehingga ~20 saat. Gaya anime kuat dan konsistensi berbilang watak memerlukan alat luaran.
+Ringkasan: Agnes Video Generator cemerlang dalam **babak promosi, animasi puisi, bahan e-dagang, babak tunggal drama pendek dan penyiar digital** — babak tunggal bebas, satu avatar, sehingga 4–12 saat. Gaya anime kuat dan konsistensi berbilang watak memerlukan alat luaran.
 
 ## 5. Soalan Lazim
 
@@ -68,7 +68,7 @@ Sememangnya. Alat percuma seperti Agnes Video Generator menawarkan halangan sifa
 
 **Apa yang boleh dihasilkan oleh Agnes Video Generator?**
 
-Terbaik dalam babak promosi, animasi puisi, e-dagang, babak tunggal drama — di bawah 20 saat, tanpa keperluan konsistensi.
+Terbaik dalam babak promosi, animasi puisi, e-dagang, babak tunggal drama — di bawah 4–12 saat, tanpa keperluan konsistensi.
 
 ## Ke mana seterusnya?
 

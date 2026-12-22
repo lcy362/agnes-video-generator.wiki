@@ -18,7 +18,7 @@ Der Sprecher-Modus benötigt nur ein Referenzbild eines digitalen Menschen, um e
 
 ## Normales Text-zu-Video: standardmäßig keine Sprachausgabe
 
-Wenn Sie lediglich einen Text-Prompt in ein Video verwandeln und niemand im Bild spricht, enthält das Ergebnis weder automatischen Ton noch Untertitel. Sie erhalten nur sauberes Bildmaterial und übernehmen Sprachausgabe sowie Untertitel selbst in Ihrem Schnittprogramm. Beachten Sie auch die Generierungslimits: bis zu 15–20 Sekunden pro Clip, 720p-Auflösung und ein Rate-Limit von 16 Anfragen pro Minute.
+Wenn Sie lediglich einen Text-Prompt in ein Video verwandeln und niemand im Bild spricht, enthält das Ergebnis weder automatischen Ton noch Untertitel. Sie erhalten nur sauberes Bildmaterial und übernehmen Sprachausgabe sowie Untertitel selbst in Ihrem Schnittprogramm. Beachten Sie auch die Generierungslimits: bis zu 4–12 Sekunden pro Clip, 720p-Auflösung und ein Rate-Limit von 16 Anfragen pro Minute.
 
 ## Wie füge ich Untertitel hinzu?
 
@@ -28,7 +28,7 @@ Normale Text-zu-Video-Clips haben keine Untertitel: Brennen Sie die Untertitel n
 
 Sowohl die Online-Demo als auch Studio bieten einen Einstieg in den Sprecher-Modus, und /api-docs stellt die vollständige API bereit. Erstellen Sie jetzt aus einem Bild ein vertontes Präsentator-Video.
 
-- [Demo ausprobieren](https://video.lichuanyang.top/de/demo)
+- [Web-Version](https://video.lichuanyang.top/de/demo)
 
 ## Official Resources
 

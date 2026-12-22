@@ -42,7 +42,7 @@ Tüm yapay zekâ videoları 11 aşamalı evrensel bir iş akışından geçer. F
 
 ## 4. Agnes Video Generator'ın En İyi Çıktı Türleri
 
-Özet: Agnes Video Generator **tanıtım çekimleri, şiir animasyonu, e-ticaret malzemesi, kısa dizi tek çekimleri ve dijital sunucu** alanlarında öne çıkar — bağımsız tek çekim, tek avatar, en fazla ~20 saniye. Güçlü anime tarzı ve çok karakterli tutarlılık dış araçlar gerektirir.
+Özet: Agnes Video Generator **tanıtım çekimleri, şiir animasyonu, e-ticaret malzemesi, kısa dizi tek çekimleri ve dijital sunucu** alanlarında öne çıkar — bağımsız tek çekim, tek avatar, en fazla 4–12 saniye. Güçlü anime tarzı ve çok karakterli tutarlılık dış araçlar gerektirir.
 
 ## 5. SSS
 
@@ -68,7 +68,7 @@ Kesinlikle. Agnes Video Generator gibi ücretsiz araçlar sıfır engel sunar �
 
 **Agnes Video Generator neler yapabilir?**
 
-En iyi olduğu alanlar: tanıtım çekimleri, şiir animasyonu, e-ticaret, tek dizi çekimleri — 20 saniyenin altında, tutarlılık gerekmez.
+En iyi olduğu alanlar: tanıtım çekimleri, şiir animasyonu, e-ticaret, tek dizi çekimleri — 4–12 saniyenin altında, tutarlılık gerekmez.
 
 ## Sırada ne var?
 

@@ -56,7 +56,7 @@ OpenRouter bündelt Modelle vieler Anbieter hinter einem OpenAI-kompatiblen Endp
 
 Ist das kostenlose Textmodell konfiguriert, laufen KI-Drehbuch, Szenen-Prompts und Bild-Prompts über Ihren eigenen Anbieter, und die Videoerzeugung bleibt kostenlos.
 
-- [Web-Studio öffnen](https://video.lichuanyang.top/de/studio)
+- [Web-Version](https://video.lichuanyang.top/de/studio)
 - [Self-Hosting-Anleitung](https://video.lichuanyang.top/de/guides/self-hosting)
 
 ## Official Resources

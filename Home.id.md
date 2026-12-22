@@ -15,7 +15,7 @@ Setiap halaman wiki ini bersesuaian dengan halaman resmi dan menyertakan tautan 
 ## 🚀 Mulai Cepat
 
 - [[Getting-Started.id]] — Dari pendaftaran dan kunci API gratis hingga video AI pertamamu — hanya butuh beberapa menit dan tanpa kartu kredit. → <https://video.lichuanyang.top/id/guides/getting-started>
-- [[API-Key.id]] — Semua kemampuan AI Agnes Video Generator didukung API Agnes gratis. Daftar dalam 3 menit, konfigurasi dengan tiga cara,… → <https://video.lichuanyang.top/id/guides/api-key>
+- [[API-Key.id]] — Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the… → <https://video.lichuanyang.top/id/guides/api-key>
 - [[Demo.id]] — Masukkan prompt dan hasilkan video dan gambar AI → <https://video.lichuanyang.top/id/demo>
 - [[Studio.id]] — Video pendek AI gratis online, maksudnya begini: tidak perlu download software, tidak perlu jago editing, langsung… → <https://video.lichuanyang.top/id/studio>
 

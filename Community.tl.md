@@ -5,14 +5,14 @@
 
 Sumali sa Agnes community upang ibahagi ang iyong mga likha, magtanong, at tumulong sa paghubog ng susunod naming gagawin.
 
-Inihahanda namin ang official community. Samantala, malaya kang sumali sa discussion, ibahagi ang iyong mga gawa, at magbigay ng feedback sa GitHub Discussions.
+Bukas at aktibo ang komunidad ng Agnes sa GitHub Discussions: ibahagi ang iyong mga likha, magtanong, magmungkahi ng mga feature, at tulungan ang ibang creator. Sumali kahit kailan — walang waitlist at walang petsa ng paglulunsad.
 
 > 📖 **Official page:** [Sumali sa community at sabay-sabay tayong gumawa ng AI videos](https://video.lichuanyang.top/tl/community)
 > 🔗 **原文链接：** https://video.lichuanyang.top/tl/community
 
 ## Get Involved
 
-- **GitHub Discussions** — Inihahanda namin ang official community. Samantala, malaya kang sumali sa discussion, ibahagi ang iyong mga gawa, at magbigay ng feedback sa GitHub Discussions.
+- **GitHub Discussions** — Bukas at aktibo ang komunidad ng Agnes sa GitHub Discussions: ibahagi ang iyong mga likha, magtanong, magmungkahi ng mga feature, at tulungan ang ibang creator. Sumali kahit kailan — walang waitlist at walang petsa ng paglulunsad.
 
 [Pumunta sa GitHub Discussions](https://github.com/lcy362/agnes-video-generator/discussions)
 

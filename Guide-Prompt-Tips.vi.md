@@ -5,7 +5,7 @@
 
 Văn bản→video, video dài sáng tạo, video bản thảo, video thơ, người dẫn chương trình — cách viết từng chế độ
 
-Trước khi viết lời nhắc nhở, hãy suy nghĩ xem bạn muốn sử dụng chế độ nào: video Vincent (mô tả đơn đoạn, cũng có thể đính kèm hình ảnh tham khảo để khóa chủ thể), video dài sáng tạo (mạch truyện + danh sách cảnh), video dài bản thảo (toàn bộ bản thảo được tự động chia thành đoạn), video thơ (chia bài thơ gốc từng câu để tạo ra hình ảnh) hoặc phát sóng bằng miệng kỹ thuật số (tham khảo hình ảnh + bản thảo bằng miệng, lồng tiếng và phụ đề được tạo tự động, xem "Tường thuật và phụ đề" để biết chi tiết). Mỗi phương pháp viết của năm chế độ đều có trọng tâm riêng, chúng tôi sẽ thảo luận từng cái một bên dưới. Tất cả các chế độ đều tuân theo cùng một bộ giới hạn: khoảng 16 yêu cầu/phút, tối đa 720p và tối đa 20 giây cho một cảnh quay.
+Trước khi viết lời nhắc nhở, hãy suy nghĩ xem bạn muốn sử dụng chế độ nào: video Vincent (mô tả đơn đoạn, cũng có thể đính kèm hình ảnh tham khảo để khóa chủ thể), video dài sáng tạo (mạch truyện + danh sách cảnh), video dài bản thảo (toàn bộ bản thảo được tự động chia thành đoạn), video thơ (chia bài thơ gốc từng câu để tạo ra hình ảnh) hoặc phát sóng bằng miệng kỹ thuật số (tham khảo hình ảnh + bản thảo bằng miệng, lồng tiếng và phụ đề được tạo tự động, xem "Tường thuật và phụ đề" để biết chi tiết). Mỗi phương pháp viết của năm chế độ đều có trọng tâm riêng, chúng tôi sẽ thảo luận từng cái một bên dưới. Tất cả các chế độ đều tuân theo cùng một bộ giới hạn: khoảng 16 yêu cầu/phút, tối đa 720p và tối đa 4–12 giây cho một cảnh quay.
 
 > 📖 **Official page:** [Cách viết Prompt cho năm chế độ](https://video.lichuanyang.top/vi/guides/prompt-tips)
 > 🔗 **原文链接：** https://video.lichuanyang.top/vi/guides/prompt-tips
@@ -50,7 +50,7 @@ Mở đầu bằng một câu khóa toàn bộ phong cách: «neon cyberpunk», 
 
 Viết một câu theo gợi ý và dán vào Demo để tạo video ngay. Miễn phí.
 
-- [Mở demo →](https://video.lichuanyang.top/vi/demo)
+- [Phiên bản Web](https://video.lichuanyang.top/vi/demo)
 
 ## Official Resources
 

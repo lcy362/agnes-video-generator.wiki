@@ -15,7 +15,7 @@ Ang bawat pahina sa wiki na ito ay tumutugma sa isang opisyal na pahina at may k
 ## 🚀 Mabilis na Pagsisimula
 
 - [[Getting-Started.tl]] — Mula sa pagrehistro at pagkuha ng libreng API key hanggang sa unang AI video mo — ilang minuto lang at hindi kailangan… → <https://video.lichuanyang.top/tl/guides/getting-started>
-- [[API-Key.tl]] — Lahat ng AI capabilities ng Agnes Video Generator ay pinapagana ng libreng Agnes API. Mag-register sa 3 minuto para… → <https://video.lichuanyang.top/tl/guides/api-key>
+- [[API-Key.tl]] — Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the… → <https://video.lichuanyang.top/tl/guides/api-key>
 - [[Demo.tl]] — Maglagay ng prompt at agad na bumuo ng AI videos at images → <https://video.lichuanyang.top/tl/demo>
 - [[Studio.tl]] — Ang AI ay bumubuo ng mga maiikling video online nang libre, at ito ang paraan ng paglalaro: hindi na kailangang… → <https://video.lichuanyang.top/tl/studio>
 

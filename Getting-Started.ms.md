@@ -36,7 +36,7 @@ Semua titik masuk berkongsi satu model percuma dan kunci yang sama, jadi ia hany
 
 ## Percuma, dengan had yang munasabah
 
-Satu kunci percuma sudah mencukupi. API percuma dihadkan kepada 16 permohonan seminit, setiap output sehingga 720p dan 20 saat satu babak. Cukup untuk eksperimen setiap hari — jika terjejas had, cuma tunggu beberapa saat.
+Satu kunci percuma sudah mencukupi. API percuma dihadkan kepada 16 permohonan seminit, setiap output sehingga 720p dan 4–12 saat satu babak. Cukup untuk eksperimen setiap hari — jika terjejas had, cuma tunggu beberapa saat.
 
 ## Apakah yang boleh dipelajari seterusnya
 

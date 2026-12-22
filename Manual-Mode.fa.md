@@ -105,8 +105,8 @@ Agnes Video Generator اکنون حالت دستی ارائه می‌دهد: ح�
 
 دموی آنلاین از حالت خودکار استفاده می‌کند؛ حالت دستی یک ویژگی دسکتاپ است — آن را دانلود کنید و هنگام ایجاد کار «دستی» را انتخاب کنید تا توقف‌های نقطه کنترل را تجربه کنید.
 
-- [باز کردن دموی آنلاین](https://video.lichuanyang.top/fa/demo)
-- [دانلود نسخه دسکتاپ](https://github.com/lcy362/agnes-video-generator)
+- [نسخه وب](https://video.lichuanyang.top/fa/demo)
+- [نسخه قابل دانلود](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

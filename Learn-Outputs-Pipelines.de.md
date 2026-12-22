@@ -42,7 +42,7 @@ Jedes KI-Video durchläuft 11 Stufen.
 
 ## 4. Agnes' beste Ausgabetypen
 
-Unterm Strich: Agnes Video Generator ist am besten für **Promo-Shots, Poesie-Animation, E-Commerce-Material, Kurzfilm-Einzelaufnahmen und digitale Moderatoren** — einzeln, unabhängig, ein Avatar, bis ~20 Sek. Starker Anime-Stil und Multi-Charakter-Konsistenz brauchen externe Tools.
+Unterm Strich: Agnes Video Generator ist am besten für **Promo-Shots, Poesie-Animation, E-Commerce-Material, Kurzfilm-Einzelaufnahmen und digitale Moderatoren** — einzeln, unabhängig, ein Avatar, bis ~4–12 Sek. Starker Anime-Stil und Multi-Charakter-Konsistenz brauchen externe Tools.
 
 ## 5. FAQ
 

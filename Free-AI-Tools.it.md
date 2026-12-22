@@ -52,7 +52,7 @@ Dopo una pausa nella modalità manuale, scegli il canale «Agente esterno», inv
 
 Scarica la versione desktop per provare la modalità manuale, abbinata a strumenti IA gratuiti per risultati più controllabili.
 
-- [Apri la demo online](https://video.lichuanyang.top/it/demo)
+- [Versione Web](https://video.lichuanyang.top/it/demo)
 
 ## Official Resources
 

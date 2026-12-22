@@ -105,8 +105,8 @@ Flint — un gestore di Skills AI open source, local-first, dello stesso autore 
 
 La demo online usa la modalità automatica; quella manuale è una funzionalità desktop — scaricala e scegli «Manuale» alla creazione di un’attività per vivere le pause di controllo.
 
-- [Apri la demo online](https://video.lichuanyang.top/it/demo)
-- [Scarica la versione desktop](https://github.com/lcy362/agnes-video-generator)
+- [Versione Web](https://video.lichuanyang.top/it/demo)
+- [Versione scaricabile](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

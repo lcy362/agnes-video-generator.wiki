@@ -56,7 +56,7 @@ OpenRouter مدل‌های بسیاری از فروشندگان را پشت یک
 
 پس از تنظیم مدل متنی رایگان، فیلم‌نامه‌نویسی هوشمند، پرامپت صحنه و پرامپت تصویر از فراهم‌کننده خودتان عبور می‌کند و تولید ویدیو همچنان رایگان است.
 
-- [باز کردن Studio وب](https://video.lichuanyang.top/fa/studio)
+- [نسخه وب](https://video.lichuanyang.top/fa/studio)
 - [راهنمای میزبانی شخصی](https://video.lichuanyang.top/fa/guides/self-hosting)
 
 ## Official Resources

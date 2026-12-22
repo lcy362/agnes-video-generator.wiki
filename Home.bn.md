@@ -15,7 +15,7 @@
 ## 🚀 দ্রুত শুরু
 
 - [[Getting-Started.bn]] — রেজিস্ট্রেশন এবং ফ্রি API key পাওয়া থেকে আপনার প্রথম AI ভিডিও বানানো পর্যন্ত — মাত্র কয়েক মিনিট এবং কোনো ক্রেডিট… → <https://video.lichuanyang.top/bn/guides/getting-started>
-- [[API-Key.bn]] — Agnes Video Generator-এর প্রতিটি AI ক্ষমতা ফ্রি Agnes API দিয়ে চলে। ৩ মিনিটে রেজিস্টার করুন, তিন উপায়ে কনফিগার করুন,… → <https://video.lichuanyang.top/bn/guides/api-key>
+- [[API-Key.bn]] — Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the… → <https://video.lichuanyang.top/bn/guides/api-key>
 - [[Demo.bn]] — একটি প্রম্পট লিখুন এবং সঙ্গে সঙ্গে AI ভিডিও ও ইমেজ জেনারেট করুন → <https://video.lichuanyang.top/bn/demo>
 - [[Studio.bn]] — AI বিনামূল্যে অনলাইনে সংক্ষিপ্ত ভিডিও তৈরি করে, যা গেমপ্লে সম্পর্কে: সফ্টওয়্যার ডাউনলোড করার দরকার নেই, সম্পাদনা করার… → <https://video.lichuanyang.top/bn/studio>
 

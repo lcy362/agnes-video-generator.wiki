@@ -105,8 +105,8 @@ Flint — একই লেখকের লোকাল-ফার্স্ট, �
 
 অনলাইন ডেমো অটো মোড ব্যবহার করে; ম্যানুয়াল মোড ডেস্কটপ ফিচার — ডাউনলোড করে টাস্ক তৈরি করার সময় «ম্যানুয়াল» বেছে নিয়ে চেকপয়েন্ট বিরতি অভিজ্ঞতা নিন।
 
-- [অনলাইন ডেমো খুলুন](https://video.lichuanyang.top/bn/demo)
-- [ডেস্কটপ ডাউনলোড করুন](https://github.com/lcy362/agnes-video-generator)
+- [ওয়েব সংস্করণ](https://video.lichuanyang.top/bn/demo)
+- [ডাউনলোড সংস্করণ](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

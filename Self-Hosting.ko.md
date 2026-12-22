@@ -90,7 +90,7 @@ cd agnes-video-generator
 
 공식 웹사이트를 열면 설치 없이 온라인에서 무료로 체험할 수 있습니다.
 
-[온라인으로 체험하기 →](https://video.lichuanyang.top)
+[웹 버전](https://video.lichuanyang.top)
 
 ## Official Resources
 

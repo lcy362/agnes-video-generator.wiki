@@ -105,8 +105,8 @@ Flint —— 同じ作者によるローカル優先のオープンソース AI 
 
 オンライン Demo は自動モードを使用。手動モードはデスクトップ版の機能で、ダウンロード後、タスク作成時に「手動」を選ぶとチェックポイントの一時停止を体験できます。
 
-- [オンライン Demo へ](https://video.lichuanyang.top/ja/demo)
-- [デスクトップ版をダウンロード](https://github.com/lcy362/agnes-video-generator)
+- [ウェブ版](https://video.lichuanyang.top/ja/demo)
+- [ダウンロード版](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

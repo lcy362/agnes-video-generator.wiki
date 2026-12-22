@@ -5,7 +5,7 @@
 
 Text zu Video, kreatives langes Video, Manuskript-Video, Poesie-Video und digitaler Moderator — jeder Modus hat seine eigene Schreibweise
 
-Bevor Sie die Aufforderung schreiben, denken Sie darüber nach, welchen Modus Sie verwenden möchten: Vincent-Video (einzelne Beschreibung, kann auch ein Referenzbild beigefügt werden, um den Hauptkörper zu sperren), kreatives langes Video (Handlung + Szenenliste), langes Manuskriptvideo (automatisch das gesamte Manuskript). Teilen Sie Abschnitte), Gedichtvideo (Teilen Sie das Originalgedicht Satz für Satz auf, um Bilder zu generieren) oder digitale Sendung (siehe Bildbild + mündliches Manuskript, Synchronisation und Untertitel werden automatisch generiert, siehe „Erzählung und Untertitel "für Einzelheiten). Jeder der fünf Schreibmodi hat seinen eigenen Schwerpunkt und wird nacheinander einzeln erörtert. Alle Modi unterliegen dem gleichen Satz von Grenzen: ca. 16 Anfragen/Minute, bis zu 720p, bis zu 20 Sekunden für ein einzelnes Objektiv.
+Bevor Sie die Aufforderung schreiben, denken Sie darüber nach, welchen Modus Sie verwenden möchten: Vincent-Video (einzelne Beschreibung, kann auch ein Referenzbild beigefügt werden, um den Hauptkörper zu sperren), kreatives langes Video (Handlung + Szenenliste), langes Manuskriptvideo (automatisch das gesamte Manuskript). Teilen Sie Abschnitte), Gedichtvideo (Teilen Sie das Originalgedicht Satz für Satz auf, um Bilder zu generieren) oder digitale Sendung (siehe Bildbild + mündliches Manuskript, Synchronisation und Untertitel werden automatisch generiert, siehe „Erzählung und Untertitel "für Einzelheiten). Jeder der fünf Schreibmodi hat seinen eigenen Schwerpunkt und wird nacheinander einzeln erörtert. Alle Modi unterliegen dem gleichen Satz von Grenzen: ca. 16 Anfragen/Minute, bis zu 720p, bis zu 4–12 Sekunden für ein einzelnes Objektiv.
 
 > 📖 **Official page:** [Prompts für die fünf Modi schreiben](https://video.lichuanyang.top/de/guides/prompt-tips)
 > 🔗 **原文链接：** https://video.lichuanyang.top/de/guides/prompt-tips
@@ -50,7 +50,7 @@ Setze in der ersten Zeile den Stil für das ganze Video: Neon-Cyberpunk, Aquarel
 
 Schreib eine Zeile nach den Tipps, fügte sie in die Demo ein — kostenlos.
 
-- [Demo öffnen →](https://video.lichuanyang.top/de/demo)
+- [Web-Version](https://video.lichuanyang.top/de/demo)
 
 ## Official Resources
 

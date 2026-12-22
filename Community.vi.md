@@ -5,14 +5,14 @@
 
 Tham gia cộng đồng Agnes để chia sẻ tác phẩm, đặt câu hỏi và góp phần định hình những gì chúng tôi xây dựng tiếp theo.
 
-Chúng tôi đang chuẩn bị cộng đồng chính thức. Trong lúc đó, hãy thoải mái tham gia thảo luận, chia sẻ tác phẩm và đóng góp phản hồi trên GitHub Discussions.
+Cộng đồng Agnes đã mở và hoạt động trên GitHub Discussions: chia sẻ tác phẩm, đặt câu hỏi, gợi ý tính năng và giúp đỡ người sáng tạo khác. Tham gia bất kỳ lúc nào — không có danh sách chờ hay ngày ra mắt.
 
 > 📖 **Official page:** [Tham gia cộng đồng và cùng nhau tạo video AI](https://video.lichuanyang.top/vi/community)
 > 🔗 **原文链接：** https://video.lichuanyang.top/vi/community
 
 ## Get Involved
 
-- **GitHub Discussions** — Chúng tôi đang chuẩn bị cộng đồng chính thức. Trong lúc đó, hãy thoải mái tham gia thảo luận, chia sẻ tác phẩm và đóng góp phản hồi trên GitHub Discussions.
+- **GitHub Discussions** — Cộng đồng Agnes đã mở và hoạt động trên GitHub Discussions: chia sẻ tác phẩm, đặt câu hỏi, gợi ý tính năng và giúp đỡ người sáng tạo khác. Tham gia bất kỳ lúc nào — không có danh sách chờ hay ngày ra mắt.
 
 [Đến GitHub Discussions](https://github.com/lcy362/agnes-video-generator/discussions)
 

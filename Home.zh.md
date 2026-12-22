@@ -15,7 +15,7 @@
 ## 🚀 快速上手
 
 - [[Getting-Started.zh]] — 从注册账号、获取免费 API Key，到生成并下载第一条 AI 视频，几分钟搞定，无需信用卡。 → <https://video.lichuanyang.top/zh/guides/getting-started>
-- [[API-Key.zh]] — Agnes Video Generator 的所有 AI 能力都由免费的 Agnes API 提供。3 分钟注册拿到 Key，三种方式配置，零成本开始 AI 视频创作。 → <https://video.lichuanyang.top/zh/guides/api-key>
+- [[API-Key.zh]] — 本站所有 AI 能力都由免费的 Agnes API 提供。3 分钟注册拿到 Key；用本站网页版只需粘贴一次，只有自托管部署才需要改配置。 → <https://video.lichuanyang.top/zh/guides/api-key>
 - [[Demo.zh]] — 输入提示词，即刻生成 AI 视频和图片 → <https://video.lichuanyang.top/zh/demo>
 - [[Studio.zh]] — AI 免费在线生成短视频，说的就是这种玩法：不用下载软件、不用会剪辑，直接在浏览器里输入一段文字创意（故事、产品介绍、口播脚本都行），AI 自动完成场景拆分、逐段生成视频，最后在本地拼接成完整短视频。FreeShortVideo… → <https://video.lichuanyang.top/zh/studio>
 

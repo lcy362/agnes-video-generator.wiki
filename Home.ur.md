@@ -15,7 +15,7 @@
 ## 🚀 فوری آغاز
 
 - [[Getting-Started.ur]] — رجسٹریشن اور مفت API کل حاصل کرنے سے لے کر اپنی پہلی AI ویڈیو تک — صرف چند منٹ لگتے ہیں اور کریڈٹ کارڈ درکار نہیں۔ → <https://video.lichuanyang.top/ur/guides/getting-started>
-- [[API-Key.ur]] — Agnes Video Generator کی ہر AI صلاحیت مفت Agnes API پر مبنی ہے۔ 3 منٹ میں رجسٹر کریں، تین طریقوں سے ترتیب دیں اور زیرو… → <https://video.lichuanyang.top/ur/guides/api-key>
+- [[API-Key.ur]] — Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the… → <https://video.lichuanyang.top/ur/guides/api-key>
 - [[Demo.ur]] — ایک Prompt درج کریں اور فوری طور پر AI ویڈیوز اور تصاویر بنائیں → <https://video.lichuanyang.top/ur/demo>
 - [[Studio.ur]] — AI مفت میں مختصر ویڈیوز آن لائن تیار کرتا ہے: سافٹ ویئر ڈاؤن لوڈ کرنے یا ایڈٹ کرنے کی ضرورت نہیں ہے ، براہ راست براؤزر… → <https://video.lichuanyang.top/ur/studio>
 

@@ -85,12 +85,12 @@ Kosnya ialah VRAM dan elektrik: satu RTX 4090 berharga kira-kira $1,600, sewa GP
 
 Agnes Video Generator
 
-- Had tempoh klip tunggal sehingga 20 saat (pilihan 5/10/15/18/20, tiada sambungan);
+- Had tempoh klip tunggal sehingga 4–12 saat (pilihan 4/5/6/8/10/12, tiada sambungan);
 - Imej-ke-video hanya menerima 1 imej rujukan;
 - Tiada pengurusan konsistensi merentas tangkapan (setiap penjanaan adalah bebas);
 - Tiada penjanaan trek audio (narasi ditambah dalam pasca-pemprosesan).
 
-Ringkasnya: model Agnes ialah enjin penjanaan segera percuma untuk "segmen tunggal, satu imej rujukan, had sehingga ~20 saat."
+Ringkasnya: model Agnes ialah enjin penjanaan segera percuma untuk "segmen tunggal, satu imej rujukan, had sehingga 4–12 saat."
 
 | Kumpulan | Wakil | Harga | GPU? | Sesuai untuk |
 | --- | --- | --- | --- | --- |
@@ -139,7 +139,7 @@ Boleh. Gunakan alat dipacu API percuma (Agnes Video Generator) — tiada GPU tem
 
 **Apakah Agnes Video Generator?**
 
-Laman web video AI percuma yang memanggil API model Agnes. Tiada GPU, berasaskan pelayar. Sehingga ~20 saat setiap klip, satu imej rujukan, tiada pengurusan konsistensi.
+Laman web video AI percuma yang memanggil API model Agnes. Tiada GPU, berasaskan pelayar. Sehingga 4–12 saat setiap klip, satu imej rujukan, tiada pengurusan konsistensi.
 
 **Yang manakah patut dipilih pemula?**
 

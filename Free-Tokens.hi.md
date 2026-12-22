@@ -56,7 +56,7 @@ OpenRouter कई विक्रेताओं के मॉडल को ए�
 
 मुफ़्त टेक्स्ट मॉडल सेट होने के बाद AI स्क्रीनराइटिंग, सीन प्रॉम्प्ट और इमेज प्रॉम्प्ट आपके ही प्रोवाइडर से जाते हैं, और वीडियो जनरेशन मुफ़्त ही रहता है।
 
-- [वेब Studio खोलें](https://video.lichuanyang.top/hi/studio)
+- [वेब संस्करण](https://video.lichuanyang.top/hi/studio)
 - [सेल्फ-होस्टिंग गाइड](https://video.lichuanyang.top/hi/guides/self-hosting)
 
 ## Official Resources

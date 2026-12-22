@@ -56,7 +56,7 @@ OpenRouter menggabungkan model daripada banyak vendor di sebalik satu titik akhi
 
 Setelah model teks percuma dikonfigurasi, penulisan skrip AI, prompt babak dan prompt imej semuanya melalui pembekal anda sendiri, dan penjanaan video kekal percuma.
 
-- [Buka Studio web](https://video.lichuanyang.top/ms/studio)
+- [Versi Web](https://video.lichuanyang.top/ms/studio)
 - [Panduan hos kendiri](https://video.lichuanyang.top/ms/guides/self-hosting)
 
 ## Official Resources

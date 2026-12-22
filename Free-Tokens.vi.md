@@ -56,7 +56,7 @@ OpenRouter gom model của nhiều nhà cung cấp sau một endpoint tương th
 
 Sau khi cấu hình model văn bản miễn phí, kịch bản AI, prompt phân cảnh và prompt hình ảnh đều đi qua nhà cung cấp của bạn, còn tạo video vẫn miễn phí.
 
-- [Mở Studio web](https://video.lichuanyang.top/vi/studio)
+- [Phiên bản Web](https://video.lichuanyang.top/vi/studio)
 - [Hướng dẫn tự lưu trữ](https://video.lichuanyang.top/vi/guides/self-hosting)
 
 ## Official Resources

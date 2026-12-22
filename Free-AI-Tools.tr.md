@@ -52,7 +52,7 @@ Manuel Mod’da durduktan sonra «Harici Ajan» kanalını seçin, iş birliği 
 
 Masaüstü sürümünü indirip Manuel Mod’u ücretsiz AI araçlarıyla deneyerek daha kontrollü sonuçlar elde edin.
 
-- [Çevrimiçi demoyu aç](https://video.lichuanyang.top/tr/demo)
+- [Web Sürümü](https://video.lichuanyang.top/tr/demo)
 
 ## Official Resources
 

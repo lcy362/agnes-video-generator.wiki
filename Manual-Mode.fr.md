@@ -105,8 +105,8 @@ Flint — un gestionnaire de compétences IA open source, local-first, du même 
 
 La démo en ligne utilise le mode automatique ; le mode manuel est une fonctionnalité de bureau — téléchargez-la et choisissez « Manuel » à la création d’une tâche pour vivre les pauses de contrôle.
 
-- [Ouvrir la démo en ligne](https://video.lichuanyang.top/fr/demo)
-- [Télécharger la version bureau](https://github.com/lcy362/agnes-video-generator)
+- [Version Web](https://video.lichuanyang.top/fr/demo)
+- [Version téléchargeable](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

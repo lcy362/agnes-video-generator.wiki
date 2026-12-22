@@ -52,7 +52,7 @@ Après une pause au point de contrôle, choisissez le canal « Agent externe »,
 
 Téléchargez la version bureau pour essayer le mode manuel, associé à des outils IA gratuits pour des résultats plus contrôlables.
 
-- [Ouvrir la démo en ligne](https://video.lichuanyang.top/fr/demo)
+- [Version Web](https://video.lichuanyang.top/fr/demo)
 
 ## Official Resources
 

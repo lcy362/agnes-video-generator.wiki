@@ -5,7 +5,7 @@
 
 Texte vers vidéo, vidéo longue créative, vidéo manuscrit, vidéo de poésie et présentateur numérique — chaque mode a sa propre façon d'écrire
 
-Avant d'écrire des mots d'invite, réfléchissez clairement au mode que vous souhaitez utiliser: vidéo Vincent (description en un seul paragraphe, vous pouvez également joindre une image de référence pour verrouiller le sujet), longue vidéo créative (histoire + liste de scènes), longue vidéo de manuscrit (l'ensemble du manuscrit est automatiquement séparé), vidéo de poésie (séparer le poème original phrase par phrase pour générer une image) ou diffusion orale numérique (référence à l'image + manuscrit oral, doublage et sous-titres sont automatiquement générés, voir «Narration et sous-titres» pour plus de détails). Les cinq modes d'écriture ont chacun leur propre accent, qui sont discutés un par un ci-dessous. Tous les modes sont soumis au même ensemble de limites: environ 16 requêtes/minute, jusqu'à 720p, jusqu'à 20 secondes pour un seul objectif.
+Avant d'écrire des mots d'invite, réfléchissez clairement au mode que vous souhaitez utiliser: vidéo Vincent (description en un seul paragraphe, vous pouvez également joindre une image de référence pour verrouiller le sujet), longue vidéo créative (histoire + liste de scènes), longue vidéo de manuscrit (l'ensemble du manuscrit est automatiquement séparé), vidéo de poésie (séparer le poème original phrase par phrase pour générer une image) ou diffusion orale numérique (référence à l'image + manuscrit oral, doublage et sous-titres sont automatiquement générés, voir «Narration et sous-titres» pour plus de détails). Les cinq modes d'écriture ont chacun leur propre accent, qui sont discutés un par un ci-dessous. Tous les modes sont soumis au même ensemble de limites: environ 16 requêtes/minute, jusqu'à 720p, jusqu'à 4–12 secondes pour un seul objectif.
 
 > 📖 **Official page:** [Écrire des prompts selon les cinq modes](https://video.lichuanyang.top/fr/guides/prompt-tips)
 > 🔗 **原文链接：** https://video.lichuanyang.top/fr/guides/prompt-tips
@@ -50,7 +50,7 @@ Donnez d'abord le style général du plan : néon cyberpunk, aquarelle… Une fo
 
 Écrivez une ligne selon les astuces, collez-la dans la démo. Gratuit.
 
-- [Ouvrir la démo →](https://video.lichuanyang.top/fr/demo)
+- [Version Web](https://video.lichuanyang.top/fr/demo)
 
 ## Official Resources
 

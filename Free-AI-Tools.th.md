@@ -52,7 +52,7 @@
 
 ดาวน์โหลดเวอร์ชันเดสก์ท็อป ลองโหมดแมนนวลร่วมกับเครื่องมือ AI ฟรีเพื่อผลลัพธ์ที่ควบคุมได้มากขึ้น
 
-- [เปิดเดโมออนไลน์](https://video.lichuanyang.top/th/demo)
+- [เว็บเวอร์ชัน](https://video.lichuanyang.top/th/demo)
 
 ## Official Resources
 

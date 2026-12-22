@@ -56,7 +56,7 @@ OpenRouter は多数のベンダーのモデルを 1 つの OpenAI 互換エン�
 
 無料のテキストモデルを設定すれば、AI 脚本・シーンプロンプト・画像プロンプトはすべて自分のプロバイダー経由になり、動画生成はこれまでどおり無料です。
 
-- [Web Studio を開く](https://video.lichuanyang.top/ja/studio)
+- [ウェブ版](https://video.lichuanyang.top/ja/studio)
 - [セルフホストガイド](https://video.lichuanyang.top/ja/guides/self-hosting)
 
 ## Official Resources

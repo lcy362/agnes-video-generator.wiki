@@ -5,14 +5,14 @@
 
 Sertai komuniti Agnes untuk berkongsi hasil karya, bertanya soalan, dan membantu membentuk apa yang kami bina seterusnya.
 
-Kami sedang menyediakan komuniti rasmi. Sementara itu, anda dialu-alukan untuk menyertai perbincangan, berkongsi hasil karya, dan memberi cadangan di GitHub Discussions.
+Komuniti Agnes terbuka dan aktif di GitHub Discussions: kongsi karya anda, ajukan soalan, cadangkan ciri dan bantu pencipta lain. Sertai bila-bila masa — tiada senarai menunggu atau tarikh pelancaran.
 
 > 📖 **Official page:** [Sertai komuniti dan cipta video AI bersama-sama](https://video.lichuanyang.top/ms/community)
 > 🔗 **原文链接：** https://video.lichuanyang.top/ms/community
 
 ## Get Involved
 
-- **GitHub Discussions** — Kami sedang menyediakan komuniti rasmi. Sementara itu, anda dialu-alukan untuk menyertai perbincangan, berkongsi hasil karya, dan memberi cadangan di GitHub Discussions.
+- **GitHub Discussions** — Komuniti Agnes terbuka dan aktif di GitHub Discussions: kongsi karya anda, ajukan soalan, cadangkan ciri dan bantu pencipta lain. Sertai bila-bila masa — tiada senarai menunggu atau tarikh pelancaran.
 
 [Pergi ke GitHub Discussions](https://github.com/lcy362/agnes-video-generator/discussions)
 

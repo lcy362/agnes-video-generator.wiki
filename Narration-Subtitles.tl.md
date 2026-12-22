@@ -18,7 +18,7 @@ Ang talking-head mode ay nangangailangan lang ng isang reference image ng digita
 
 ## Ordinaryong text-to-video: walang narasyon bilang default
 
-Kung i-convert mo lang ang text prompt sa video at walang nagsasalita sa frame, walang kasamang auto voice o subtitle ang resulta. Malinis na biswal lang ang makukuha mo, at ikaw na ang bahala sa narasyon at subtitle sa iyong editing tool. Pansinin din ang mga limitasyon: hanggang 15–20 segundo kada clip, 720p na resolution, at rate limit na 16 request bawat minuto.
+Kung i-convert mo lang ang text prompt sa video at walang nagsasalita sa frame, walang kasamang auto voice o subtitle ang resulta. Malinis na biswal lang ang makukuha mo, at ikaw na ang bahala sa narasyon at subtitle sa iyong editing tool. Pansinin din ang mga limitasyon: hanggang 4–12 segundo kada clip, 720p na resolution, at rate limit na 16 request bawat minuto.
 
 ## Paano magdagdag ng subtitle?
 
@@ -28,7 +28,7 @@ Walang caption ang mga ordinaryong text-to-video clip: idagdag ang subtitle pagk
 
 Parehong may talking-head entry point ang Demo at Studio online, at binuksan ng /api-docs ang kumpletong API. Gumawa ng narrated presenter video mula sa isang image ngayon na.
 
-- [Subukan ang Demo](https://video.lichuanyang.top/tl/demo)
+- [Bersyong Web](https://video.lichuanyang.top/tl/demo)
 
 ## Official Resources
 

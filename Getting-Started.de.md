@@ -36,7 +36,7 @@ Alle Einstiege verwenden dasselbe Modell und denselben Key — es kommt also nur
 
 ## Kostenlos, mit angemessenem Limit
 
-Ein einziger kostenloser Key reicht aus. Die kostenlose API ist auf 16 Aufrufe pro Minute begrenzt, jede Ausgabe auf bis zu 720p und 20 Sekunden pro Einstellung. Das genügt für den täglichen Einsatz locker — triffst du das Limit, warte einfach ein paar Sekunden.
+Ein einziger kostenloser Key reicht aus. Die kostenlose API ist auf 16 Aufrufe pro Minute begrenzt, jede Ausgabe auf bis zu 720p und 4–12 Sekunden pro Einstellung. Das genügt für den täglichen Einsatz locker — triffst du das Limit, warte einfach ein paar Sekunden.
 
 ## Was du als Nächstes lernen kannst
 

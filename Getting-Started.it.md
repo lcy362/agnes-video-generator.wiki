@@ -36,7 +36,7 @@ Tutti i punti di ingresso condividono lo stesso modello gratuito e la stessa chi
 
 ## Gratuito, con un limite ragionevole
 
-Una sola chiave gratuita è sufficiente. L'API gratuita è limitata a 16 chiamate al minuto, e ogni uscita può raggiungere 720p e 20 secondi per ripresa. Più che abbastanza per sperimentare ogni giorno — se raggiungi il limite, basta attendere qualche secondo.
+Una sola chiave gratuita è sufficiente. L'API gratuita è limitata a 16 chiamate al minuto, e ogni uscita può raggiungere 720p e 4–12 secondi per ripresa. Più che abbastanza per sperimentare ogni giorno — se raggiungi il limite, basta attendere qualche secondo.
 
 ## Cosa imparare dopo
 

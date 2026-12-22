@@ -105,8 +105,8 @@ Flint — pengurus Skills AI sumber terbuka setempat oleh pengarang yang sama �
 
 Demo dalam talian menggunakan Mod Auto; Mod Manual ialah ciri desktop — muat turun dan pilih «Manual» semasa mencipta tugas untuk mengalami hentian titik semakan.
 
-- [Buka demo dalam talian](https://video.lichuanyang.top/ms/demo)
-- [Muat turun versi desktop](https://github.com/lcy362/agnes-video-generator)
+- [Versi Web](https://video.lichuanyang.top/ms/demo)
+- [Versi Muat Turun](https://github.com/lcy362/agnes-video-generator)
 
 ## Official Resources
 

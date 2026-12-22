@@ -15,7 +15,7 @@ Setiap halaman wiki ini sepadan dengan halaman rasmi dan termasuk pautan luaran 
 ## 🚀 Permulaan Pantas
 
 - [[Getting-Started.ms]] — Daripada pendaftaran dan kunci API percuma kepada video AI pertama anda — hanya beberapa minit dan tiada kad kredit. → <https://video.lichuanyang.top/ms/guides/getting-started>
-- [[API-Key.ms]] — Semua keupayaan AI Agnes Video Generator dikuasakan oleh API Agnes percuma. Daftar dalam 3 minit, konfigurasikan dengan… → <https://video.lichuanyang.top/ms/guides/api-key>
+- [[API-Key.ms]] — Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the… → <https://video.lichuanyang.top/ms/guides/api-key>
 - [[Demo.ms]] — Masukkan prompt dan hasilkan video dan imej AI → <https://video.lichuanyang.top/ms/demo>
 - [[Studio.ms]] — Penjanaan video pendek AI percuma dalam talian, maksudnya begini: tak perlu muat turun perisian, tak perlu pandai… → <https://video.lichuanyang.top/ms/studio>
 

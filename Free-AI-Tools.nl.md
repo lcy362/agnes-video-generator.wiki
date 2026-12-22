@@ -52,7 +52,7 @@ Na een pauze in de handmatige modus kies je het kanaal «Externe agent», stuur 
 
 Download de desktopversie om de handmatige modus te ervaren, gecombineerd met gratis AI-tools voor beter beheersbare resultaten.
 
-- [Open online demo](https://video.lichuanyang.top/nl/demo)
+- [Webversie](https://video.lichuanyang.top/nl/demo)
 
 ## Official Resources
 

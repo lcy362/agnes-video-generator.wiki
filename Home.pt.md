@@ -15,7 +15,7 @@ Cada página desta wiki corresponde a uma página oficial e inclui um link exter
 ## 🚀 Início rápido
 
 - [[Getting-Started.pt]] — Do registo e da chave de API gratuita até ao teu primeiro vídeo com IA — leva apenas alguns minutos e não precisas de… → <https://video.lichuanyang.top/pt/guides/getting-started>
-- [[API-Key.pt]] — Todas as capacidades de IA do Agnes Video Generator funcionam com a API Agnes gratuita. Registre-se em 3 minutos,… → <https://video.lichuanyang.top/pt/guides/api-key>
+- [[API-Key.pt]] — Every AI capability on this site is powered by the free Agnes API. Register in 3 minutes to get a key; using the… → <https://video.lichuanyang.top/pt/guides/api-key>
 - [[Demo.pt]] — Insira um prompt e gere vídeos e imagens IA instantaneamente → <https://video.lichuanyang.top/pt/demo>
 - [[Studio.pt]] — A IA gera vídeos curtos on-line gratuitamente. É desta forma de jogar: não há necessidade de baixar software ou saber… → <https://video.lichuanyang.top/pt/studio>
 
