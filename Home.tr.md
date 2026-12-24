@@ -27,6 +27,7 @@ Bu wiki'deki her sayfa resmi bir sayfaya karşılık gelir ve web sitesindeki ka
 - [[Agent-Skills.tr]] — Bir yetenek kurun, sonra sadece istediğiniz sonucu söyleyin → <https://video.lichuanyang.top/tr/guides/agent-skills>
 - [[Manual-Mode.tr]] — Üretim kontrol noktalarında duraklayıp ürünleri gözden geçirin veya iyileştirin — otomatik vibe için, manuel hassas… → <https://video.lichuanyang.top/tr/guides/manual-mode>
 - [[Narration-Subtitles.tr]] — Konuşmacı modu TTS ses ve dudak senkronunu kendi içinde sunar; sıradan metinden videoya ise seslendirme ve altyazıyı… → <https://video.lichuanyang.top/tr/guides/narration-subtitles>
+- [[Infistar-Paid-Models.tr]] — An optional third-party paid lane: bring one Infistar API key and use stronger text, image and video models in the… → <https://video.lichuanyang.top/tr/guides/infistar-paid-models>
 
 ## ✍️ Prompt Rehberleri ve Örnekler
 

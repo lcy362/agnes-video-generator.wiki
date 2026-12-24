@@ -27,6 +27,7 @@ Chaque page de ce wiki correspond à une page officielle et inclut un lien exter
 - [[Agent-Skills.fr]] — Installez une compétence, puis décrivez simplement le résultat voulu → <https://video.lichuanyang.top/fr/guides/agent-skills>
 - [[Manual-Mode.fr]] — Pause aux points de contrôle pour vérifier ou affiner les artefacts — auto pour la vibe, manuel pour une sortie précise. → <https://video.lichuanyang.top/fr/guides/manual-mode>
 - [[Narration-Subtitles.fr]] — Le mode présentateur fournit une voix TTS et une synchronisation labiale intégrées ; la vidéo classique à partir de… → <https://video.lichuanyang.top/fr/guides/narration-subtitles>
+- [[Infistar-Paid-Models.fr]] — An optional third-party paid lane: bring one Infistar API key and use stronger text, image and video models in the… → <https://video.lichuanyang.top/fr/guides/infistar-paid-models>
 
 ## ✍️ Guides de prompts & exemples
 

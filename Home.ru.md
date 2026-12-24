@@ -27,6 +27,7 @@
 - [[Agent-Skills.ru]] — Установите один навык — дальше просто опишите результат → <https://video.lichuanyang.top/ru/guides/agent-skills>
 - [[Manual-Mode.ru]] — Пауза на контрольных точках генерации, чтобы проверить и доработать артефакты — авто для настроения, ручной для точного… → <https://video.lichuanyang.top/ru/guides/manual-mode>
 - [[Narration-Subtitles.ru]] — Режим диктора даёт встроенный TTS-голос и синхронизацию губ; обычная генерация видео из текста требует добавлять… → <https://video.lichuanyang.top/ru/guides/narration-subtitles>
+- [[Infistar-Paid-Models.ru]] — An optional third-party paid lane: bring one Infistar API key and use stronger text, image and video models in the… → <https://video.lichuanyang.top/ru/guides/infistar-paid-models>
 
 ## ✍️ Руководства по промптам
 

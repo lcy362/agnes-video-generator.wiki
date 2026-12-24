@@ -27,6 +27,7 @@
 - [[Agent-Skills.bn]] — একটি স্কিল ইনস্টল করুন, তারপর শুধু কাঙ্ক্ষিত ফলাফল বলুন → <https://video.lichuanyang.top/bn/guides/agent-skills>
 - [[Manual-Mode.bn]] — জেনারেশন চেকপয়েন্টে বিরতি দিয়ে আর্টিফ্যাক্ট পর্যালোচনা বা পরিমার্জন করুন — অটো ভাইবের জন্য, ম্যানুয়াল নির্ভুল… → <https://video.lichuanyang.top/bn/guides/manual-mode>
 - [[Narration-Subtitles.bn]] — টকিং-হেড মোডে বিল্ট-ইন TTS ভয়েস ও ঠোঁট সিঙ্ক থাকে; সাধারণ টেক্সট-টু-ভিডিওতে ন্যারেশন ও সাবটাইটেল নিজে যোগ করতে হয়। → <https://video.lichuanyang.top/bn/guides/narration-subtitles>
+- [[Infistar-Paid-Models.bn]] — An optional third-party paid lane: bring one Infistar API key and use stronger text, image and video models in the… → <https://video.lichuanyang.top/bn/guides/infistar-paid-models>
 
 ## ✍️ প্রম্পট গাইড এবং উদাহরণ
 

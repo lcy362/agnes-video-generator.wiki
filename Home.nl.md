@@ -27,6 +27,7 @@ Elke pagina van deze wiki komt overeen met een officiële pagina en bevat een di
 - [[Agent-Skills.nl]] — Installeer één skill en beschrijf daarna gewoon het gewenste resultaat → <https://video.lichuanyang.top/nl/guides/agent-skills>
 - [[Manual-Mode.nl]] — Pauzeer bij generatiecontrolepunten om artefacten te controleren of verfijnen — auto voor vibe, handmatig voor… → <https://video.lichuanyang.top/nl/guides/manual-mode>
 - [[Narration-Subtitles.nl]] — De spreker-modus levert ingebouwde TTS-stem en lipsynchronisatie; gewone tekst-naar-video vereist dat je voice-over en… → <https://video.lichuanyang.top/nl/guides/narration-subtitles>
+- [[Infistar-Paid-Models.nl]] — An optional third-party paid lane: bring one Infistar API key and use stronger text, image and video models in the… → <https://video.lichuanyang.top/nl/guides/infistar-paid-models>
 
 ## ✍️ Promptgidsen & voorbeelden
 

@@ -27,6 +27,7 @@ Mỗi trang trong wiki này tương ứng với một trang chính thức và ba
 - [[Agent-Skills.vi]] — Cài một skill, sau đó chỉ cần nói kết quả bạn muốn → <https://video.lichuanyang.top/vi/guides/agent-skills>
 - [[Manual-Mode.vi]] — Tạm dừng tại điểm kiểm tra để xem xét hoặc tinh chỉnh sản phẩm — tự động cho cảm hứng, thủ công cho đầu ra chính xác. → <https://video.lichuanyang.top/vi/guides/manual-mode>
 - [[Narration-Subtitles.vi]] — Chế độ người dẫn tự có TTS và đồng bộ khẩu hình; văn bản-tạo-video thông thường cần bạn tự thêm lồng tiếng và phụ đề. → <https://video.lichuanyang.top/vi/guides/narration-subtitles>
+- [[Infistar-Paid-Models.vi]] — An optional third-party paid lane: bring one Infistar API key and use stronger text, image and video models in the… → <https://video.lichuanyang.top/vi/guides/infistar-paid-models>
 
 ## ✍️ Hướng dẫn & ví dụ prompt
 

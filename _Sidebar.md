@@ -24,6 +24,7 @@
 - [[Agent-Skills]]
 - [[Manual-Mode]]
 - [[Narration-Subtitles]]
+- [[Infistar-Paid-Models]]
 - [Repository docs](https://github.com/lcy362/agnes-video-generator/tree/master/docs/public)
 
 **✍️ Prompt & Examples**

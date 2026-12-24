@@ -26,6 +26,7 @@
 - [[Agent-Skills]] — Let one AI-agent skill install, generate, deliver and debug → <https://video.lichuanyang.top/en/guides/agent-skills>
 - [[Manual-Mode]] — Pause at checkpoints and edit artifacts → <https://video.lichuanyang.top/en/guides/manual-mode>
 - [[Narration-Subtitles]] — Narration & subtitles explained → <https://video.lichuanyang.top/en/guides/narration-subtitles>
+- [[Infistar-Paid-Models]] — Optional paid tier: setup walkthrough & partner-curated model picks (free tier unaffected) → <https://video.lichuanyang.top/en/guides/infistar-paid-models>
 - [[Free-AI-Tools]] · [[Free-Tokens]] — Extra free AI resources for manual mode
 - [Repository docs (features, usage, API, architecture)](https://github.com/lcy362/agnes-video-generator/tree/master/docs/public) — maintained with the code
 

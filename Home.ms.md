@@ -27,6 +27,7 @@ Setiap halaman wiki ini sepadan dengan halaman rasmi dan termasuk pautan luaran 
 - [[Agent-Skills.ms]] — Pasang satu kemahiran, kemudian cukup nyatakan hasil yang anda mahu → <https://video.lichuanyang.top/ms/guides/agent-skills>
 - [[Manual-Mode.ms]] — Berhenti seketika di titik semakan untuk menyemak atau memperhalus artifak — auto untuk vibe, manual untuk output tepat. → <https://video.lichuanyang.top/ms/guides/manual-mode>
 - [[Narration-Subtitles.ms]] — Mod penceramah menyediakan suara TTS dan penyegerakan bibir secara terbina dalam; teks-ke-video biasa memerlukan anda… → <https://video.lichuanyang.top/ms/guides/narration-subtitles>
+- [[Infistar-Paid-Models.ms]] — An optional third-party paid lane: bring one Infistar API key and use stronger text, image and video models in the… → <https://video.lichuanyang.top/ms/guides/infistar-paid-models>
 
 ## ✍️ Panduan & Contoh Prompt
 

@@ -27,6 +27,7 @@
 - [[Agent-Skills.ar]] — ثبّت مهارة واحدة، ثم صف النتيجة التي تريدها فقط → <https://video.lichuanyang.top/ar/guides/agent-skills>
 - [[Manual-Mode.ar]] — توقف عند نقاط التحقق لمراجعة أو تحسين المنتجات — التلقائي للحالة، اليدوي لإخراج دقيق. → <https://video.lichuanyang.top/ar/guides/manual-mode>
 - [[Narration-Subtitles.ar]] — وضع المتحدث يوفر صوت TTS ومزامنة الشفاه بشكل مدمج؛ بينما يتطلب تحويل النص إلى فيديو العادي إضافة التعليق الصوتي… → <https://video.lichuanyang.top/ar/guides/narration-subtitles>
+- [[Infistar-Paid-Models.ar]] — An optional third-party paid lane: bring one Infistar API key and use stronger text, image and video models in the… → <https://video.lichuanyang.top/ar/guides/infistar-paid-models>
 
 ## ✍️ أدلة وأمثلة الأوامر
 

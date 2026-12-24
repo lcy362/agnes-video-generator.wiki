@@ -27,6 +27,7 @@
 - [[Agent-Skills.ur]] — ایک اسکل انسٹال کریں، پھر صرف مطلوبہ نتیجہ بتائیں → <https://video.lichuanyang.top/ur/guides/agent-skills>
 - [[Manual-Mode.ur]] — جنریشن چیک پوائنٹس پر رک کر آرٹی فیکٹس کا جائزہ لیں یا بہتر بنائیں — آٹو وائب کے لیے، دستی درست آؤٹ پٹ کے لیے۔ → <https://video.lichuanyang.top/ur/guides/manual-mode>
 - [[Narration-Subtitles.ur]] — ٹاکنگ-ہیڈ موڈ میں بلٹ اِن TTS آواز اور ہونٹوں کی ہم آہنگی شامل ہے؛ عام ٹیکسٹ-ٹو-ویڈیو میں نریشن اور سب ٹائٹل آپ خود… → <https://video.lichuanyang.top/ur/guides/narration-subtitles>
+- [[Infistar-Paid-Models.ur]] — An optional third-party paid lane: bring one Infistar API key and use stronger text, image and video models in the… → <https://video.lichuanyang.top/ur/guides/infistar-paid-models>
 
 ## ✍️ پرامپٹ گائیڈز اور مثالیں
 

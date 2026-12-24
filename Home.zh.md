@@ -27,6 +27,7 @@
 - [[Agent-Skills.zh]] — 装一个 skill，之后对 Agent 说结果就行 → <https://video.lichuanyang.top/zh/guides/agent-skills>
 - [[Manual-Mode.zh]] — 在视频生成的检查点暂停，确认或修改产物后再继续——自动随性生成，手动精准出片。 → <https://video.lichuanyang.top/zh/guides/manual-mode>
 - [[Narration-Subtitles.zh]] — 数字人口播自带 TTS 配音与口型同步，普通文生视频则需要后期自行添加旁白与字幕。 → <https://video.lichuanyang.top/zh/guides/narration-subtitles>
+- [[Infistar-Paid-Models.zh]] — 可选的第三方付费通道：自备一个 Infistar API Key，就能在同一套流程里用上更强的文本、图像与视频模型。免费档完全不受影响。 → <https://video.lichuanyang.top/zh/guides/infistar-paid-models>
 
 ## ✍️ 提示词指南与示例
 

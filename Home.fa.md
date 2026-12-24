@@ -27,6 +27,7 @@
 - [[Agent-Skills.fa]] — یک مهارت نصب کنید، سپس فقط نتیجه دلخواه را بگویید → <https://video.lichuanyang.top/fa/guides/agent-skills>
 - [[Manual-Mode.fa]] — در نقاط کنترل توقف کنید تا محصولات را بررسی یا اصلاح کنید — خودکار برای حس و حال، دستی برای خروجی دقیق. → <https://video.lichuanyang.top/fa/guides/manual-mode>
 - [[Narration-Subtitles.fa]] — حالت سخنران صدای TTS و هم‌زمانی لب را به‌صورت داخلی دارد؛ اما تبدیل متن به ویدیوی معمولی نیازمند افزودن گویندگی و… → <https://video.lichuanyang.top/fa/guides/narration-subtitles>
+- [[Infistar-Paid-Models.fa]] — An optional third-party paid lane: bring one Infistar API key and use stronger text, image and video models in the… → <https://video.lichuanyang.top/fa/guides/infistar-paid-models>
 
 ## ✍️ راهنماها و مثال‌های پرامپت
 

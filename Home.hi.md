@@ -27,6 +27,7 @@
 - [[Agent-Skills.hi]] — एक स्किल इंस्टॉल करें, फिर बस वांछित परिणाम बताएँ → <https://video.lichuanyang.top/hi/guides/agent-skills>
 - [[Manual-Mode.hi]] — जनरेशन चेकपॉइंट्स पर रुककर आर्टिफैक्ट्स की समीक्षा या सुधार करें — ऑटो वाइब के लिए, मैनुअल सटीक आउटपुट के लिए। → <https://video.lichuanyang.top/hi/guides/manual-mode>
 - [[Narration-Subtitles.hi]] — टॉकिंग-हेड मोड में बिल्ट-इन TTS आवाज़ और लिप सिंक होता है; सामान्य टेक्स्ट-टू-वीडियो में नैरेशन और सबटाइटल आपको खुद… → <https://video.lichuanyang.top/hi/guides/narration-subtitles>
+- [[Infistar-Paid-Models.hi]] — An optional third-party paid lane: bring one Infistar API key and use stronger text, image and video models in the… → <https://video.lichuanyang.top/hi/guides/infistar-paid-models>
 
 ## ✍️ प्रॉम्प्ट गाइड और उदाहरण
 

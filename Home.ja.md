@@ -27,6 +27,7 @@
 - [[Agent-Skills.ja]] — スキルを 1 つ入れたら、あとは結果を伝えるだけ → <https://video.lichuanyang.top/ja/guides/agent-skills>
 - [[Manual-Mode.ja]] — 生成のチェックポイントで一時停止し、成果物を確認・修正してから続行 — 自動は気軽な生成、手動は精密な出力。 → <https://video.lichuanyang.top/ja/guides/manual-mode>
 - [[Narration-Subtitles.ja]] — トーキングヘッドモードにはTTS音声と口元の同期が標準搭載。通常のテキスト→動画ではナレーションと字幕を自分で追加する必要があります。 → <https://video.lichuanyang.top/ja/guides/narration-subtitles>
+- [[Infistar-Paid-Models.ja]] — An optional third-party paid lane: bring one Infistar API key and use stronger text, image and video models in the… → <https://video.lichuanyang.top/ja/guides/infistar-paid-models>
 
 ## ✍️ プロンプトガイドと例
 

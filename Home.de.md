@@ -27,6 +27,7 @@ Jede Seite dieses Wikis entspricht einer offiziellen Seite und enthält einen di
 - [[Agent-Skills.de]] — Einmal einen Skill installieren, danach nur noch das gewünschte Ergebnis beschreiben → <https://video.lichuanyang.top/de/guides/agent-skills>
 - [[Manual-Mode.de]] — Pause an Generierungs-Checkpoints, um Artefakte zu prüfen oder zu verfeinern — Auto für Vibe, manuell für präzise… → <https://video.lichuanyang.top/de/guides/manual-mode>
 - [[Narration-Subtitles.de]] — Der Sprecher-Modus liefert TTS-Stimme und Lippen-Sync integriert; bei normalem Text-zu-Video müssen Sie Sprachausgabe… → <https://video.lichuanyang.top/de/guides/narration-subtitles>
+- [[Infistar-Paid-Models.de]] — An optional third-party paid lane: bring one Infistar API key and use stronger text, image and video models in the… → <https://video.lichuanyang.top/de/guides/infistar-paid-models>
 
 ## ✍️ Prompt-Anleitungen & Beispiele
 

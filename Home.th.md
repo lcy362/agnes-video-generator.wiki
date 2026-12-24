@@ -27,6 +27,7 @@
 - [[Agent-Skills.th]] — ติดตั้งสกิลเดียว จากนั้นบอกผลลัพธ์ที่ต้องการได้เลย → <https://video.lichuanyang.top/th/guides/agent-skills>
 - [[Manual-Mode.th]] — หยุดที่จุดตรวจสอบเพื่อตรวจสอบหรือปรับแต่งผลงาน — อัตโนมัติสำหรับอารมณ์ แมนนวลสำหรับเอาต์พุตแม่นยำ → <https://video.lichuanyang.top/th/guides/manual-mode>
 - [[Narration-Subtitles.th]] — โหมดผู้บรรยายมีเสียง TTS และการซิงค์ปากในตัว ส่วนวิดีโอจากข้อความทั่วไปต้องเพิ่มเสียงบรรยายและคำบรรยายด้วยตัวเอง → <https://video.lichuanyang.top/th/guides/narration-subtitles>
+- [[Infistar-Paid-Models.th]] — An optional third-party paid lane: bring one Infistar API key and use stronger text, image and video models in the… → <https://video.lichuanyang.top/th/guides/infistar-paid-models>
 
 ## ✍️ คู่มือและตัวอย่างพร้อมต์
 

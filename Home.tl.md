@@ -27,6 +27,7 @@ Ang bawat pahina sa wiki na ito ay tumutugma sa isang opisyal na pahina at may k
 - [[Agent-Skills.tl]] — Mag-install ng isang skill, pagkatapos ay sabihin lang ang resultang gusto mo → <https://video.lichuanyang.top/tl/guides/agent-skills>
 - [[Manual-Mode.tl]] — Huminto sa mga checkpoint ng generation upang suriin o pinuhin ang mga artifact — auto para sa vibe, manwal para sa… → <https://video.lichuanyang.top/tl/guides/manual-mode>
 - [[Narration-Subtitles.tl]] — Ang talking-head mode ay may built-in na TTS voice at lip sync; ang ordinaryong text-to-video ay kailangan mong… → <https://video.lichuanyang.top/tl/guides/narration-subtitles>
+- [[Infistar-Paid-Models.tl]] — An optional third-party paid lane: bring one Infistar API key and use stronger text, image and video models in the… → <https://video.lichuanyang.top/tl/guides/infistar-paid-models>
 
 ## ✍️ Mga Gabay at Halimbawa ng Prompt
 

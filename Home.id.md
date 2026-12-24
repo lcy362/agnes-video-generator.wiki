@@ -27,6 +27,7 @@ Setiap halaman wiki ini bersesuaian dengan halaman resmi dan menyertakan tautan 
 - [[Agent-Skills.id]] — Pasang satu skill, lalu cukup sebutkan hasil yang Anda inginkan → <https://video.lichuanyang.top/id/guides/agent-skills>
 - [[Manual-Mode.id]] — Jeda di titik pemeriksaan untuk meninjau atau menyempurnakan artefak — auto untuk vibe, manual untuk output presisi. → <https://video.lichuanyang.top/id/guides/manual-mode>
 - [[Narration-Subtitles.id]] — Mode pembicara menyediakan suara TTS dan sinkronisasi bibir bawaan; teks-ke-video biasa mengharuskan Anda menambahkan… → <https://video.lichuanyang.top/id/guides/narration-subtitles>
+- [[Infistar-Paid-Models.id]] — An optional third-party paid lane: bring one Infistar API key and use stronger text, image and video models in the… → <https://video.lichuanyang.top/id/guides/infistar-paid-models>
 
 ## ✍️ Panduan & Contoh Prompt
 
